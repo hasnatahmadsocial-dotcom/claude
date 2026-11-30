@@ -1,0 +1,483 @@
+
+=== norix-ta1800-ta3600-tabla-standard-round-tables
+{'cur_h1': 'Norix Standard Tabla - Round Table with Laminate Top - Models TA1800/TA3600', 'cur_sub': 'Norix TA1800/TA3600 Standard Tabla Round Table - 18" or 36" Top Diameter', 'cur_mt': 'Norix Standard Tabla - Round Table with Laminate Top - Models TA1800/TA3600 at Anchortex', 'cur_md': 'Norix’s Standard Tabla Round Table with Laminate Top offers durable functionality to lobbies and other indoor spaces. Anchortex supports behavioral health facilities with durable furniture solutions.'}
+updated 2026-11-30T14:13:23-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-group-room, cd-furn-visitation, Prison-Furniture, Transitional Housing Furniture
+opt Type: ['TA1800', 'TA3600']
+  TA1800 | N700461-01 | 757.60/947.00 | 30.0 lb
+  TA3600 | N700461-02 | 1141.60/1427.00 | 110.0 lb
+  img Norix_TA1800_Small_Table_Wild_Cherry.jpg 423x368 alt=None
+  img Norix_TA3600_Large_Table_Montana_Walnut.jpg 284x391 alt=None
+  img Norix_Tabla_Laminate_Palette.jpg 661x396 alt=None
+Norix's Tabla is a round table with a laminated surface that can add a touch of warmth and durable functionality to lobbies, common areas, and other indoor spaces.
+Fully wrapped laminate tables with internal rib structure for added strength and 
+durability
+Ligature resistant design with no internal openings
+Comes in two sizes:
+TA1800 (Small): Top 18" diameter, Height 18", Weight 25 lbs
+TA3600 (Large): Top 36" diameter, Height 18", Weight 75 lbs
+Available options:
+Bolt-Down
+Factory Ballasting (50 lbs / 22.7 kg)
+Also available in premium version with molded plinth base
+Colors: Wild Cherry, Kensington Maple, Asian Sun, Montana Walnut, Palisades Oak, Calcutta Marble, Black Alicante
+Tested to 750 lb (340.2 kg) static load
+GREENGUARD and GREENGUARD Gold Certified by UL Environment. Product certified for low chemical emissions to UL 2818. UL.COM/GG
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-ta1800-mc-ta3600-mc-tabla-premium-round-tables
+{'cur_h1': 'Norix - Premium Tabla Round Tables with Plinth Base - Models TA1800-MC/TA3600-MC', 'cur_sub': 'Norix TA1800-MC/TA3600-MC Premium Tabla Round Laminate Table with Plinth Base - 18" or 36" Top Diameter', 'cur_mt': 'Norix - Premium Tabla Round Tables with Plinth Base - Models TA1800-MC/TA3600-MC at Anchortex', 'cur_md': 'Norix’s Tabla Premium Round Tables feature a high‑pressure laminate top, steel column base, and reinforced construction, Anchortex provides a leading selection of durable, anti‑ligature tables.'}
+updated 2026-11-30T14:13:24-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-group-room, cd-furn-visitation, Prison-Furniture, Transitional Housing Furniture
+opt Type: ['TA1800-MC', 'TA3600-MC']
+  TA1800-MC | N700462-01 | 1115.20/1394.00 | 39.0 lb
+  TA3600-MC | N700462-02 | 1671.20/2089.00 | 112.0 lb
+  img Norix_TA1800-MC_Tabla_Small_Table_Kensington_Maple.jpg 401x330 alt=None
+  img Norix_TA3600-MC_Tabla_Large_Table_Asian_Sun.jpg 272x391 alt=None
+  img Norix_Tabla_Laminate_Palette.jpg 661x396 alt=None
+Norix's Tabla is a round table with a laminated surface that can add a touch of warmth and durable functionality to lobbies, common areas, and other indoor spaces. A molded plinth base protects the product from foot traffic, mops and brooms, while the top features permanently affixed molded edges that form a smooth, rounded perimeter for extra safety and durability.
+Fully wrapped laminate tables with internal rib structure for added strength and 
+durability
+Molded edge is pressure fused to the top, rendering it permanently affixed and pick resistant
+Ballastable molded plinth base protects against scratches and chips
+Ligature resistant design with no internal openings
+Comes in two sizes:
+TA1800-MC (Small): Top 18" diameter, Height 18", Weight 30 lbs
+TA3600-MC (Large): Top 36" diameter, Height 18", Weight 86 lbs
+Available options:
+Bolt-Down
+Factory Ballasting (50 lbs / 22.7 kg)
+Laminate colors: Wild Cherry, Kensington Maple, Asian Sun, Montana Walnut, Palisades Oak, Calcutta Marble, Black Alicante
+Rounded edge colors (edge coordinates with laminate): Wild Cherry, Kensington Maple, Asian Sun, Montana Walnut, Graham Cracker, HM Innertone Light
+Base color: Black
+Tested to 750 lb (340.2 kg) static load
+GREENGUARD and GREENGUARD Gold Certified by UL Environment. Product certified for low chemical emissions to UL 2818. UL.COM/GG
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-tor40-toro-table
+{'cur_h1': 'Norix Toro Durable Table - TOR40', 'cur_sub': 'Norix TOR40 Toro Table', 'cur_mt': 'Norix Toro Durable Table - TOR40 at Anchortex', 'cur_md': 'Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.'}
+updated 2026-11-30T14:13:29-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-group-room, cd-furn-visitation, Prison-Furniture, Transitional Housing Furniture
+opt Model: ['TOR40']
+  TOR40 | N700463 | 444.00/555.00 | 18.0 lb
+  img Norix_TOR40_Toro_Table_Harvest.jpg 454x438 alt=None
+  img Norix_TOR40_Toro_Table_Biscotti.jpg 442x427 alt=None
+  img Norix_TOR40_Toro_Table_Java.jpg 457x423 alt=None
+  img Norix_Toro_Color_Palette.jpg 590x278 alt=None
+Norix's Tolo series combines reliable, modern durability with classic design. It blends into many different environments to add warmth and richness, and its quality shines through in its easily sanitized surfaces and strong construction.
+One-piece, 100% seamless, specially formulated polymer construction is structurally reinforced for superior durability, impact resistance and security
+Rounded edges for added safety
+Each piece is uniquely fashioned with proprietary TruGrain™ polymer formulation to replicate natural wood, and deliver a residential, non-institutional appearance
+The seamless, one-piece construction delivers long-term, maintenance-free performance superior to wood in infection-control, fluid, tamper, infestation and contraband resistance
+Contains a minimum of 30% recycled content
+Dimensions: Height 19.2", Depth 20", Width 20", Top Width 16.3", Top Depth 18", Weight 18 lbs
+Available options:
+Ganging Kit
+Bolt-Down Kit
+Factory Ballasting (50 lbs / 22.7 kg)
+Colors: Harvest, Biscotti, Java
+Tested to 750 lb (340.2 kg) static load
+Product dynamic drop tested to a relative impact force of two times BIFMA 5.415.4.2 (250 lbs from 18”) (113.4 kg from 45.7 cm)
+GREENGUARD and GREENGUARD Gold Certified by UL Environment.  Product certified for low chemical emissions to UL 2818. UL.COM/GG
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-terra-steel-frame-arm-chairs-ta1-ta2
+{'cur_h1': 'Norix Terra Durable Steel-Frame Arm Chairs - TA1 / TA2', 'cur_sub': 'Norix TA1/TA2 Terra Arm Chairs', 'cur_mt': 'Norix Terra Durable Steel-Frame Arm Chairs - TA1 / TA2 at Anchortex', 'cur_md': 'Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.'}
+updated 2026-11-30T14:13:30-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-dining-areas, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, bh-behavioral-health-care-furniture-staff-room, cd-furn-cafeteria, cd-furn-dayroom, cd-furn-lobby, cd-furn-staff-room, cd-furn-visitation, norix-terra, Prison-Furniture, Transitional Housing Furniture
+opt Seat Width: ['TA1 - 22" Seat Width', 'TA2 - 30" Seat Width']
+opt Arm Style: ['Open Arm', 'Half Arm', 'Full Arm']
+  TA1 - 22" Seat Width / Open Arm | N700483-01 | 1160.00/1450.00 | 51.5 lb
+  TA1 - 22" Seat Width / Half Arm | N700483-01 | 1397.60/1747.00 | 66.5 lb
+  TA1 - 22" Seat Width / Full Arm | N700483-02 | 1684.00/2105.00 | 81.5 lb
+  TA2 - 30" Seat Width / Open Arm | N700483-03 | 1388.00/1735.00 | 64.3 lb
+  TA2 - 30" Seat Width / Half Arm | N700483-04 | 1674.40/2093.00 | 79.3 lb
+  TA2 - 30" Seat Width / Full Arm | N700483-05 | 2016.00/2520.00 | 94.3 lb
+  img Norix_TA1_Chair_Full_Arm.jpg 500x500 alt=None
+  img Norix_TA1_Chair_Half_Arm.jpg 500x500 alt=None
+  img Norix_TA1_Chair_Open_Arm.jpg 500x500 alt=None
+  img Norix_TA2_Chair_Full_Arm.jpg 500x500 alt=None
+  img Norix_TA2_Chair_Half_Arm.jpg 500x500 alt=None
+  img Norix_TA2_Chair_Open_Arm.jpg 500x500 alt=None
+Norix's Terra series of upholstered seating has a wide array of options so that it can be configured in many different ways to fit the need of your facility's space. Terra chairs are highly durable and aesthetically pleasing.
+Frame: Welded steel frames
+Cushions: Constructed of a 2.0 lb density seat foam wrapped in fabric with concealed staples. Price shown is for Grade B fabric. Other fabric options available.
+Arm Types: Open, Half Arm, &amp; Full Arm panels are MDF, foam &amp; fabric
+Arm Caps: Hardwood (Maple, Teak, or Walnut color) or polyurethane in Raven
+Seat Width: Standard 22" wide or Wide 30" wide
+Frame colors: Metallic Silver, Black
+Dimensions: Seat Height 19", Overall Height 34.8", Overall Depth 26"
+Select model:
+TA1 - Open Arm, Seat Width 22", Overall Width 26.5", Weight 51.5 lbs
+TA1 - Half Arm, Seat Width 22", Overall Width 26.5", Weight 66.5 lbs
+TA1 - Full Arm, Seat Width 22", Overall Width 26.5", Weight 81.5 lbs
+TA2 - Open Arm, Seat Width 30", Overall Width 34.5", Weight 64.3 lbs
+TA2 - Half Arm, Seat Width 30", Overall Width 34.5", Weight 79.3 lbs
+TA2 - Full Arm, Seat Width 30", Overall Width 34.5", Weight 94.3 lbs
+Available options:
+Bolt-Down Plate
+California TB133 compliant upholstery
+Ballasting (25 lbs for 22" chair, 35 lbs for 30" chair)
+About the Norix Terra series:
+Non-removable Nylon Glides to protect floor from scratching
+Upholstery is double stitched with concealed staples for additional durability and safety
+Built in clean-out space between the seat and back of the chair make cleaning easy
+Seat base is fastened with Torx secure hardware, making it tamper resistant
+Highly durable arm caps affixed directly to the steel frame
+Tested to 750 lb (340.2 kg) static load
+Product dynamic drop tested to a relative impact force of two times BIFMA 5.415.4.2 (250 lbs from 18”) (113.4 kg from 45.7 cm)
+GREENGUARD and GREENGUARD Gold Certified by UL Environment.  Product certified for low chemical emissions to UL 2818. UL.COM/GG
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-terra-tandem-seating-2-or-3-chairs
+{'cur_h1': 'Norix Terra Durable Tandem Seating', 'cur_sub': 'Norix TC1, TC2, TE1, TE2 Terra Tandem Arm Chairs - 2-Seat or 3-Seat Connected Seating', 'cur_mt': 'Norix Terra Durable Tandem Seating at Anchortex', 'cur_md': 'Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.'}
+updated 2026-11-30T14:13:31-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-lobby, cd-furn-visitation, norix-terra, Prison-Furniture, Transitional Housing Furniture
+opt Seat: ['TC1 - 22" Seat Width 2-Seater', 'TC2 - 30" Seat Width 2-Seater', 'TE1 - 22" Seat Width 3-Seater', 'TE2 - 30" Seat Width 3-Seater']
+opt Arm Style: ['Open Arm', 'Half Arm', 'Full Arm']
+  TC1 - 22" Seat Width 2-Seater / Open Arm | N700484-01 | 2022.40/2528.00 | 93.0 lb
+  TC1 - 22" Seat Width 2-Seater / Half Arm | N700484-01 | 2439.20/3049.00 | 115.5 lb
+  TC1 - 22" Seat Width 2-Seater / Full Arm | N700484-02 | 2939.20/3674.00 | 138.0 lb
+  TC2 - 30" Seat Width 2-Seater / Open Arm | N700484-03 | 2420.80/3026.00 | 118.6 lb
+  TC2 - 30" Seat Width 2-Seater / Half Arm | N700484-04 | 2920.80/3651.00 | 141.1 lb
+  TC2 - 30" Seat Width 2-Seater / Full Arm | N700484-05 | 3520.00/4400.00 | 163.6 lb
+  TE1 - 22" Seat Width 3-Seater / Open Arm | N700484-06 | 3004.80/3756.00 | 154.5 lb
+  TE1 - 22" Seat Width 3-Seater / Half Arm | N700484-07 | 3624.00/4530.00 | 184.5 lb
+  TE1 - 22" Seat Width 3-Seater / Full Arm | N700484-08 | 4366.40/5458.00 | 214.5 lb
+  TE2 - 30" Seat Width 3-Seater / Open Arm | N700484-09 | 3595.20/4494.00 | 192.9 lb
+  TE2 - 30" Seat Width 3-Seater / Half Arm | N700484-10 | 4337.60/5422.00 | 222.9 lb
+  TE2 - 30" Seat Width 3-Seater / Full Arm | N700484-11 | 5228.00/6535.00 | 252.9 lb
+  img Norix_TC1_Terra_Seat_Full_Arm.jpg 600x600 alt=None
+  img Norix_TC1_Terra_Seat_Half_Arm.jpg 600x600 alt=None
+  img Norix_TC1_Terra_Seat_Open_Arm.jpg 600x600 alt=None
+  img Norix_TC2_Terra_2_Seat_Full_Arm.jpg 600x600 alt=None
+  img Norix_TC2_Terra_2_Seat_Half_Arm.jpg 600x600 alt=None
+  img Norix_TC2_Terra_2_Seat_Open_Arm.jpg 600x600 alt=None
+Norix's Terra series of upholstered seating has a wide array of options so that it can be configured in many different ways to fit the need of your facility's space. Terra chairs are highly durable and aesthetically pleasing.
+Frame: Welded steel frames
+Cushions: Constructed of a 2.0 lb density seat foam wrapped in fabric with concealed staples. Price shown is for Grade B fabric. Other fabric options available.
+Arm Types: Open, Half Arm, &amp; Full Arm panels are MDF, foam &amp; fabric
+Arm Caps: Hardwood (Maple, Teak, or Walnut color) or polyurethane in Raven
+Seat width: Standard 22" wide or Wide 30" wide
+Frame colors: Metallic Silver, Black
+Dimensions: Seat Height 19", Overall Height 34.8", Overall Depth 26"
+Select model:
+TC1 - 2-Seat, Open Arm, Seat Width 22", Overall Width 50.5", Weight 93 lbs
+TC1 - 2-Seat, Half Arm, Seat Width 22", Overall Width 50.5", Weight 115.5 lbs
+TC1 - 2-Seat, Full Arm, Seat Width 22", Overall Width 50.5", Weight 138 lbs
+TE1 - 3-Seat, Open Arm, Seat Width 22", Overall Width 74.5", Weight 154.5 lbs
+TE1 - 3-Seat, Half Arm, Seat Width 22", Overall Width 74.5", Weight 184.5 lbs
+TE1 - 3-Seat, Full Arm, Seat Width 22", Overall Width 74.5", Weight 214.5 lbs
+TC2 - 2-Seat, Open Arm, Seat Width 30", Overall Width 66.5", Weight 118.6 lbs
+TC2 - 2-Seat, Half Arm, Seat Width 30", Overall Width 66.5", Weight 141.1 lbs
+TC2 - 2-Seat, Full Arm, Seat Width 30, Overall Width 66.5", Weight 163.6 lbs
+TE2 - 3-Seat, Open Arm, Seat Width 30", Overall Width 98.5", Weight 192.9 lbs
+TE2 - 3-Seat, Half Arm, Seat Width 30", Overall Width 98.5", Weight 222.9 lbs
+TE2 - 3-Seat, Full Arm, Seat Width 30", Overall Width 98.5", Weight 252.9 lbs
+Available options:
+Bolt-Down Plate
+California TB133 compliant upholstery
+Ballasting (25 lbs for 22" chair, 35 lbs for 30" chair)
+About the Norix Terra series:
+Non-removable Nylon Glides to protect floor from scratching
+Upholstery is double stitched with concealed staples for additional durability and safety
+Built in clean-out space between the seat and back of the chair make cleaning easy
+Seat base is fastened with Torx secure hardware, making it tamper resistant
+Highly durable arm caps affixed directly to the steel frame
+Tested to 750 lb (340.2 kg) static load
+Product dynamic drop tested to a relative impact force of two times BIFMA 5.415.4.2 (250 lbs from 18”) (113.4 kg from 45.7 cm)
+GREENGUARD and GREENGUARD Gold Certified by UL Environment.  Product certified for low chemical emissions to UL 2818. UL.COM/GG
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-versaframe-modular-seating-chair-single-or-muli-chairs-vfb1-1-vfb0-1
+{'cur_h1': 'Norix Versaframe - Modular Seating Chair - Single or Multi Seats - Models VFB1-1 / VFB0-1', 'cur_sub': 'Norix VFB1-1/VFB0-1 VersaFrame Modular Seating - Single Chair or Multi-Seat Tandem Seating', 'cur_mt': 'Norix Versaframe - Modular Seating Chair - Single or Multi Seats - Models VFB1-1 / VFB0-1 at Anchortex', 'cur_md': 'Norix Versaframe Modular Seating Chair is available in Single or Multi Seats configurations. Anchortex specializes in safety‑focused furniture engineered for behavioral health settings.'}
+updated 2026-11-30T14:13:32-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-lobby, cd-furn-visitation, Prison-Furniture, Transitional Housing Furniture
+opt Type: ['Single Seat - VFB1-1', 'Add-On Seat - VFB0-1']
+  Single Seat - VFB1-1 | N700482-01 | 660.00/825.00 | 45.0 lb
+  Add-On Seat - VFB0-1 | N700482-02 | 588.00/735.00 | 37.0 lb
+  img Norix_VersaFrame_1s_cove.jpg 600x600 alt=None
+  img Norix_VersaFrame_2s_twilight.jpg 600x600 alt=None
+  img Norix_VersaFrame_3s_sage.jpg 600x600 alt=None
+  img Norix_VersaFrame_4s_dove.jpg 600x600 alt=None
+  img Norix_Oasis_Seat_Palette.png 714x477 alt=None
+Norix VersaFrame modular seating is made to withstand the most trying of environments. The versatile frame of these modular seats is strong and sturdy, and it can be configured into a single chair or a row of as many chairs as you would like. Shipped flat to decrease shipping and packaging costs as well as decrease carbon emissions.
+Base Frame:
+Square tube steel, bent and welded to provide modular, in-line seating
+Flat steel plate welded to the frame at each seat location to provide strength, support, and a mounting platform on which the seat is attached
+16 gauge steel tube with 14 gauge steel seat plates with 1/4” (0.6 cm) bend
+Seats:
+One-piece seat and back
+Smooth maintenance free surface allows for easy cleaning
+Molded-in threaded steel inserts provide for tamper resistant attachment to base frame
+Rotationally molded, specially formulated, high-impact polyethylene with ultraviolet light stabilizers (to reduce fading)
+Chemically resistant to blood, vinegar, urine, feces, salt solution and chlorine solution
+Premium TruColor™ polymer is fully compounded for superior color consistency and durability
+Can be purchased as a single seat (VFB1-1) or an add-on unit (VFB0-1)
+Dimensions: Seat Height 18", Seat Width 17", Seat Depth 16", Overall Height 31.5", Overall Depth 25", Overall Width 23" (single seat) or 21" (each add-on seat), Arm Height 24", Weight 45 lbs (single seat) or 37 lbs (add-on seat)
+Available options:
+Non-Removable Glides
+Bolt-Down Kit
+Cuff Rings
+Can be safely sanitized with bleach solutions and hospital-grade cleaners
+Tested to 1,000 lb (453.6 kg) static load
+Shipped flat (some assembly required)
+Seat colors: Twilight, Cove, Sage, Clay, Sand, Dove
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-affinity-stainless-steel-frame-arm-chair
+{'cur_h1': 'Norix Affinity Durable Stainless Steel-Frame Arm Chair', 'cur_sub': 'Norix AA1-1/AA1-2 Affinity Arm Chair - Affinity Stackable Armchair', 'cur_mt': 'Norix Affinity Durable Stainless Steel-Frame Arm Chair at Anchortex', 'cur_md': 'Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.'}
+updated 2026-11-30T14:13:33-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-dining-areas, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, bh-behavioral-health-care-furniture-staff-room, cd-furn-cafeteria, cd-furn-dayroom, cd-furn-lobby, cd-furn-staff-room, cd-furn-visitation, norix-affinity, police-dept-furniture, Prison-Furniture, Transitional Housing Furniture
+opt Type: ['AA1-1 - Upholstered Back', 'AA1-2 - Wood Back']
+  AA1-1 - Upholstered Back | N700485-01 | 542.40/678.00 | 20.0 lb
+  AA1-2 - Wood Back | N700485-02 | 570.40/713.00 | 20.0 lb
+  img Norix_AA1-1_Affinity_Arm_Blue.jpg 500x500 alt=None
+  img Norix_AA1-1_Affinity_Arm_Taupe.jpg 500x500 alt=None
+  img Norix_AA1-2_Affinity_Arm_Taupe_Maple.jpg 408x504 alt=None
+  img Norix_AA1-2_Affinity_Arm_Taupe_Walnut.jpg 500x500 alt=None
+  img Norix_Affinity_Wood_Colors.jpg 283x215 alt=None
+Blending a traditionally simple design with unmatched durability, Norix's Affinity chairs are an excellent choice for any area. Available with or without arms, and optional upholstered or wood back. The versatile design lends itself well to lobbies, meeting spaces, and dining areas.
+Welded steel frames with durable metal seat pan for added strength and
+structural durability
+Seat cushions constructed using 1” foam wrapped in fabric with concealed staples. Price shown is for Grade B fabric. Other fabric options available.
+Specify model: upholstered back (AA1-1) or wooden back (AA1-2)
+Metallic silver frame with black urethane arm caps
+Wood back colors: Maple, Walnut
+Injected molded glides
+Dimensions: Seat Height 17.4", Seat Width 18.5", Arm Height 26", Overall Height 32.1"-32.5", Overall Depth 22.8", Overall Width 23.4", Weight 20 lbs
+Available options:
+California TB133 compliant upholstery (for fully upholstered chair only) 
+Ganging Bracket
+Can be safely sanitized with bleach solutions and hospital-grade cleaners
+Stackable due to unique leg shape
+Field-replaceable cushions
+Tested to 500 lb (226.8 kg) static load
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-affinity-armless-steel-frame-chair-aa2-1-aa2
+{'cur_h1': 'Norix Affinity Durable Armless Steel-Frame Chair -  AA2-1 / AA2', 'cur_sub': 'Norix AA2-1/AA2-2 Affinity Armless Chair', 'cur_mt': 'Norix Affinity Durable Armless Steel-Frame Chair - AA2-1 / AA2 at Anchortex', 'cur_md': 'Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.'}
+updated 2026-11-30T14:13:38-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-dining-areas, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, bh-behavioral-health-care-furniture-staff-room, cd-furn-cafeteria, cd-furn-dayroom, cd-furn-lobby, cd-furn-staff-room, cd-furn-visitation, norix-affinity, police-dept-furniture, Prison-Furniture, Transitional Housing Furniture
+opt Type: ['AA2-1 - Upholstered Back', 'AA2-2 - Wood Back']
+  AA2-1 - Upholstered Back | N700486-01 | 542.40/678.00 | 20.0 lb
+  AA2-2 - Wood Back | N700486-02 | 570.40/713.00 | 20.0 lb
+  img Norix_AA2-1_Affinity_Armless_Blue.jpg 397x511 alt=None
+  img Norix_AA2-1_Affinity_Armless_Taupe.jpg 500x500 alt=None
+  img Norix_AA2-2_Affinity_Armless_Taupe_Walnut.jpg 500x500 alt=None
+  img Norix_Affinity_Wood_Colors_d74e4021-39a0-4943-8458-23ac2737b98a.jpg 283x215 alt=None
+Blending a traditionally simple design with unmatched durability, Norix's Affinity chairs are an excellent choice for any area. Available with or without arms, and optional upholstered or wood back. The versatile design lends itself well to lobbies, meeting spaces, and dining areas.
+Welded steel frames with durable metal seat pan for added strength and
+structural durability
+Cushions constructed using 1” foam wrapped in fabric with concealed staples. Price shown is for Grade B fabric. Other fabric options available.
+Injected molded glides
+Specify model: upholstered back (AA2-1) or wooden back (AA2-2)
+Dimensions: Seat Height 17.4", Seat Width 18.5", Overall Height 32.1"-32.5", Overall Depth 22.8", Overall Width 20.3", Weight 20 lbs
+Available options:
+California TB133 compliant upholstery (for fully upholstered chair only) 
+Ganging Bracket
+Metallic silver frame 
+Wood back colors: Maple, Walnut
+Can be safely sanitized with bleach solutions and hospital-grade cleaners
+Unique leg shape allows chair to be stackable
+Field-replaceable cushions
+Tested to 500 lb (226.8 kg) static load
+Made in USA
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-va600-vesta-guest-arm-chair-n700383
+{'cur_h1': 'Norix Vesta - Guest Chair with Arm Rests - One-Piece Rotationally-Molded - Model VA600', 'cur_sub': 'Norix Furniture Vesta Series VA600 Guest Arm Chair - Unupholstered or with Upholstered Seat and Back', 'cur_mt': 'Norix Vesta - Guest Chair with Arm Rests - One-Piece Rotationally-Molded - Model VA600 at Anchortex', 'cur_md': 'Norix’s Vesta Guest Chair with Arm Rests features an anti-ligature design with no internal openings. Anchortex specializes in safety‑focused furniture engineered for behavioral health settings.'}
+updated 2026-11-30T14:13:44-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-lobby, cd-furn-visitation, norix-vesta, Prison-Furniture, Transitional Housing Furniture
+opt Style: ['VA600 - Not Upholstered', 'VA600 - Upholstered (Grade B)']
+  VA600 - Not Upholstered | N700383-01 | 587.20/734.00 | 30.0 lb
+  VA600 - Upholstered (Grade B) | N700383-02 | 1074.40/1343.00 | 30.0 lb
+  img Norix_Vesta_VA600_Guest_Arm_Chair_Lagoon.jpg 591x593 alt='Norix VA600 Vesta Guest Arm Chair'
+  img Norix_VA600_Guest_Arm_Upholstered_Cove.jpg 600x600 alt='Norix VA600 Vesta Guest Arm Chair'
+  img Norix_VA600_Guest_Arm_Clay.jpg 600x600 alt='Norix VA600 Vesta Guest Arm Chair'
+  img Norix_VA600_Guest_Arm_Upholstered_Sage.jpg 600x600 alt='Norix VA600 Vesta Guest Arm Chair'
+  img Norix_VA600_Guest_Arm_Sand.jpg 600x600 alt='Norix VA600 Vesta Guest Arm Chair'
+  img Norix_VA600_Guest_Arm_Upholstered_Dove.jpg 600x600 alt='Norix VA600 Vesta Guest Arm Chair'
+  img Norix_Vesta_Colors.png 754x512 alt='Norix VA600 Vesta Guest Arm Chair'
+Norix Vesta series seating exhibits superior durability, comfort, and style.  Engineered for intensive use environments and institutional durability.  Proven suitable for continuous daily use in a healthcare or correctional environment.
+Made of one-piece rotationally-molded polyethylene with lightly textured maintenance-free surface for easy cleaning
+Anti-ligature design with no internal openings
+Tamper-resistant non-removable steel-encased nylon glides for floor protection
+Molded-in access port with threaded screw cap for ballast weighting capability.
+High-impact polyethylene with ultraviolet light stabilizers (to reduce fading)
+Chemically resistant to blood, vinegar, urine, feces, salt solution and chlorine solution.  Bleach cleanable for infection control.  Premium TruColor polymer is fully compounded for superior color consistency and durability
+Dimensions: Seat Height 18.2", Seat Width 19", Overall Height 33", Overall Depth 26.6", Width 24", Arm Height 25.7", Weight 30 lbs
+Your choice of unupholstered or with upholstered seat and back
+Available options:
+Boltdown kit (C011-053)
+Ballasting, 50 lbs
+ (on site or at factory)
+Upholstery options, with concealed staples
+Chair colors: Twilight, Cove, Sage, Clay, Sand, Dove
+Contraband Resistant and Bed Bug Resistant
+Rounded Edges
+Greenguard Gold
+Recyclable
+Made in USA
+About Norix Vesta Seating Series:
+The Norix Vesta Series is a line of unique furniture combining superior durability, comfort and style. Norix Vesta is specially designed for healthcare, hospitality, education and other commercial interiors and other facilities where robust products are a must, including corrections and detention facilities.
+Vesta Guest Seating - The Norix Vesta Guest chair collection provides a unique blend of ultra-safe design with beautiful curved surfaces and colors. The sweeping form fully contacts the floor to mitigate ligature points and can be ballasted for extra security. The rotationally molded polyethylene is easy to sanitize and provides superior durability. Vesta’s attractive  residential appearance is an appropriate complement to any interior environment. Vesta is available in several colors and hundreds of upholstery options. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+Series Options include: Upholstered plywood shell, Bolt-Down Kits, Upgradeable to TB133 compliant, Ballastable (on site or at factory).
+Vesta Lounge Seating - Norix Vesta Lounge is a modern and safe seating solution for dayrooms, lunch areas, TV rooms, or any space you may find people looking to unwind. The Vesta Lounge offers a wide seat width for extra roomy comfort. Vesta Lounge is highly versatile, with both arm and armless options available. Several base colors are available to suit any environment. Customize Vesta with hundreds of upholstery colors and patterns for an even more comfortable sitting experience. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-va610-vesta-guest-armless-chair-n700384
+{'cur_h1': 'Norix Vesta - Armless Guest Chair - One-Piece Rotationally-Molded Polyethylene - Model VA610', 'cur_sub': 'Norix Furniture Vesta Series VA610 Armless Guest Chair - Unupholstered or with Upholstered Seat and Back', 'cur_mt': 'Norix Vesta - Armless Guest Chair - One-Piece Rotationally-Molded Polyethylene - Model VA610 at Anchortex', 'cur_md': 'Norix’s Vesta Armless Guest Chair features a tamper‑resistant design for behavioral health, corrections, and other intensive‑use environments. Anchortex specializes in safety‑focused furniture.'}
+updated 2026-11-30T14:13:50-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-lobby, cd-furn-visitation, norix-vesta, Prison-Furniture, Transitional Housing Furniture
+opt Style: ['VA610 - Not Upholstered', 'VA610 - Upholstered (Grade B)']
+  VA610 - Not Upholstered | N700384-01 | 488.80/611.00 | 24.0 lb
+  VA610 - Upholstered (Grade B) | N700384-02 | 972.00/1215.00 | 24.0 lb
+  img Norix_Vesta_VA610_Guest_Armless_Chair_Lagoon.jpg 601x573 alt='Norix VA610 Vesta Guest Armless Chair'
+  img Norix_VA610_Guest_Armless_Upholstered_Cove.jpg 600x600 alt='Norix VA610 Vesta Guest Armless Chair'
+  img Norix_VA610_Guest_Armless_Clay.jpg 600x600 alt='Norix VA610 Vesta Guest Armless Chair'
+  img Norix_VA610_Guest_Armless_Upholstered_Sage.jpg 600x600 alt='Norix VA610 Vesta Guest Armless Chair'
+  img Norix_VA610_Guest_Armless_Sand.jpg 600x600 alt='Norix VA610 Vesta Guest Armless Chair'
+  img Norix_VA610_Guest_Armless_Dove.jpg 600x600 alt='Norix VA610 Vesta Guest Armless Chair'
+  img Norix_Vesta_Colors_870a9070-a9d1-42b9-ab64-a6124a838acc.png 754x512 alt='Norix VA610 Vesta Guest Armless Chair'
+Norix Vesta series seating exhibits superior durability, comfort, and style. Engineered for intensive use environments and institutional durability. Proven suitable for continuous daily use in a healthcare or correctional environment.
+Made of one-piece rotationally-molded polyethylene with lightly textured maintenance-free surface for easy cleaning
+Anti-ligature design with no internal openings
+Tamper-resistant non-removable steel-encased nylon glides for floor protection
+Molded-in access port with threaded screw cap for ballast weighting capability.
+High-impact polyethylene with ultraviolet light stabilizers (to reduce fading)
+Chemically resistant to blood, vinegar, urine, feces, salt solution and chlorine solution. Bleach cleanable for infection control. Premium TruColor polymer is fully compounded for superior color consistency and durability
+Dimensions: Seat Height 18.2" Seat Width 21" Overall Height 33" Overall Depth 26.5" Width 21", Weight 24 lbs
+Your choice of unupholstered or with upholstered seat and back
+Available options:
+Boltdown kit (C011-053)
+Ballasting, 50 lbs (on site or at factory)
+Upholstery options, with concealed staples
+Chair colors: Twilight, Cove, Sage, Clay, Sand, Dove
+Contraband Resistant and Bed Bug Resistant
+Rounded Edges
+Greenguard Gold
+Recyclable
+Made in USA
+About Norix Vesta Seating Series:
+The Norix Vesta Series is a line of unique furniture combining superior durability, comfort and style. Norix Vesta is specially designed for healthcare, hospitality, education and other commercial interiors and other facilities where robust products are a must, including corrections and detention facilities.
+Vesta Guest Seating - The Norix Vesta Guest chair collection provides a unique blend of ultra-safe design with beautiful curved surfaces and colors. The sweeping form fully contacts the floor to mitigate ligature points and can be ballasted for extra security. The rotationally molded polyethylene is easy to sanitize and provides superior durability. Vesta’s attractive residential appearance is an appropriate complement to any interior environment. Vesta is available in several colors and hundreds of upholstery options. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+Norix Vesta Series options include: Upholstered plywood shell, Bolt-Down Kits, Upgradeable to TB133 compliant, Ballastable (on site or at factory).
+Vesta Lounge Seating - Norix Vesta Lounge is a modern and safe seating solution for dayrooms, lunch areas, TV rooms, or any space you may find people looking to unwind. The Vesta Lounge offers a wide seat width for extra roomy comfort. Vesta Lounge is highly versatile, with both arm and armless options available. Several base colors are available to suit any environment. Customize Vesta with hundreds of upholstery colors and patterns for an even more comfortable sitting experience. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-va620-vesta-lounge-arm-chair-n700385
+{'cur_h1': 'Norix Vesta Durable Lounge Arm Chair - VA620', 'cur_sub': 'Norix Furniture Vesta Series VA620 Lounge Arm Chair - Unupholstered or with Upholstered Seat and Back', 'cur_mt': 'Norix Vesta Durable Lounge Arm Chair - VA620 at Anchortex', 'cur_md': 'Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.'}
+updated 2026-11-30T14:13:51-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-lobby, cd-furn-visitation, norix-vesta, Prison-Furniture, Transitional Housing Furniture
+opt Style: ['VA620 - Not Upholstered', 'VA620 - Upholstered (Grade B)']
+  VA620 - Not Upholstered | N700385-01 | 660.80/826.00 | 34.0 lb
+  VA620 - Upholstered (Grade B) | N700385-02 | 1183.20/1479.00 | 34.0 lb
+  img Norix_VA620_Vesta_Upholstered_Twilight.jpg 600x600 alt='Norix VA620 Vesta Lounge Arm Chair'
+  img Norix_VA620_Vesta_Upholstered_Cove.jpg 600x600 alt='Norix VA620 Vesta Lounge Arm Chair'
+  img Norix_VA620_Vesta_Clay.jpg 600x600 alt='Norix VA620 Vesta Lounge Arm Chair'
+  img Norix_VA620_Vesta_Upholstered_Sage.jpg 600x600 alt='Norix VA620 Vesta Lounge Arm Chair'
+  img Norix_VA620_Vesta_Sand.jpg 600x600 alt='Norix VA620 Vesta Lounge Arm Chair'
+  img Norix_VA620_Vesta_Upholstered_Dove.jpg 600x600 alt='Norix VA620 Vesta Lounge Arm Chair'
+  img Norix_Vesta_Colors_b1f50ff5-c5db-4139-b41b-dd7a4a61c761.png 754x512 alt='Norix VA620 Vesta Lounge Arm Chair'
+Norix Vesta series seating exhibits superior durability, comfort, and style.  Engineered for intensive use environments and institutional durability.  Proven suitable for continuous daily use in a healthcare or correctional environment.
+Made of one-piece rotationally-molded polyethylene with lightly textured maintenance-free surface for easy cleaning
+Anti-ligature design with no internal openings
+Tamper-resistant non-removable steel-encased nylon glides for floor protection
+Molded-in access port with threaded screw cap for ballast weighting capability.
+High-impact polyethylene with ultraviolet light stabilizers (to reduce fading)
+Chemically resistant to blood, vinegar, urine, feces, salt solution and chlorine solution.  Bleach cleanable for infection control.  Premium TruColor polymer is fully compounded for superior color consistency and durability
+Dimensions: Seat Height 18.2" Seat Width 21" Overall Height 33" Overall Depth 31.3" Width 27" Arm Height 25.6", Weight 34 lbs
+Your choice of unupholstered or with upholstered seat and back
+Available options:
+Boltdown kit
+Ballasting
+ (on site or at factory)
+Upholstery options, with concealed staples
+Chair colors: Twilight, Cove, Sage, Clay, Sand, Dove
+Contraband Resistant and Bed Bug Resistant
+Rounded Edges
+Greenguard Gold
+Recyclable
+Made in USA
+About Norix Vesta Seating Series:
+The Norix Vesta Series is a line of unique furniture combining superior durability, comfort and style. Norix Vesta is specially designed for healthcare, hospitality, education and other commercial interiors and other facilities where robust products are a must, including corrections and detention facilities.
+Vesta Guest Seating - The Norix Vesta Guest chair collection provides a unique blend of ultra-safe design with beautiful curved surfaces and colors. The sweeping form fully contacts the floor to mitigate ligature points and can be ballasted for extra security. The rotationally molded polyethylene is easy to sanitize and provides superior durability. Vesta’s attractive  residential appearance is an appropriate complement to any interior environment. Vesta is available in several colors and hundreds of upholstery options. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+Series Options include: Upholstered plywood shell, Bolt-Down Kits, Upgradeable to TB133 compliant, Ballastable (on site or at factory).
+Vesta Lounge Seating - Norix Vesta Lounge is a modern and safe seating solution for dayrooms, lunch areas, TV rooms, or any space you may find people looking to unwind. The Vesta Lounge offers a wide seat width for extra roomy comfort. Vesta Lounge is highly versatile, with both arm and armless options available. Several base colors are available to suit any environment. Customize Vesta with hundreds of upholstery colors and patterns for an even more comfortable sitting experience. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-va630-vesta-lounge-armless-chair-n700386
+{'cur_h1': 'Norix Vesta - Armless Lounge Chair - One-Piece Rotationally-Molded - Model VA630', 'cur_sub': 'Norix Furniture Vesta Series VA630 Lounge Armless Chair - Unupholstered or with Upholstered Seat and Back', 'cur_mt': 'Norix Vesta - Armless Lounge Chair - One-Piece Rotationally-Molded - Model VA630 at Anchortex', 'cur_md': 'Norix’s Vesta Armless Lounge Chair features a durable design with no openings for safe use in behavioral health facilities. Anchortex provides access to a full range of anti‑ligature furniture.'}
+updated 2026-11-30T14:13:51-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-lobby, cd-furn-visitation, norix-vesta, Prison-Furniture, Transitional Housing Furniture
+opt Style: ['VA630 - Not Upholstered', 'VA630 - Upholstered (Grade B)']
+  VA630 - Not Upholstered | N700386-01 | 564.00/705.00 | 30.0 lb
+  VA630 - Upholstered (Grade B) | N700386-02 | 1080.80/1351.00 | 30.0 lb
+  img Norix_Vesta_VA630_Lounge_Armless_Chair_Lagoon.jpg 577x590 alt='Norix VA630 Vesta Lounge Armless Chair'
+  img Norix_VA630_Vesta_Upholstered_Cove.jpg 600x600 alt='Norix VA630 Vesta Lounge Armless Chair'
+  img Norix_VA630_Vesta_Clay.jpg 600x600 alt='Norix VA630 Vesta Lounge Armless Chair'
+  img Norix_VA630_Vesta_Upholstered_sage.jpg 600x600 alt='Norix VA630 Vesta Lounge Armless Chair'
+  img Norix_VA630_Vesta_Sand.jpg 600x600 alt='Norix VA630 Vesta Lounge Armless Chair'
+  img Norix_VA630_Vesta_Upholstered_Dove.jpg 600x600 alt='Norix VA630 Vesta Lounge Armless Chair'
+  img Norix_Vesta_Colors_9c602ccc-8989-44cb-9d98-54359d3971d8.png 754x512 alt='Norix VA630 Vesta Lounge Armless Chair'
+Norix Vesta series seating exhibits superior durability, comfort, and style.  Engineered for intensive use environments and institutional durability.  Proven suitable for continuous daily use in a healthcare or correctional environment.
+Made of one-piece rotationally-molded polyethylene with lightly textured maintenance-free surface for easy cleaning
+Anti-ligature design with no internal openings
+Tamper-resistant non-removable steel-encased nylon glides for floor protection
+Molded-in access port with threaded screw cap for ballast weighting capability.
+High-impact polyethylene with ultraviolet light stabilizers (to reduce fading)
+Chemically resistant to blood, vinegar, urine, feces, salt solution and chlorine solution.  Bleach cleanable for infection control.  Premium TruColor polymer is fully compounded for superior color consistency and durability
+Dimensions: Seat Height 18.2", Seat Width 27", Overall Height 33", Overall Depth 31.3", Width 27", Weight 30 lbs
+Your choice of unupholstered or with upholstered seat and back
+Available options:
+Boltdown kit
+Ballasting
+ (on site or at factory)
+Upholstery options, with concealed staples
+Chair colors: Twilight, Cove, Sage, Clay, Sand, Dove
+Contraband Resistant and Bed Bug Resistant
+Rounded Edges
+Greenguard Gold
+Recyclable
+Made in USA
+About Norix Vesta Seating Series:
+The Norix Vesta Series is a line of unique furniture combining superior durability, comfort and style. Norix Vesta is specially designed for healthcare, hospitality, education and other commercial interiors and other facilities where robust products are a must, including corrections and detention facilities.
+Vesta Guest Seating - The Norix Vesta Guest chair collection provides a unique blend of ultra-safe design with beautiful curved surfaces and colors. The sweeping form fully contacts the floor to mitigate ligature points and can be ballasted for extra security. The rotationally molded polyethylene is easy to sanitize and provides superior durability. Vesta’s attractive  residential appearance is an appropriate complement to any interior environment. Vesta is available in several colors and hundreds of upholstery options. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+Series Options include: Upholstered plywood shell, Bolt-Down Kits, Upgradeable to TB133 compliant, Ballastable (on site or at factory).
+Vesta Lounge Seating - Norix Vesta Lounge is a modern and safe seating solution for dayrooms, lunch areas, TV rooms, or any space you may find people looking to unwind. The Vesta Lounge offers a wide seat width for extra roomy comfort. Vesta Lounge is highly versatile, with both arm and armless options available. Several base colors are available to suit any environment. Customize Vesta with hundreds of upholstery colors and patterns for an even more comfortable sitting experience. Cushioning is double stitched and attached with hidden staples and secure hardware to assist in keeping products safe and tamper-resistant.
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
+
+=== norix-be970-be985-b-side-table-chair-n700387
+{'cur_h1': 'Norix B‑Side Table / Chair - One-Piece Rotationally Molded Polyethylene - Models BE970 (Round) / BE985 (Square)', 'cur_sub': 'Norix Furniture B-Side Roto Molded Side Table / Chair - BE970 Round or BE985 Square', 'cur_mt': 'Norix B‑Side Table / Chair - One-Piece Rotationally Molded Polyethylene - Models BE970 (Round) / BE985 (Square) at Anchortex', 'cur_md': 'The Norix B‑Side Table / Chair features one-piece rotationally molded high‑impact polyethylene with TruColor polymer for durability. Anchortex provides a leading selection of anti‑ligature seating.'}
+updated 2026-11-30T14:13:53-05:00 vendor Norix type  tags Behavioral Healthcare Furniture, bh-behavioral-health-care-furniture-activity-rooms, bh-behavioral-health-care-furniture-for-waiting-rooms, bh-behavioral-health-care-furniture-group-dayrooms, cd-furn-dayroom, cd-furn-group-room, cd-furn-visitation, norix-b-side, Prison-Furniture
+opt Style: ['BE970 - Round', 'BE985 - Square']
+  BE970 - Round | N700387-01 | 348.80/436.00 | 9.0 lb
+  BE985 - Square | N700387-02 | 348.80/436.00 | 12.0 lb
+  img Norix-B-Side-Twilight.png 600x600 alt='Norix B-Side Table/Chair - BE970 Round or BE985 Square'
+  img Norix_BE970_B-Side_Round_Cove.jpg 600x600 alt=None
+  img B-Side_Clay.png 600x600 alt='Norix B-Side Table/Chair - BE970 Round or BE985 Square'
+  img Norix_BE970_B-Side_Round_Sage.jpg 600x600 alt=None
+  img B-Side_Sand.png 600x600 alt='Norix B-Side Table/Chair - BE970 Round or BE985 Square'
+  img Norix_BE970_B-Side_Round_Dove.jpg 600x600 alt=None
+  img B-Side_Palette.png 810x500 alt='Norix B-Side Table/Chair - BE970 Round or BE985 Square'
+The Norix B-Side table / chair is an ideal companion to any of the Norix roto seating products. B-Side is a durable, safe, easy-to-clean natural table or stool. It can be used as a side table or as a seat.
+Engineered for intensive use environments and institutional durability
+Proven suitable for continuous daily use in a healthcare or correctional environment
+Available in square or round:
+BE970 Round - Dimensions 18”D x 18”H, Wt. 9 lbs
+BE985 Square - Dimensions 18”L x 18”W x 18”H, Wt. 12 lbs
+Made of one-piece, Rotationally-Molded high-impact polyethylene
+TruColor Polymer and Ultraviolet light stabilizers (to reduce fading)
+Molded-in Glides
+Optional ballasting 50 lbs
+Colors: Twilight, Cove, Sage, Clay, Sand, Dove
+About Norix Furniture:
+Norix Group specializes in providing high quality, intensive-use institutional furniture designed specifically for behavioral health care facilities, hospitals, jails, prisons, detention centers, and other challenging markets. Norix humanizes behavioral and correctional facilities, while building extreme durability and security into each piece of institutional furniture so it stands up to correctional grade use. Norix furniture is as tough as your prison or detention grade environment, yet safe for trustees and staff. Anchortex supplies the complete line of Norix furniture for patient rooms, classrooms, inmate cells, day rooms, lobbies, intake areas, chapels, dining halls, outdoor/recreation, contact visitation and video-visitation areas, as well as public safety furniture for police and fire stations that looks good and stands up to hard use. Norix meets or exceeds testing requirements for intensive-use institutional and detention grade furniture, and the everyday test of use at healthcare and detention institutions by people who don't necessarily have the best interests of the institutional furniture in mind.
