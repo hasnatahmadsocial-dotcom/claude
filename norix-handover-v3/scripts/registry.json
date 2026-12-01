@@ -1030,5 +1030,13 @@
   "seo_title": "Norix Arcadian Wardrobe With Door - ARC801 at Anchortex",
   "seo_desc": "Norix Arcadian Wardrobe With Door is a one-piece molded wardrobe with a locking door, optional safety mirror, and ligature-resistant design. Shop it at Anchortex.",
   "baseline": "baselines/norix-nov23/norix-arc801-arcadian-wardrobe-with-door.after-nov25.json"
+ },
+ {
+  "handle": "norix-forte-guest-arm-chair-n700152",
+  "html": "shopify-html/FC600.html",
+  "subtitle": "Rotationally Molded Arm Chair with Optional Upholstery for Dining Areas, Dayrooms, Lobbies, and Visitation Rooms",
+  "seo_title": "Norix Forté Molded Guest Arm Chair - FC600 at Anchortex",
+  "seo_desc": "Norix Forté Guest Arm Chair is a one-piece molded arm chair with optional upholstery, pitched for comfortable sitting at tables in dayrooms and dining areas. Shop Anchortex.",
+  "baseline": "baselines/norix-nov24/norix-forte-guest-arm-chair-n700152.after-dec1.json"
  }
 ]

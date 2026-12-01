@@ -29,7 +29,7 @@ chk(50<=len(tag)<=65,'SEO title length %d'%len(tag),'SEO title length %d (need 5
 chk(meta==SD,'meta description ok','meta description is "%s"'%meta)
 EVAC='/evac/' in BL  # Evac+Chair / REX pages: client rule (Ricky's team, Nov 23) meta <=195; brochure PDFs allowed
 # Norix too from Nov 24 (Andrew: Ricky/Angelo meta rule): expected meta ending 'Shop it at Anchortex.' -> 140-195
-MMAX=195 if (EVAC or SD.endswith('Shop it at Anchortex.')) else 160
+MMAX=195 if (EVAC or SD.endswith(('Shop it at Anchortex.','Shop Anchortex.'))) else 160   # Andrew Dec 1: 'Shop Anchortex.' going forward
 chk(140<=len(meta)<=MMAX,'meta length %d'%len(meta),'meta length %d (need 140-%d)'%(len(meta),MMAX))
 chk(SUB in pg,'subtitle showing','SUBTITLE not found on page')
 chk('—' not in body+p['title']+tag+meta,'no em dashes','EM DASH found')
