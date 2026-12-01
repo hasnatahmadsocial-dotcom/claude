@@ -1190,5 +1190,13 @@
   "seo_title": "Norix Toro TruGrain Wood-Look Side Table - TOR40 at Anchortex",
   "seo_desc": "Norix Toro Table is a one-piece TruGrain polymer side table with the look of natural wood, built to resist fluids, tampering, and contraband in lounges. Shop Anchortex.",
   "baseline": "baselines/norix-nov30/norix-tor40-toro-table.after-dec1.json"
+ },
+ {
+  "handle": "norix-terra-steel-frame-arm-chairs-ta1-ta2",
+  "html": "shopify-html/TA1.html",
+  "subtitle": "Upholstered Lounge Chair with a Welded Steel Frame, in 22” or 30” Seat Widths and Open, Half, or Full Arms",
+  "seo_title": "Norix Terra Upholstered Steel-Frame Arm Chair at Anchortex",
+  "seo_desc": "Norix Terra is an upholstered arm chair on a welded steel sled base, with 22” or 30” seats and open, half, or full arms for lobbies and waiting rooms. Shop Anchortex.",
+  "baseline": "baselines/norix-nov30/norix-terra-steel-frame-arm-chairs-ta1-ta2.after-dec1.json"
  }
 ]
