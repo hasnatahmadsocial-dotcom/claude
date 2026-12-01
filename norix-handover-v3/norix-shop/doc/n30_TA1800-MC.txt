@@ -1,0 +1,67 @@
+# TA1800-MC / TA3600-MC: Tabla Premium Round Table
+**Product URL:** https://www.anchortex.com/products/norix-ta1800-mc-ta3600-mc-tabla-premium-round-tables
+**Manufacturer page:** https://norix.com/product/tabla-premium-drum-tables/
+**Spec sheet:** TA1800-MC / TA3600-MC Tabla Premium Drum Tables
+## Recommended H1 and Subtitle
+**H1:** Norix Tabla Premium Round Drum Table with Plinth Base – TA1800-MC / TA3600-MC
+**Current H1:** Norix - Premium Tabla Round Tables with Plinth Base - Models TA1800-MC/TA3600-MC
+**Subtitle:** Laminate Drum Table with a Molded Edge and a Ballastable Molded Plinth Base, in 18” and 36” Diameters
+**Current subtitle:** Norix TA1800-MC/TA3600-MC Premium Tabla Round Laminate Table with Plinth Base - 18" or 36" Top Diameter
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix Tabla Premium Round Table** is a fully wrapped laminate drum table with a molded edge and a molded plinth base. It brings a residential look to lobbies, waiting rooms, and dayrooms in behavioral healthcare and correctional facilities, in an 18” side table size or a 36” center table size.
+The molded edge is pressure fused to the top, so it is permanently attached and pick resistant, and it forms a smooth, rounded perimeter. The ballastable molded plinth base protects the table from foot traffic, mops, and brooms, and the anti-ligature design has no internal openings.
+  - **Construction:** Fully wrapped laminate drum with an internal rib structure for strength and durability
+  - **Molded Edge:** Pressure fused to the top, permanently attached and pick resistant
+  - **Base:** Ballastable molded plinth base protects against scratches and chips
+  - **Safety:** Anti-ligature design with no internal openings
+  - **Top Diameter:** 18” (TA1800-MC) or 36” (TA3600-MC)
+  - **Height:** 18”
+  - **Weight:** 39 lbs (TA1800-MC) or 112 lbs (TA3600-MC)
+  - **Laminate Colors:** Wild Cherry, Kensington Maple, Asian Sun, Montana Walnut, Palisades Oak, Calcutta Marble, or Black Alicante
+  - **Base Color:** Raven
+  - **Static Load Testing:** Tested to 750 lbs
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Simple Green or a similar cleaner for routine cleaning
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **TA1800-MC – Small:** 18” diameter, 18” high, 39 lbs
+  - **TA3600-MC – Large:** 36” diameter, 18” high, 112 lbs
+  - **Options:** Bolt-down plate and factory ballasting (50 lbs), both specified at the time of order
+**Installation and Options**
+  - **Assembly:** None required
+  - **Ballast:** The TA1800-MC can be ballasted with up to 50 lbs and the TA3600-MC with up to 100 lbs of dry sand or gravel; ballasting must be specified at the time of order
+### [H2] Applications
+The Norix Tabla Premium Round Table suits lobbies and lounges where the floor is cleaned often and a table has to stand up to hard use.
+Typical applications include:
+  - Lobbies, waiting rooms, and visitation areas
+  - Dayrooms and lounges in behavioral healthcare facilities and psychiatric hospitals
+  - Common areas in correctional facilities, transitional housing, and shelters
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Occasional and Side Tables
+Norix makes small tables for lobbies, waiting rooms, and dayrooms in behavioral healthcare and correctional facilities, sized to sit beside lounge seating. They are built without loose parts or open cavities, and most of them can be ballasted or bolted down.
+The Norix occasional and side tables include:
+  - **Tabla:** Fully wrapped laminate round and rectangle tables, in a Standard version or a Premium version with a molded edge and a molded plinth base
+  - **Toro:** A one-piece TruGrain polymer side table with the look of natural wood
+  - **B-Side:** A one-piece molded round or square piece that works as a side table or a stool
+  - **Forté:** Occasional tables with a laminate top on a molded or wood base
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (58 characters):** Norix Tabla Premium Round Laminate Drum Table at Anchortex
+**Current meta title:** Norix - Premium Tabla Round Tables with Plinth Base - Models TA1800-MC/TA3600-MC at Anchortex
+**Meta description (160 characters):** Norix Tabla Premium is a laminate drum table with a pick resistant molded edge and a ballastable plinth base, in 18” and 36” [STRIKE inch ]diameters. Shop [STRIKE it at] Anchortex.
+**Current meta description:** Norix’s Tabla Premium Round Tables feature a high‑pressure laminate top, steel column base, and reinforced construction, Anchortex provides a leading selection of durable, anti‑ligature tables.
+## Notes and Questions
+  - Series section: same "About Norix Occasional and Side Tables" section as the TA1800 / TA3600 Tabla Standard tab.
+  - Weights: the current spec sheet (2025) says 39 lbs (TA1800-MC) and 112 lbs (TA3600-MC). The price list and our current description say 30 lbs and 86 lbs. I used the spec sheet; the variant weights (39 / 112) already match it.
+  - Price: our prices are $1,115.20 / $1,394 (TA1800-MC) and $1,671.20 / $2,089 (TA3600-MC). The current Norix price list says $1,492 and $2,235 list, so at 80% they would be $1,193.60 / $1,492 and $1,788 / $2,235. Would you like me to update them? [HL yes]
+  - Base color: our current page says Black; the Norix price list says Raven. I used Raven.
+  - Edge colors: our current page lists molded edge colors (Wild Cherry, Kensington Maple, Asian Sun, Montana Walnut, Graham Cracker, HM Innertone Light). The spec sheet refers to the Design Guide, so I left the edge colors out. Would you like them listed? [HL yes]
+  - Images: our three images are small (401×330, 272×391, and the laminate chart). Norix has 600×600 photos of each size in three laminates (for example Tabla_Premium_18_mw.jpg and Tabla_Premium_36_km.jpg). Would you like me to add them? [HL yes]
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+
+
+

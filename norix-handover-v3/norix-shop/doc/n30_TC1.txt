@@ -1,0 +1,80 @@
+# TC1 / TC2 / TE1 / TE2: Terra Tandem Seating
+**Product URL:** https://www.anchortex.com/products/norix-terra-tandem-seating-2-or-3-chairs
+**Manufacturer page:** https://norix.com/product/terra-22-tandem-seating/
+**Spec sheet:** TC1 / TC2 / TE1 / TE2 Terra 2 and 3 Seat Tandem
+## Recommended H1 and Subtitle
+**H1:** Norix Terra Upholstered Tandem Seating – TC1 / TC2 / TE1 / TE2
+**Current H1:** Norix Terra Durable Tandem Seating
+**Subtitle:** Two- and Three-Seat Upholstered Tandem Seating on a Welded Steel Sled Base, with 22” or 30” Seats and Open, Half, or Full Arms
+**Current subtitle:** Norix TC1, TC2, TE1, TE2 Terra Tandem Arm Chairs - 2-Seat or 3-Seat Connected Seating
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix Terra Tandem Seating** joins two or three upholstered Terra seats on one welded steel sled base, for lobbies and waiting rooms that need durable, safety-conscious seating. It comes in two-seat (TC1, TC2) and three-seat (TE1, TE2) units, with 22” or 30” seats and open arms, half arm panels, or full arm panels.
+The welded steel sled base sits on non-removable nylon glides, and the seat is fastened with tamper-resistant Torx hardware. [STRIKE Cushions are 2 lb density foam wrapped in fabric with concealed staples and double stitching, and a] A clean-out space between the seat and back makes cleaning easier. Arm caps are [STRIKE hardwood or polyurethane, ]fixed directly to the steel frame.
+  - **Frame:** Welded steel sled base frame
+  - **Cushions:** 2 lb density foam wrapped in fabric, double stitched with concealed staples
+  - **Arms:** Open arm, half arm, or full arm; half and full arm panels are MDF, foam, and fabric
+  - **Arm Caps:** Hardwood in Maple, Teak, or Walnut, or Raven polyurethane
+  - **Glides:** Non-removable nylon glides
+  - **Clean-Out Space:** Gap between the seat and back for easier cleaning
+  - **Tamper Resistant:** Seat fastened with Torx security hardware
+  - **Fabric:** Grades B through H, or customer’s own material (COM)
+  - **Frame Colors:** Metallic Silver or Black
+  - **Seats:** 2 seats (TC1, TC2) or 3 seats (TE1, TE2); 22” seats (TC1, TE1) or 30” seats (TC2, TE2)
+  - **Overall Width:** 50.5” (TC1), 66.5” (TC2), 74.5” (TE1), or 98.5” (TE2)
+  - **Overall Size:** 26”D, 34.8”H
+  - **Seat Height:** 19”
+  - **Weight:** 93 to 252.9 lbs, depending on model and arm style
+  - **Static Load Testing:** Tested to 750 lbs
+  - **Performance Standards:** Meets ANSI/BIFMA X5.4-2012; dynamic drop tested to twice the BIFMA X5.4 impact force (250 lbs from 18”)
+  - **Flammability Standards:** California Technical Bulletin 117, with an optional TB133 upholstery upgrade
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Soap and water or a stainless steel cleaner for the frame; follow the fabric maker’s instructions for the upholstery
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **TC1 – 2 Seats, 22”:** 50.5” wide; 93 lbs (open arm), 115.5 lbs (half arm), or 138 lbs (full arm)
+  - **TC2 – 2 Seats, 30”:** 66.5” wide; 118.6, 141.1, or 163.6 lbs
+  - **TE1 – 3 Seats, 22”:** 74.5” wide; 154.5, 184.5, or 214.5 lbs
+  - **TE2 – 3 Seats, 30”:** 98.5” wide; 192.9, 222.9, or 252.9 lbs
+  - **Options:** TB133 upholstery upgrade, bolt-down plate, and factory steel plate ballasting
+**Installation and Options**
+  - **Assembly:** None required
+  - **Bolt-Down:** Installation required for the bolt-down plate
+  - **Ballast:** Factory ballasting with a steel plate, 25 lbs for a 22” seat or 35 lbs for a 30” seat, specified at the time of order
+### [H2] Applications
+Norix Terra Tandem Seating suits waiting areas that need rows of upholstered seats with a strong, connected frame.
+Typical applications include:
+  - Lobbies and waiting rooms in hospitals and behavioral healthcare facilities
+  - Staff areas, offices, and visitation rooms
+  - Waiting areas in courts, police stations, and other public buildings
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Seating
+Norix makes seating for behavioral healthcare, correctional, and other high-use facilities, from lightweight stackable chairs for staff areas to heavy, ballastable lounge seating for patient and inmate areas. [HL Upholstered furniture is not meant for the most intensive-use environments.]
+The Norix seating range includes:
+  - **Stackable Chairs:** Integra, Progress, and Affinity
+  - **Guest and Lounge Seating:** Flux, Forté, Vesta, Hondo Nuevo, Ripple, Wink, and Toro
+  - **Indoor and Outdoor Seating:** Coupe, Flux, Pax, Kube, Goby, and Riptide
+  - **Upholstered Seating:** Forma, Element, Harmony, and Respite
+  - **Rockers and Stools:** Flux, Rocksmart, Mix-Up, and B-Side
+  - **Metal Seating:** VersaFrame, Boulder, and Terra
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (51 characters):** Norix Terra Upholstered Tandem Seating at Anchortex
+**Current meta title:** Norix Terra Durable Tandem Seating at Anchortex
+**Meta description (182 characters):** Norix Terra Tandem Seating is a two or three seat upholstered unit on a welded steel sled base, with 22” or 30” [STRIKE inch ]seats and three arm styles for waiting rooms. Shop [STRIKE it at ]Anchortex.
+**Current meta description:** Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.
+## Notes and Questions
+  - Series section: I used the "About Norix Seating" section from the C920 Progress Chair tab (based on the Norix Seating Guide). It already lists Affinity, Vesta, VersaFrame, and Terra.
+  - Use: the Norix Terra page says upholstered products like Terra "are not meant for your most intensive-use environments," so I wrote the applications for lobbies, waiting rooms, and staff areas rather than resident rooms.
+  - SKUs: the TC1 Open Arm and TC1 Half Arm variants both use SKU N700484-01, and the rest run -02 to -11. Should they be N700484-01 to -12? [HL Yes ]Please give me the SKUs to use. 
+  - Prices: all 12 variants are priced at the COM (customer’s own material) list price, for example TC1 Open Arm $2,528 list. Our description says "Price shown is for Grade B fabric," and the Grade B list prices are higher (for example TC1 $2,602 / $3,123 / $3,748, TC2 $3,123 / $3,748 / $4,497, TE1 $3,866 / $4,640 / $5,568, and TE2 $4,640 / $5,568 / $6,681 for open / half / full arm). Should the prices be Grade B, or should the text say the price is for COM?  [HL Grade B]
+  - Mixed tandem: Norix also makes Terra mixed tandem seating (TC3, TC4) with a 22” and a 30” seat on one frame. It is not on our page, so it is not mentioned.  [HL Mention briefly under options]
+  - Weights and sizes match the spec sheet and the worksheet (rows 271-282).
+  - Images: the 6 current images (600×600) show only the two-seat TC1 and TC2. Norix has no separate three-seat photos on its website; it does have a hospital waiting room photo with Terra seating (Terra_Norix_Hospital_WaitingHR.jpg, 1400×788). Would you like me to add it?   [HL Yes, if you think it is helpful to customers]
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+
+
+

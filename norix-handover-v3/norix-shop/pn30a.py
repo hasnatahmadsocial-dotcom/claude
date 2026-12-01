@@ -85,6 +85,7 @@ add(tab='TA1800-MC / TA3600-MC - Tabla Premium Round Table',short='TA1800-MC / T
   '**Height:** 18”',
   '**Weight:** 39 lbs (TA1800-MC) or 112 lbs (TA3600-MC)',
   LAMS,
+  '**Molded Edge Colors:** Wild Cherry, Kensington Maple, Asian Sun, Montana Walnut, Graham Cracker, or HM Innertone Light; the edge color coordinates with the laminate',
   '**Base Color:** Raven',
   '**Static Load Testing:** Tested to 750 lbs',
   GG, LAM_CLEAN, W10, IND, USA],

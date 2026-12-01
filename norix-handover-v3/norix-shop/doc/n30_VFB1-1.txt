@@ -1,0 +1,70 @@
+# VFB1-1 / VFB0-1: VersaFrame Modular Seating
+**Product URL:** https://www.anchortex.com/products/norix-versaframe-modular-seating-chair-single-or-muli-chairs-vfb1-1-vfb0-1
+**Manufacturer page:** https://norix.com/product/versaframe/
+**Spec sheet:** VFB1-1 / VFB0-1 VersaFrame Modular Seating
+## Recommended H1 and Subtitle
+**H1:** Norix VersaFrame Modular Steel Beam Seating – VFB1-1 / VFB0-1
+**Current H1:** Norix Versaframe - Modular Seating Chair - Single or Multi Seats - Models VFB1-1 / VFB0-1
+**Subtitle:** Molded Seats on a Modular Steel Frame, Sold as a Single Seat or Add-On Seats to Build Rows of Any Length
+**Current subtitle:** Norix VFB1-1/VFB0-1 VersaFrame Modular Seating - Single Chair or Multi-Seat Tandem Seating
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix VersaFrame Modular Seating** puts one-piece molded seats on a heavy-duty steel frame that can stand alone as a single seat or be extended into a row of any length. Start with a single seat (VFB1-1) and add as many add-on seats (VFB0-1) as the space needs, for waiting areas, lobbies, and dayrooms in correctional and behavioral healthcare facilities.
+Each seat is rotationally molded from high-impact polyethylene and attaches to the frame through molded-in threaded steel inserts, so the seat cannot be pried off. The frame ships flat packed to cut down on packaging, and it can be bolted to the floor or set on non-removable glides, with optional cuff rings.
+  - **Frame:** Square 16-gauge steel tube, bent and welded for modular in-line seating, with 14-gauge steel seat plates
+  - **Seats:** One-piece seat and back, rotationally molded from high-impact polyethylene with UV stabilizers
+  - **Tamper Resistant:** Molded-in threaded steel inserts attach each seat to the frame
+  - **TruColor Polymer:** Fully compounded color for consistent color and durability
+  - **Chemical Resistance:** Resists blood, vinegar, urine, feces, salt solution, and chlorine solution
+  - **Seat Size:** 18” seat height, 17” seat width, 16” seat depth
+  - **Overall Size:** 31.5”H, 25”D, 24” arm height; 23” wide (single seat) or 21” wide for each add-on seat
+  - **Weight:** 45 lbs (single seat) or 37 lbs (add-on seat)
+  - **Colors:** Twilight, Cove, Sage, Clay, Sand, or Dove; extended colors Citrus, Tranquil, Malibu, Cobalt, Wisteria, LUX Ivory, and LUX Onyx are also available
+  - **Frame Color:** Black
+  - **Static Load Testing:** Tested to 1,000 lbs
+  - **Performance Standards:** Dynamic drop tested to twice the ANSI/BIFMA X5.4 impact force (250 lbs from 18”)
+  - **Flammability Standards:** California Technical Bulletin 133; UL 1056; ASTM E1537; NFPA 261
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Soap and water for the powder-coated frame; Simple Green or a similar cleaner for the seats, which can also be cleaned with bleach and water solutions and hospital-grade disinfectants
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **VFB1-1 – Single Seat:** Stand-alone seat with frame, 23” wide, 45 lbs
+  - **VFB0-1 – Add-On Seat:** Adds one seat to a row, 21” wide, 37 lbs
+  - **Options:** Bolt-down kit, non-removable glides, and cuff rings
+**Installation and Options**
+  - **Assembly:** Ships flat packed and requires assembly; see Norix instructions
+  - **Bolt-Down:** Fasten to the floor for bolt-down use; floor mounting hardware is included
+### [H2] Applications
+Norix VersaFrame Modular Seating suits waiting areas and dayrooms where the number of seats or the room layout may change.
+Typical applications include:
+  - Waiting areas, lobbies, and visitation rooms in correctional and detention facilities
+  - Intake and holding areas, with optional cuff rings
+  - Dayrooms and waiting rooms in behavioral healthcare facilities
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Seating
+Norix makes seating for behavioral healthcare, correctional, and other high-use facilities, from lightweight stackable chairs for staff areas to heavy, ballastable lounge seating for patient and inmate areas.
+The Norix seating range includes:
+  - **Stackable Chairs:** Integra, Progress, and Affinity
+  - **Guest and Lounge Seating:** Flux, Forté, Vesta, Hondo Nuevo, Ripple, Wink, and Toro
+  - **Indoor and Outdoor Seating:** Coupe, Flux, Pax, Kube, Goby, and Riptide
+  - **Upholstered Seating:** Forma, Element, Harmony, and Respite
+  - **Rockers and Stools:** Flux, Rocksmart, Mix-Up, and B-Side
+  - **Metal Seating:** VersaFrame, Boulder, and Terra
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (56 characters):** Norix VersaFrame Modular Steel Beam Seating at Anchortex
+**Current meta title:** Norix Versaframe - Modular Seating Chair - Single or Multi Seats - Models VFB1-1 / VFB0-1 at Anchortex
+**Meta description (174 characters):** Norix VersaFrame is modular steel beam seating with molded seats, sold as a single seat plus add-on seats to build rows of any length for waiting areas. Shop [STRIKE it at ]Anchortex.
+**Current meta description:** Norix Versaframe Modular Seating Chair is available in Single or Multi Seats configurations. Anchortex specializes in safety‑focused furniture engineered for behavioral health settings.
+## Notes and Questions
+  - Series section: I used the "About Norix Seating" section from the C920 Progress Chair tab (based on the Norix Seating Guide). It already lists Affinity, Vesta, VersaFrame, and Terra.
+  - Width: the spec sheet does not give an overall width. The price list says 23” for the single seat and 21” for each add-on seat, which matches our current page and the worksheet. The worksheet width for both rows is blank (rows 283-284); 23 and 21 would fill it.  [HL Do you mean add 23 or 21 to the variant descriptions? I think we do not need it.  Note that the seat are the same size but the add-on has a narrower overall size because it only has a single leg.]
+  - Assembly: the spec sheet says VersaFrame ships flat packed and requires assembly, so I did not use "No assembly is required."
+  - Prices checked: $660 (VFB1-1) and $588 (VFB0-1) are 80% of the Norix list prices of $825 and $735 (compare-at $825 and $735). No change.
+  - Options: the price list shows the bolt-down kit at no charge and cuff rings at $100 (list). They are in the text but are not variants.
+  - Images: the 5 current images are kept (1 to 4 seats and a seat color chart). The chart file is named "Norix_Oasis_Seat_Palette," but it shows the six VersaFrame seat colors. Norix also has a waiting area photo (Versframe_waitingarea_sand.jpg, 1920×1440). Would you like me to add it? [HL yes]
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+

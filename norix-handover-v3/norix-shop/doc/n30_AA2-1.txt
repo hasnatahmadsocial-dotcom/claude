@@ -1,0 +1,74 @@
+# AA2-1 / AA2-2: Affinity Armless Chair
+**Product URL:** https://www.anchortex.com/products/norix-affinity-armless-steel-frame-chair-aa2-1-aa2
+**Manufacturer page:** https://norix.com/product/affinity-armless-chair/
+**Spec sheet:** A2 Affinity Armless Chair
+## Recommended H1 and Subtitle
+**H1:** Norix Affinity Stackable Steel-Frame Armless Chair – AA2-1 / AA2-2
+**Current H1:** Norix Affinity Durable Armless Steel-Frame Chair -  AA2-1 / AA2
+**Subtitle:** Stackable Armless Chair with a Welded Steel Frame and an Upholstered Seat, with an Upholstered or Wood Back
+**Current subtitle:** Norix AA2-1/AA2-2 Affinity Armless Chair
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix Affinity Armless Chair** is a stackable steel-frame chair with a simple, traditional look, for lobbies, meeting rooms, and dining areas. It comes with an upholstered seat and either an upholstered back (AA2-1) or a solid wood back in Maple or Walnut (AA2-2).
+[STRIKE Each chair has a fully welded steel frame with a full steel seat pan, and the seat cushion is 1” foam wrapped in fabric with concealed staples; cushions can be replaced in the field. Secure attachments use Torx security hardware, the chair stacks thanks to its leg shape, and injection-molded glides protect the floor.]
+  - **Frame:** Welded steel frame with a full steel seat pan
+  - **Cushions:** 1” foam wrapped in fabric with concealed staples; field-replaceable
+  - **Tamper Resistant:** Secure attachments with Torx security hardware
+  - **Glides:** Injection-molded glides
+  - **Stackable:** Leg shape lets the chairs stack
+  - **Fabric:** Grades B through H, or customer’s own material (COM)
+  - **Frame Color:** Metallic Silver
+  - **Wood Back Colors:** Maple or Walnut
+  - **Seat Size:** 17.4” seat height, 18.5” seat width
+  - **Overall Size:** 20.3”W×22.8”D×32.1” to 32.5”H
+  - **Weight:** 20 lbs
+  - **Static Load Testing:** Tested to 500 lbs
+  - **Performance Standards:** Meets ANSI/BIFMA X5.4-2012
+  - **Flammability Standards:** California Technical Bulletin 117, with an optional TB133 upholstery upgrade for the fully upholstered chair
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Soap and water or a stainless steel cleaner for the frame; follow the fabric maker’s instructions for the upholstery
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **AA2-1 – Upholstered Back:** Upholstered seat and back
+  - **AA2-2 – Wood Back:** Upholstered seat with a Maple or Walnut wood back
+  - **Options:** Ganging bracket, and TB133 upholstery upgrade (fully upholstered chair only)
+**Installation and Options**
+  - **Assembly:** None required
+### [H2] Applications
+The Norix Affinity Armless Chair suits lobbies, meeting rooms, and dining areas that need a light, stackable chair with a strong frame. [HL Upholstered furniture is not meant for the most intensive-use environments.]
+Typical applications include:
+  - Lobbies, waiting rooms, and meeting rooms
+  - Dining areas and multipurpose rooms in behavioral healthcare facilities
+  - Staff areas and offices
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Seating
+Norix makes seating for behavioral healthcare, correctional, and other high-use facilities, from lightweight stackable chairs for staff areas to heavy, ballastable lounge seating for patient and inmate areas.
+The Norix seating range includes:
+  - **Stackable Chairs:** Integra, Progress, and Affinity
+  - **Guest and Lounge Seating:** Flux, Forté, Vesta, Hondo Nuevo, Ripple, Wink, and Toro
+  - **Indoor and Outdoor Seating:** Coupe, Flux, Pax, Kube, Goby, and Riptide
+  - **Upholstered Seating:** Forma, Element, Harmony, and Respite
+  - **Rockers and Stools:** Flux, Rocksmart, Mix-Up, and B-Side
+  - **Metal Seating:** VersaFrame, Boulder, and Terra
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (63 characters):** Norix Affinity Stackable Steel-Frame Armless Chair at Anchortex
+**Current meta title:** Norix Affinity Durable Armless Steel-Frame Chair - AA2-1 / AA2 at Anchortex
+**Meta description (178 characters):** Norix Affinity Armless Chair is a stackable welded steel-frame chair with an upholstered seat and an upholstered or wood back, for lobbies and dining areas. Shop[STRIKE  it at ]Anchortex.
+**Current meta description:** Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.
+## Notes and Questions
+  - Series section: I used the "About Norix Seating" section from the C920 Progress Chair tab (based on the Norix Seating Guide). It already lists Affinity, Vesta, VersaFrame, and Terra.
+  - H1: our current H1 says "AA2-1 / AA2" (the second model number is cut off). I used AA2-1 / AA2-2.
+  - Worksheet: the title on row 287 says "Norix Attenda Wall-Mounted Desk - ATN620 / ATN621 / ATN625." It should be the Affinity Armless Chair (row 288 has the right title).
+  - [HL Note that row # changes when the file is sorted]
+  - [HL This is probably a sorting error. Make a brief comment on the spreadsheet]
+  - Prices: both variants are priced at the COM (customer’s own material) list price ($678 upholstered back, $713 wood back). Our description says "Price shown is for Grade B fabric," and the Grade B list prices are $709 and $742 (80%: $567.20 and $593.60). Should the prices be Grade B, or should the text say the price is for COM? [HL Grade B]
+  - Model numbers: the Norix spec sheet calls the chair "A2"; the price list and our variants use AA2-1 and AA2-2. I used AA2-1 and AA2-2.
+  - Images: the 4 current images are kept. One is smaller than 500×500 (397×511) and the wood color chart is 283×215. Norix also has a photo of the armless chair with a wood back and upholstered seat in Taupe (affinity_armless_wn_up_taupe.jpg, 600×600). Would you like me to add it? [HL yes]
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+
+
+
