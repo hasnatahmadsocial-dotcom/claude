@@ -40,7 +40,8 @@ def doctext(path):
     L=[];on=False
     for line in open(path,encoding='utf-8'):
         line=line.rstrip('\n')
-        if line.startswith('Headings marked'): on=True; continue
+        if line.startswith(('## Revised Product Description','## Product Description')): on=True; continue
+        if 'Headings marked [H2]' in line: continue
         if line.startswith('## Meta Title'): break
         if not on: continue
         x=re.sub(r'\[STRIKE [^\]]*\]','',line); x=re.sub(r'\[HL ([^\]]*)\]',r'\1',x)
