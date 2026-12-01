@@ -1,0 +1,77 @@
+# TA1 / TA2: Terra Steel-Frame Arm Chair
+**Product URL:** https://www.anchortex.com/products/norix-terra-steel-frame-arm-chairs-ta1-ta2
+**Manufacturer page:** https://norix.com/product/terra-22-lounge-arm-open-arm/
+**Spec sheet:** TA1 / TA2 Terra Sled Base Chair
+## Recommended H1 and Subtitle
+**H1:** Norix Terra Upholstered Steel Sled Base Arm Chair – TA1 / TA2
+**Current H1:** Norix Terra Durable Steel-Frame Arm Chairs - TA1 / TA2
+**Subtitle:** Upholstered Lounge Chair with a Welded Steel Frame, in 22” or 30” Seat Widths and Open, Half, or Full Arms
+**Current subtitle:** Norix TA1/TA2 Terra Arm Chairs
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix Terra Arm Chair** is an upholstered lounge chair on a welded steel sled base, made for lobbies and waiting rooms that need durable, safety-conscious seating. It comes with a standard 22” seat (TA1) or a wide 30” seat (TA2), and with open arms, half arm panels, or full arm panels.
+The welded steel sled base sits on non-removable nylon glides, and the seat is fastened with tamper-resistant Torx hardware. [STRIKE Cushions are 2 lb density foam wrapped in fabric with concealed staples and double stitching, and a] A clean-out space between the seat and back makes cleaning easier. Arm caps are [STRIKE hardwood or polyurethane,] fixed directly to the steel frame.
+  - **Frame:** Welded steel sled base frame
+  - **Cushions:** 2 lb density foam wrapped in fabric, double stitched with concealed staples
+  - **Arms:** Open arm, half arm, or full arm; half and full arm panels are MDF, foam, and fabric
+  - **Arm Caps:** Hardwood in Maple, Teak, or Walnut, or Raven polyurethane
+  - **Glides:** Non-removable nylon glides
+  - **Clean-Out Space:** Gap between the seat and back for easier cleaning
+  - **Tamper Resistant:** Seat fastened with Torx security hardware
+  - **Fabric:** Grades B through H, or customer’s own material (COM)
+  - **Frame Colors:** Metallic Silver or Black
+  - **Seat Width:** 22” (TA1) or 30” (TA2)
+  - **Overall Size:** 26.5”W (TA1) or 34.5”W (TA2), 26”D, 34.8”H
+  - **Seat Height:** 19”
+  - **Weight:** TA1 51.5 lbs (open arm), 66.5 lbs (half arm), or 81.5 lbs (full arm); TA2 64.3, 79.3, or 94.3 lbs
+  - **Static Load Testing:** Tested to 750 lbs
+  - **Performance Standards:** Meets ANSI/BIFMA X5.4-2012; dynamic drop tested to twice the BIFMA X5.4 impact force (250 lbs from 18”)
+  - **Flammability Standards:** California Technical Bulletin 117, with an optional TB133 upholstery upgrade
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Soap and water or a stainless steel cleaner for the frame; follow the fabric maker’s instructions for the upholstery
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **TA1 – 22” Seat:** Open, half, or full arm; 26.5” wide
+  - **TA2 – 30” Seat:** Open, half, or full arm; 34.5” wide
+  - **Options:** TB133 upholstery upgrade, bolt-down plate, and factory steel plate ballasting
+**Installation and Options**
+  - **Assembly:** None required
+  - **Bolt-Down:** Installation required for the bolt-down plate
+  - **Ballast:** Factory ballasting with a steel plate, 25 lbs for a 22” seat or 35 lbs for a 30” seat, specified at the time of order
+### [H2] Applications
+The Norix Terra Arm Chair suits public and staff areas that want upholstered comfort with a stronger frame and fewer weak points than typical upholstered seating. [HL Upholstered furniture is not meant for the most intensive-use environments.]
+Typical applications include:
+  - Lobbies and waiting rooms in hospitals and behavioral healthcare facilities
+  - Staff areas, offices, and visitation rooms
+  - Waiting areas in courts, police stations, and other public buildings
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Seating
+Norix makes seating for behavioral healthcare, correctional, and other high-use facilities, from lightweight stackable chairs for staff areas to heavy, ballastable lounge seating for patient and inmate areas.
+The Norix seating range includes:
+  - **Stackable Chairs:** Integra, Progress, and Affinity
+  - **Guest and Lounge Seating:** Flux, Forté, Vesta, Hondo Nuevo, Ripple, Wink, and Toro
+  - **Indoor and Outdoor Seating:** Coupe, Flux, Pax, Kube, Goby, and Riptide
+  - **Upholstered Seating:** Forma, Element, Harmony, and Respite
+  - **Rockers and Stools:** Flux, Rocksmart, Mix-Up, and B-Side
+  - **Metal Seating:** VersaFrame, Boulder, and Terra
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (58 characters):** Norix Terra Upholstered Steel-Frame Arm Chair at Anchortex
+**Current meta title:** Norix Terra Durable Steel-Frame Arm Chairs - TA1 / TA2 at Anchortex
+**Meta description (175 characters):** Norix Terra is an upholstered arm chair on a welded steel sled base, with 22” or 30” [STRIKE inch ]seats and open, half, or full arms for lobbies and waiting rooms. Shop [STRIKE it at ]Anchortex.
+**Current meta description:** Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.
+## Notes and Questions
+  - Series section: I used the "About Norix Seating" section from the C920 Progress Chair tab (based on the Norix Seating Guide). It already lists Affinity, Vesta, VersaFrame, and Terra.
+  - Use: the Norix Terra page says upholstered products like Terra "are not meant for your most intensive-use environments," so I wrote the applications for lobbies, waiting rooms, and staff areas rather than resident rooms.
+  - SKUs: the TA1 Open Arm and TA1 Half Arm variants both use SKU N700483-01, and the rest run -02 to -05. Should they be N700483-01 to -06? [HL Yes ]Please give me the SKUs to use.
+  - Prices: all 6 variants are priced at the COM (customer’s own material) list price, for example TA1 Open Arm $1,450 list. Our description says "Price shown is for Grade B fabric," and the Grade B list prices are higher (TA1 $1,487 / $1,784 / $2,142 and TA2 $1,784 / $2,142 / $2,569 for open / half / full arm). Should the prices be Grade B, or should the text say the price is for COM? [HL Grade B]
+  - H1: I removed "Durable" and described the chair as upholstered on a steel sled base, the Norix name for this frame.
+  - Weights and sizes match the spec sheet and the worksheet (rows 265-270).
+  - Images: the 6 current images are kept (one for each model and arm style, 500×500). Norix also has a hospital waiting room photo with Terra chairs (Terra_Norix_Hospital_WaitingHR.jpg, 1400×788). Would you like me to add it? [HL yes]
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+
+
+

@@ -688,3 +688,7 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **HONDO NUEVO BATCH COMPLETE Dec 1: all 13 live.** Re-check of all 4 Forté + 13 Hondo pages vs after-baselines: ISSUES none on all 17.
 - Open for Andrew: CA4200 / FO2727 molded / FO2727 wood (no marks yet); HN805R note "examples of factual errors to correct on ADS" (Hondo is out of ADS scope so far: Hondo pages were not live on ANC before, now they are); optional bases-chart alt (shared HN845/HN885, says "HN885 Footstool").
 - NEXT: 11/30 batch (Andrew has commented; B-Side tab not in original doc).
+
+## NORIX 11/30 BATCH -> SHOPIFY (Dec 1)
+- Source norix-shop/pn30a.py (= norix-nov30/pn30.py + Andrew Dec 1: all MDs "Shop Anchortex." + inch marks). HTML: `python3 -I norix-shop/gen30.py "<tab prefix>" "$PWD/shopify-html/X.html" "$PWD/norix-shop/doc/n30_<tab>.txt"`. Doc texts norix-shop/doc/n30_*.txt (B-Side has no tab in the original doc). Baselines baselines/norix-nov30/.
+- **TA1800/TA3600 Tabla Standard set GIVEN Dec 1**: shopify-html/TA1800.html (doc diff none); PRICES Andrew "yes": TA1800 757.60/947 -> 795.20/994, TA3600 1141.60/1427 -> 1198.40/1498 (PRICE changed = expected); weights 30/110 already; photos "yes": all 8 Norix Tabla_Basic 600x600 (18/36 x Kensington Maple, Wild Cherry, Asian Sun, Montana Walnut) images/norix-ta1800/; keep 3 old (chart last) -> 11 images. id 8844422283500. Sheet ANC rows: TA1800 260? (check row by SKU N700461-01/-02).

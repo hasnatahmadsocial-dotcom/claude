@@ -1,0 +1,65 @@
+# TA1800 / TA3600: Tabla Standard Round Table
+**Product URL:** https://www.anchortex.com/products/norix-ta1800-ta3600-tabla-standard-round-tables
+**Manufacturer page:** https://norix.com/product/tabla-standard-drum-tables/
+**Spec sheet:** TA1800 / TA3600 Tabla Basic Drum Tables
+## Recommended H1 and Subtitle
+**H1:** Norix Tabla Standard Round Laminate Drum Table – TA1800 / TA3600
+**Current H1:** Norix Standard Tabla - Round Table with Laminate Top - Models TA1800/TA3600
+**Subtitle:** Fully Wrapped Laminate Drum Table in 18” and 36” Diameters for Lobbies, Waiting Rooms, and Dayrooms
+**Current subtitle:** Norix TA1800/TA3600 Standard Tabla Round Table - 18" or 36" Top Diameter
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix Tabla Standard Round Table** is a fully wrapped laminate drum table that adds a warmer, more residential look to lobbies, waiting rooms, and common areas in behavioral healthcare and correctional facilities. It comes in a small 18” diameter size that works as a side table and a large 36” diameter size for the center of a seating group.
+An internal rib structure adds strength, and the closed drum shape is a ligature resistant design with no internal openings. The table can be ordered with a bolt-down plate or factory ballasting, or ballasted on site with dry sand or gravel.
+  - **Construction:** Fully wrapped laminate drum with an internal rib structure for strength and durability
+  - **Safety:** Ligature resistant design with no internal openings
+  - **Top Diameter:** 18” (TA1800) or 36” (TA3600)
+  - **Height:** 18”
+  - **Weight:** 30 lbs (TA1800) or 110 lbs (TA3600)
+  - **Laminate Colors:** Wild Cherry, Kensington Maple, Asian Sun, Montana Walnut, Palisades Oak, Calcutta Marble, or Black Alicante
+  - **Static Load Testing:** Tested to 750 lbs
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Simple Green or a similar cleaner for routine cleaning
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **TA1800 – Small:** 18” diameter, 18” high, 30 lbs
+  - **TA3600 – Large:** 36” diameter, 18” high, 110 lbs
+  - **Options:** Bolt-down plate and factory ballasting (50 lbs), both specified at the time of order
+**Installation and Options**
+  - **Assembly:** None required
+  - **Ballast:** The TA1800 can be ballasted with up to 50 lbs and the TA3600 with up to 100 lbs of dry sand or gravel (not supplied by Norix), or order factory ballasting
+### [H2] Applications
+The Norix Tabla Standard Round Table suits rooms where people sit and wait, and where a table has to look residential but stand up to hard use.
+Typical applications include:
+  - Lobbies, waiting rooms, and visitation areas
+  - Dayrooms and lounges in behavioral healthcare facilities and psychiatric hospitals
+  - Common areas in correctional facilities, transitional housing, and shelters
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Occasional and Side Tables
+Norix makes small tables for lobbies, waiting rooms, and dayrooms in behavioral healthcare and correctional facilities, sized to sit beside lounge seating. They are built without loose parts or open cavities, and most of them can be ballasted or bolted down.
+The Norix occasional and side tables include:
+  - **Tabla:** Fully wrapped laminate round and rectangle tables, in a Standard version or a Premium version with a molded edge and a molded plinth base
+  - **Toro:** A one-piece TruGrain polymer side table with the look of natural wood
+  - **B-Side:** A one-piece molded round or square piece that works as a side table or a stool
+  - **Forté:** Occasional tables with a laminate top on a molded or wood base
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (50 characters):** Norix Tabla Standard Round Drum Table at Anchortex
+**Current meta title:** Norix Standard Tabla - Round Table with Laminate Top - Models TA1800/TA3600 at Anchortex
+**Meta description (174 characters):** Norix Tabla Standard is a fully wrapped laminate drum table in 18” and 36” [STRIKE  inch ]diameters, with a ligature resistant design for lobbies and waiting rooms. Shop[STRIKE  it at] Anchortex.  [HL  [use Shop Anchortex going forward]]
+**Current meta description:** Norix’s Standard Tabla Round Table with Laminate Top offers durable functionality to lobbies and other indoor spaces. Anchortex supports behavioral health facilities with durable furniture solutions.
+## Notes and Questions
+  - New series section: the four table products in this batch (Tabla Standard, Tabla Premium, Toro Table, and B-Side) share a new "About Norix Occasional and Side Tables" section based on the Norix Tables Guide and product pages. It has no links to individual products. I did not use the "About Norix Dayroom and Dining Tables" section because these are small occasional tables, not dining tables. Please review it here; any changes will be applied to all four tabs.
+  - Name: Norix calls this the "Basic" drum table on the spec sheet and the "Standard" version on its website and price list. I kept "Standard," which matches the URL and the Premium page.
+  - Weights: the current spec sheet (2025) says 30 lbs (TA1800) and 110 lbs (TA3600). The price list and our current description say 25 lbs and 75 lbs. I used the spec sheet; the variant weights (30 / 110) already match it.
+  - Price: our prices are $757.60 / $947 (TA1800) and $1,141.60 / $1,427 (TA3600). The current Norix price list says $994 and $1,498 list, so at 80% they would be $795.20 / $994 and $1,198.40 / $1,498. Would you like me to update them? [HL yes]
+  - Ballast: the spec sheet says the TA3600 can take up to 100 lbs of ballast; factory ballasting is 50 lbs. Our page lists only the 50 lb factory option.
+  - Options: bolt-down plate ($87 list) and factory ballasting ($84 list) are in the text but are not variants.
+  - Images: our three images are small (423×368, 284×391, and the laminate chart). Norix has 600×600 photos of each size in four laminates (for example Tabla_Basic_18_km.jpg and Tabla_Basic_36_asun.jpg). Would you like me to add them?  [HL yes]
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+
+
+

@@ -1,0 +1,75 @@
+# VA600: Vesta Guest Arm Chair
+**Product URL:** https://www.anchortex.com/products/norix-va600-vesta-guest-arm-chair-n700383
+**Manufacturer page:** https://norix.com/product/vesta-guest-seating-arm-chair/
+**Spec sheet:** VA600 Vesta Guest Arm Chair
+## Recommended H1 and Subtitle
+**H1:** Norix Vesta Molded Guest Arm Chair – VA600
+**Current H1:** Norix Vesta - Guest Chair with Arm Rests - One-Piece Rotationally-Molded - Model VA600
+**Subtitle:** One-Piece Rotationally Molded Arm Chair with a Ballast Port and Optional Upholstered Seat, for Dayrooms and Lounges
+**Current subtitle:** Norix Furniture Vesta Series VA600 Guest Arm Chair - Unupholstered or with Upholstered Seat and Back
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix Vesta Guest Arm Chair** is a one-piece, rotationally molded arm chair with curved, sweeping lines that fully contact the floor, for dayrooms, lounges, and waiting areas in behavioral healthcare and correctional facilities. Its ligature resistant design has no internal openings.
+The lightly textured surface is easy to clean with bleach solutions and hospital-grade disinfectants, and tamper-resistant steel-encased nylon glides protect the floor. A molded-in access port with a threaded screw cap lets you ballast the chair with up to 100 lbs of dry sand or gravel, and an optional upholstered seat adds cushioning.
+  - **Construction:** One-piece, rotationally molded high-impact polyethylene with UV stabilizers and a lightly textured, maintenance-free surface
+  - **Safety:** Ligature resistant design with no internal openings
+  - **Glides:** Tamper-resistant steel-encased nylon glides protect floors
+  - **Ballast Port:** Molded-in access port with a threaded screw cap
+  - **TruColor Polymer:** Fully compounded color for consistent color and durability
+  - **Chemical Resistance:** Resists blood, vinegar, urine, feces, salt solution, and chlorine solution
+  - **Optional Upholstery:** Upholstered seat in fabric grades B through H or COM
+  - **Overall Size:** 24”W×26.6”D×33”H
+  - **Seat:** 18.2” seat height, 19” seat width
+  - **Arm Height:** 25.7”
+  - **Weight:** 30 lbs
+  - **Colors:** Twilight, Cove, Sage, Clay, Sand, or Dove; extended colors Citrus, Tranquil, Malibu, Cobalt, Wisteria, LUX Ivory, and LUX Onyx are also available
+  - **Static Load Testing:** Tested to 750 lbs
+  - **Performance Standards:** Dynamic drop tested to twice the BIFMA X5.4 impact force (250 lbs from 18”)
+  - **Flammability Standards (Not Upholstered):** California Technical Bulletins 133 and 117; UL 1056; ASTM E1537
+  - **Flammability Standards (Upholstered):** California Technical Bulletin 117, with an optional TB133 upholstery upgrade
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Simple Green or a similar cleaner for routine cleaning; bleach and water solutions and hospital-grade disinfectants such as Virex, Wexcide, or Oxivir Five 16 can be used per the manufacturer’s instructions
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **VA600 – Not Upholstered:** One-piece molded arm chair, 30 lbs
+  - **VA600 – Upholstered (Grade B):** Molded arm chair with an upholstered seat
+  - **Options:** Bolt-down kit (C011-053), factory ballasting (50 lbs), and TB133 upholstery upgrade
+**Installation and Options**
+  - **Assembly:** None required
+  - **Ballast:** Can be ballasted on site with up to 100 lbs of dry sand or gravel (not supplied by Norix), or order factory ballasting (50 lbs)
+### [H2] Applications
+The Norix Vesta Guest Arm Chair suits rooms where people sit for a while, and where a chair has to be safe, heavy, and easy to clean.
+Typical applications include:
+  - Dayrooms, lounges, and activity rooms in behavioral healthcare facilities and psychiatric hospitals
+  - Lobbies, waiting rooms, and visitation areas
+  - Dayrooms and visitation rooms in correctional and detention facilities
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Seating
+Norix makes seating for behavioral healthcare, correctional, and other high-use facilities, from lightweight stackable chairs for staff areas to heavy, ballastable lounge seating for patient and inmate areas.
+The Norix seating range includes:
+  - **Stackable Chairs:** Integra, Progress, and Affinity
+  - **Guest and Lounge Seating:** Flux, Forté, Vesta, Hondo Nuevo, Ripple, Wink, and Toro
+  - **Indoor and Outdoor Seating:** Coupe, Flux, Pax, Kube, Goby, and Riptide
+  - **Upholstered Seating:** Forma, Element, Harmony, and Respite
+  - **Rockers and Stools:** Flux, Rocksmart, Mix-Up, and B-Side
+  - **Metal Seating:** VersaFrame, Boulder, and Terra
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (55 characters):** Norix Vesta Molded Guest Arm Chair - VA600 at Anchortex
+**Current meta title:** Norix Vesta - Guest Chair with Arm Rests - One-Piece Rotationally-Molded - Model VA600 at Anchortex
+**Meta description (178 characters):** Norix Vesta Guest Arm Chair is a one-piece molded arm chair with a ligature resistant design, a ballast port, and an optional upholstered seat for dayrooms. Shop[STRIKE  it at] Anchortex.
+**Current meta description:** Norix’s Vesta Guest Chair with Arm Rests features an anti-ligature design with no internal openings. Anchortex specializes in safety‑focused furniture engineered for behavioral health settings.
+## Notes and Questions
+  - Series section: I used the "About Norix Seating" section from the C920 Progress Chair tab instead of our current "About Norix Vesta Seating Series" paragraphs, which describe the guest and lounge chairs together. The new copy explains each chair on its own.
+  - Prices checked: $587.20 (not upholstered) and $1,074.40 (upholstered, Grade B) are 80% of the Norix list prices of $734 and $1,343 (compare-at $734 and $1,343). No change.
+  - Upholstered variant: our page sells the Grade B upholstered seat. The price list also has grades C through H and COM. Would you like any of them as variants? [HL No] If yes, please give me the SKUs.
+  - Options: the price list shows the bolt-down kit (C011-053) at $100 and factory ballasting (50 lbs) at $84 (list). They are in the text but are not variants.
+  - Weight and size match the spec sheet and the worksheet (rows 289-290: 30 / 26.6 / 24 / 33).
+  - Images: the 7 current images are kept. The first image shows the chair in Lagoon, a color Norix no longer lists. Norix has a 600×600 photo in Twilight (Vesta_Guest_Arm_Twilight_web.jpg). Would you like me to replace the Lagoon photo with it? [HL yes]
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+
+
+

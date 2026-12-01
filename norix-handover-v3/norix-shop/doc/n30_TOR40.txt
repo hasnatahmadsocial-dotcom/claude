@@ -1,0 +1,68 @@
+# TOR40: Toro Table
+**Product URL:** https://www.anchortex.com/products/norix-tor40-toro-table
+**Manufacturer page:** https://norix.com/product/toro-table/
+**Spec sheet:** TOR40 Toro Table
+## Recommended H1 and Subtitle
+**H1:** Norix Toro TruGrain Wood-Look Side Table – TOR40
+**Current H1:** Norix Toro Durable Table - TOR40
+**Subtitle:** One-Piece Seamless Polymer Side Table with the Look of Natural Wood, for Lounges, Lobbies, and Patient Rooms
+**Current subtitle:** Norix TOR40 Toro Table
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The **Norix Toro Table** is a one-piece side table made from Norix TruGrain polymer, which looks like natural wood but has none of its weak points. It gives lounges, lobbies, and patient rooms a warm, residential look, and it matches the Toro Lounge Chair.
+The seamless, one-piece construction is structurally reinforced for durability, impact resistance, and security, with rounded edges for safety. It resists fluids, tampering, infestation, and contraband better than wood, stands up to hospital-grade disinfectants, and contains at least 30% recycled content.
+  - **Construction:** One-piece, 100% seamless polymer, structurally reinforced for durability, impact resistance, and security
+  - **TruGrain Polymer:** Replicates the texture and color of natural wood for a residential, non-institutional look
+  - **Safety:** Rounded edges
+  - **Recycled Content:** At least 30%
+  - **Overall Size:** 20”W×20”D×19.2”H
+  - **Top Size:** 16.3”W×18”D
+  - **Weight:** 18 lbs
+  - **Colors:** Harvest, Biscotti, or Java
+  - **Static Load Testing:** Tested to 750 lbs
+  - **Performance Standards:** Dynamic drop tested to twice the BIFMA X5.4 impact force (250 lbs from 18”)
+  - **Flammability Standards:** California Technical Bulletins 133 and 117; UL 1056; ASTM E1537
+  - **Environmental Certification:** GREENGUARD and GREENGUARD Gold
+  - **Cleaning:** Simple Green or a similar cleaner with a soft damp cloth; hospital-grade disinfectants such as Virex, Wexcide, or Oxivir Five 16 can be used per the manufacturer’s instructions
+  - **Warranty:** 10-year limited replacement warranty
+  - **Intended Use:** Indoor use only
+  - **Country of Manufacture:** USA
+**Available Models and Options**
+  - **TOR40 – Toro Table:** One-piece TruGrain side table, 20”×20”×19.2”, 18 lbs
+  - **Options:** Ganging kit, bolt-down kit, and factory ballasting (50 lbs)
+**Installation and Options**
+  - **Assembly:** None required
+  - **Ballast:** Can be ballasted on site with up to 50 lbs of dry sand or gravel (not supplied by Norix), or order factory ballasting
+### [H2] Applications
+The Norix Toro Table suits rooms that should feel residential and still be easy to clean and hard to damage.
+Typical applications include:
+  - Lounges, lobbies, and waiting rooms
+  - Patient rooms and dayrooms in behavioral healthcare facilities and psychiatric hospitals
+  - Common areas in correctional facilities, transitional housing, and shelters
+Explore Anchortex's Behavioral Healthcare Anti-Ligature Furniture collection for more institutional furniture.
+### [H2] About Norix Occasional and Side Tables
+Norix makes small tables for lobbies, waiting rooms, and dayrooms in behavioral healthcare and correctional facilities, sized to sit beside lounge seating. They are built without loose parts or open cavities, and most of them can be ballasted or bolted down.
+The Norix occasional and side tables include:
+  - **Tabla:** Fully wrapped laminate round and rectangle tables, in a Standard version or a Premium version with a molded edge and a molded plinth base
+  - **Toro:** A one-piece TruGrain polymer side table with the look of natural wood
+  - **B-Side:** A one-piece molded round or square piece that works as a side table or a stool
+  - **Forté:** Occasional tables with a laminate top on a molded or wood base
+### [H2] About Norix Furniture
+Norix manufactures durable furniture for demanding environments, including behavioral healthcare facilities, psychiatric hospitals, police stations, correctional institutions, and residential treatment centers. Explore the full line of Norix Furniture at Anchortex.
+## Meta Title and Description
+**Meta title (61 characters):** Norix Toro TruGrain Wood-Look Side Table - TOR40 at Anchortex
+**Current meta title:** Norix Toro Durable Table - TOR40 at Anchortex
+**Meta description (174 characters):** Norix Toro Table is a one-piece TruGrain polymer side table with the look of natural wood, built to resist fluids, tampering, and contraband in lounges. Shop [STRIKE it at ]Anchortex.
+**Current meta description:** Shop Anchortex for the best prices and selection of Norix durable, easy‑clean, safe furniture for behavioral health and correctional environments.
+## Notes and Questions
+  - Series section: same "About Norix Occasional and Side Tables" section as the TA1800 / TA3600 Tabla Standard tab.
+  - Name: our current description calls the series "Tolo"; the Norix name is Toro. Fixed.
+  - Ganging: the spec sheet lists a ganging kit for the table, so it can be joined to the Toro Lounge Chair. We do not sell the Toro chair, so I did not mention it by name beyond the intro. Is that okay?  [HL yes]
+  - Prices checked: $444 is 80% of the Norix list price of $555 (compare-at $555). No change.
+  - Options: the price list shows the ganging kit at $33, the bolt-down kit at $87, and factory ballasting at $84 (list). They are in the text but are not variants.
+  - Weight and size match the spec sheet and the worksheet (row 264: 18 / 20 / 20 / 19.2).
+  - Images: the 4 current images are kept (Harvest, Biscotti, Java, and the color chart). They already show all 3 colors.
+  - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
+
+
+
