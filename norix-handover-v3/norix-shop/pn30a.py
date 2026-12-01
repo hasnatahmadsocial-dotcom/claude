@@ -150,7 +150,7 @@ add(tab='TOR40 - Toro Table',short='TOR40: Toro Table',handle=h,
 
 # 4. Terra Arm Chairs
 h='norix-terra-steel-frame-arm-chairs-ta1-ta2'
-TERRA_INTRO2='The welded steel sled base sits on non-removable nylon glides, and the seat is fastened with tamper-resistant Torx hardware. Cushions are 2 lb density foam wrapped in fabric with concealed staples and double stitching, and a clean-out space between the seat and back makes cleaning easier. Arm caps are hardwood or polyurethane, fixed directly to the steel frame.'
+TERRA_INTRO2='The welded steel sled base sits on non-removable nylon glides, and the seat is fastened with tamper-resistant Torx hardware. A clean-out space between the seat and back makes cleaning easier. Arm caps are fixed directly to the steel frame.'
 TERRA_COMMON=['**Frame:** Welded steel sled base frame',
   '**Cushions:** 2 lb density foam wrapped in fabric, double stitched with concealed staples',
   '**Arms:** Open arm, half arm, or full arm; half and full arm panels are MDF, foam, and fabric',
@@ -186,7 +186,7 @@ add(tab='TA1 / TA2 - Terra Steel-Frame Arm Chair',short='TA1 / TA2: Terra Steel-
   '**TA2 – 30” Seat:** Open, half, or full arm; 34.5” wide',
   '**Options:** TB133 upholstery upgrade, bolt-down plate, and factory steel plate ballasting'],
  install=TERRA_INSTALL,
- apps=apps('The Norix Terra Arm Chair suits public and staff areas that want upholstered comfort with a stronger frame and fewer weak points than typical upholstered seating.',TERRA_APPS),
+ apps=apps('The Norix Terra Arm Chair suits public and staff areas that want upholstered comfort with a stronger frame and fewer weak points than typical upholstered seating. Upholstered furniture is not meant for the most intensive-use environments.',TERRA_APPS),
  series=SEAT_SERIES,
  mt='Norix Terra Upholstered Steel-Frame Arm Chair at Anchortex',cur_mt=C(h)['cur_mt'],
  md='Norix Terra is an upholstered arm chair on a welded steel sled base, with 22” or 30” seats and open, half, or full arms for lobbies and waiting rooms. Shop Anchortex.',cur_md=C(h)['cur_md'],
