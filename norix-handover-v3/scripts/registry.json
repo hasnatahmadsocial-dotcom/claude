@@ -1174,5 +1174,13 @@
   "seo_title": "Norix Tabla Standard Round Drum Table at Anchortex",
   "seo_desc": "Norix Tabla Standard is a fully wrapped laminate drum table in 18” and 36” diameters, with a ligature resistant design for lobbies and waiting rooms. Shop Anchortex.",
   "baseline": "baselines/norix-nov30/norix-ta1800-ta3600-tabla-standard-round-tables.after-dec1.json"
+ },
+ {
+  "handle": "norix-ta1800-mc-ta3600-mc-tabla-premium-round-tables",
+  "html": "shopify-html/TA1800-MC.html",
+  "subtitle": "Laminate Drum Table with a Molded Edge and a Ballastable Molded Plinth Base, in 18” and 36” Diameters",
+  "seo_title": "Norix Tabla Premium Round Laminate Drum Table at Anchortex",
+  "seo_desc": "Norix Tabla Premium is a laminate drum table with a pick resistant molded edge and a ballastable plinth base, in 18” and 36” diameters. Shop Anchortex.",
+  "baseline": "baselines/norix-nov30/norix-ta1800-mc-ta3600-mc-tabla-premium-round-tables.after-dec1.json"
  }
 ]
