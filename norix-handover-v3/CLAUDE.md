@@ -684,3 +684,7 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **HN880 High Back set GIVEN Dec 1**: shopify-html/HN880.html (MD 44”); delete imgs 2-4 (Pine Cone wood-grain, Lagoon plinth, Graphite steel; img 1 Raven is current, KEEP); add 3 images/norix-hn880/ (Clay/Raven plinth, Dove/Maple wood-grain, Raven steel); end with 8. 4 variants unchanged 127/127/121/132. id 7884957384940. Sheet 253-256.
 - **HN880 PUBLISHED Dec 1** (1st save): 3 old-color removed (EXPECTED), Raven kept as img 1, 3 new, 8 images. Registry (145). Sheet L253:L256.
 - **HN885 Footstool set GIVEN Dec 1**: shopify-html/HN885.html (no ganging, "assume no"); delete imgs 1-3 (Graphite steel, Lagoon plinth, Graphite wood-grain); add 3 images/norix-hn885/ (Clay/Dove plinth, Dove/Maple wood-grain, Raven steel); end with 7. Variants unchanged 29/28/35. id 7884962857196. Sheet 257-259.
+- **HN885 PUBLISHED Dec 1** (1st save): 3 old-color removed (EXPECTED), 3 new first, 7 images. Registry (146). Sheet L257:L259.
+- **HONDO NUEVO BATCH COMPLETE Dec 1: all 13 live.** Re-check of all 4 Forté + 13 Hondo pages vs after-baselines: ISSUES none on all 17.
+- Open for Andrew: CA4200 / FO2727 molded / FO2727 wood (no marks yet); HN805R note "examples of factual errors to correct on ADS" (Hondo is out of ADS scope so far: Hondo pages were not live on ANC before, now they are); optional bases-chart alt (shared HN845/HN885, says "HN885 Footstool").
+- NEXT: 11/30 batch (Andrew has commented; B-Side tab not in original doc).
