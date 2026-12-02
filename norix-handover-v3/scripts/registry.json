@@ -1406,5 +1406,13 @@
   "seo_title": "Evac+Chair 400H Emergency Evacuation Chair at Anchortex",
   "seo_desc": "Evac+Chair 400H is a manual evacuation stair chair with a 440 lb capacity, armrests, footrest, and self-braking tracks that let one operator move a person down the stairs. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-power-400h-evacuation-stair-chair.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-750h-evacuation-stair-chair",
+  "html": "shopify-html/EVAC-P750.html",
+  "subtitle": "Robust Aluminum Evacuation Chair with Self-Braking Tracks for One-Person Descent and Carry Handles for Taking a Passenger Up the Stairs",
+  "seo_title": "Evac+Chair 750H Emergency Stair Chair with Carry Handles at Anchortex",
+  "seo_desc": "Evac+Chair 750H is an emergency stair chair with a 500 lb capacity, self-braking tracks for one-person descent, and carry handles for going up the stairs. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-750h-evacuation-stair-chair.after-dec2.json"
  }
 ]
