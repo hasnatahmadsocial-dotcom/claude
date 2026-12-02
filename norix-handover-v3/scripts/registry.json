@@ -1286,5 +1286,13 @@
   "seo_title": "Rapid Extraction REX DCS Wheeled Rescue Litter with Descent Control Brake at Anchortex",
   "seo_desc": "Rapid Extraction REX DCS is a wheeled rescue litter and stair stretcher with a descent control hand brake, so one responder can move a patient down stairs. Shop Anchortex.",
   "baseline": "baselines/evac/rex-one-dcs-multi-purpose-extraction-stretcher-with-descent-control-system.after-dec2.json"
+ },
+ {
+  "handle": "rapid-extraction-rex-one-multi-purpose-extraction-stretcher",
+  "html": "shopify-html/REX-ONE.html",
+  "subtitle": "Tri-Fold Mobile Evacuation Stretcher, Backboard, and Treatment Cot That Lets One Responder Move a Patient Over Almost Any Terrain",
+  "seo_title": "Rapid Extraction REX ONE Multi-Purpose Rescue Stretcher at Anchortex",
+  "seo_desc": "Rapid Extraction REX ONE combines a rescue stretcher, backboard and treatment cot with all-terrain wheels for single-responder transport. Shop Anchortex.",
+  "baseline": "baselines/evac/rapid-extraction-rex-one-multi-purpose-extraction-stretcher.after-dec2.json"
  }
 ]
