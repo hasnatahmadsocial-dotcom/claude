@@ -710,3 +710,5 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **AA2 Affinity Armless PUBLISHED Dec 2** (1st save): ISSUES none, 4 images. Registry (154). Sheet L287:L288, M287 comment.
 - Vesta: Andrew answered VA600/VA610/VA620 (grade variants "No"; replace Lagoon photo "yes" on VA600/VA610); VA630 tab has NO marks (ask Zeemal when we get there).
 - **VA600 set GIVEN Dec 2**: shopify-html/VA600.html (doc diff none); replace img 1 Norix_Vesta_VA600_Guest_Arm_Chair_Lagoon.jpg (looks almost the same navy as Twilight) with Norix Vesta_Guest_Arm_Twilight_web -> images/norix-va600/Norix-Vesta-Guest-Arm-Chair-VA600-Twilight-Angle-View.jpg (7 images). Variants unchanged. id 7885075120364. Sheet 289-290.
+- **VA600 PUBLISHED Dec 2** (1st save): Lagoon removed ("IMAGES removed 1 of 7" EXPECTED), Twilight first, 7 images. Registry (155). Sheet L289:L290.
+- **VA610 set GIVEN Dec 2**: shopify-html/VA610.html (doc diff none); replace img 1 Norix_Vesta_VA610_Guest_Armless_Chair_Lagoon.jpg with Twilight images/norix-va610/Norix-Vesta-Guest-Armless-Chair-VA610-Twilight-Angle-View.jpg (7 images). Variants unchanged. id 7885088522476. Sheet 291-292.
