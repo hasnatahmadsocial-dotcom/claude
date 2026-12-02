@@ -331,7 +331,7 @@ add(tab='FO2727 - Forté Occasional Table, Wood Base',short='FO2727: Forté Occa
   '**Performance Standards:** Dynamic drop tested to twice the ANSI/BIFMA X5.4 impact force (250 lbs from 18”)',
   GG, WOOD_CLEAN, W10, IND, USA],
  models=['**FO2727 – Wood Base:** 27”×27” laminate top, 47.5 lbs',
-  '**Options:** Ganging kit (C011-021)'],
+  '**Options:** Ganging kit (C011-021) and bolt-down plate'],
  install=['**Assembly:** None required',
   '**Ganging:** Installation required for ganging plates'],
  apps=[('h3','[H2] Applications'),('p','The Norix Forté Occasional Table with Wood Base suits lounges and waiting areas where a warmer, residential look matters.'),('p','Typical applications include:'),
