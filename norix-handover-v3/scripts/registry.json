@@ -1310,5 +1310,13 @@
   "seo_title": "Evac+Chair Power 900 Electric Stair Climber Chair at Anchortex",
   "seo_desc": "Evac+Chair Power 900 is an electric stair climber chair with 4 speeds that does the job of a stair climbing wheelchair, for emergency evacuation and daily patient transport. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-power-900-battery-powered-evacuation-stair-chair.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-ibex-700h-tran-seat-patient-stair-evacuation-seat",
+  "html": "shopify-html/EVAC-P700.html",
+  "subtitle": "Two-Person Transport Chair for Stairs, Up and Down Spiral and Tight Stairways, for Patient Transport and Emergency Evacuation",
+  "seo_title": "Evac+Chair 700H Tran-Seat Transport Chair for Stairs at Anchortex",
+  "seo_desc": "Evac+Chair IBEX 700H Tran-Seat is a two-person transport chair for stairs that moves a patient up and down spiral and tight stairways with no lifting. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-ibex-700h-tran-seat-patient-stair-evacuation-seat.after-dec2.json"
  }
 ]
