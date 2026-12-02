@@ -1350,5 +1350,13 @@
   "seo_title": "Evac+Chair Evac+Sled Patient Evacuation Sled – 220-ME at Anchortex",
   "seo_desc": "Evac+Chair Evac+Sled is a lightweight evacuation sled with a 440 lb capacity, head pillow, and long pulling straps for moving a person across floors and down stairs. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-220-sled-evac-sled-evacuation-sled.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-311-transporter-patient-transport-seat",
+  "html": "shopify-html/EVAC-1311.html",
+  "subtitle": "Portable Wheelchair Transfer Seat for Lifting a Person into or out of an Evac+Chair When Self-Transfer Is Difficult",
+  "seo_title": "Evac+Chair Transporter Patient Transfer Device – 1-311 at Anchortex",
+  "seo_desc": "Evac+Chair Transporter is a portable patient transfer device that lets staff lift a person from a wheelchair into an Evac+Chair evacuation chair for stair evacuation. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-311-transporter-patient-transport-seat.after-dec2.json"
  }
 ]
