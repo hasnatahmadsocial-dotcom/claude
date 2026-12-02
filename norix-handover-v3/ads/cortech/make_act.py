@@ -1,15 +1,8 @@
-# Build doc tab items for ADS Cortech product tabs. usage in python: items(p)
+# ADS Cortech product tab v2 (Dec 2, Andrew: only the new bottom sections + anything he should see)
 exec(open('ads/cortech/shared.py').read())
 def items(p):
-    it=[('h1',p['h1']),
-        ('p',f"ADS page: [{ADSU}{p['ads']}]({ADSU}{p['ads']})"),
-        ('p',f"ANC page (already corrected): [{ANCU}{p['anc']}]({ANCU}{p['anc']})"),
-        ('h2','Factual Corrections'),
-        ('p','For your information, these are the corrections we already made on ANC. We will apply them on ADS:')]
-    it+=[('n1',f) for f in p['facts']]
-    it+=[('h2','Variants')]+[('b1',v) for v in p['variants']]
-    it+=[('h2','Images')]+[('b1',v) for v in p['images']]
-    it+=[('h2','New Ending Sections'),('p','The "About Cortech USA by Correctional Technologies" paragraph at the end of the description is replaced with these two sections (see the Shared Sections tab):')]
+    it=[('h1',p['h1']),('h2','New Bottom Sections'),
+        ('p','These replace the "About Cortech USA by Correctional Technologies" paragraph at the end of the description:')]
     it+=apps_items(p['cat'],p['name'])+about_items()
-    if p.get('notes'): it+=[('h2','Notes and Questions')]+[('n1',n) for n in p['notes']]
+    if p.get('see'): it+=[('h2','Also Note')]+[('b1',n) for n in p['see']]
     return it

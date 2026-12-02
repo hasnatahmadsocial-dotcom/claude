@@ -58,14 +58,16 @@ add(tab='6484 - Endurance Crew Armless Chair',h1='6484 / 6484S / 6484KT: Cortech
  facts=[WAR2,COL12,
   'Antimicrobial: "infused with CORx antimicrobial compound" removed; the Cortech spec sheet only supports the ISO 22196 test result, which stays',ENDUR],
  variants=['6484 (ADS-C601204-01), 6484S (ADS-C601204-02), 6484KT (ADS-C601204-03): weight 255 lbs → 30 lbs each'],
- images=[CHART])
+ images=[CHART],
+ see=['The "About Cortech Endurance Furniture" paragraph near the end of the description is also removed, since the new sections replace it'])
 
 add(tab='7484 - Endurance Crew Arm Chair',h1='7484 / 7484S / 7484KT: Cortech Endurance Crew Arm Chair',cat='dayroom',name='Cortech Endurance Crew Arm Chair',
  ads='cortech-7484-endurance-crew-chair-with-arms',anc='cortech-7484-endurance-crew-chair-with-arms',
  facts=[WAR2,COL12,
   'Antimicrobial: "infused with CORx antimicrobial compound" removed; the Cortech spec sheet only supports the ISO 22196 test result, which stays',ENDUR],
  variants=['7484 (ADS-C601205-01), 7484S (ADS-C601205-02), 7484KT (ADS-C601205-03): weight 255 lbs → 30 lbs each (the 7484KT SKU is already the corrected one)'],
- images=[CHART])
+ images=[CHART],
+ see=['The "About Cortech Endurance Furniture" paragraph near the end of the description is also removed, since the new sections replace it'])
 
 add(tab='136484 - Endurance Bench',h1='136484: Cortech Endurance Bench',cat='dayroom',name='Cortech Endurance Bench',
  ads='cortech-136484-endurance-bench',anc='cortech-136484-endurance-bench',
@@ -73,7 +75,8 @@ add(tab='136484 - Endurance Bench',h1='136484: Cortech Endurance Bench',cat='day
   'Hardware: "with hardware of your choice" → hardware not included (your rule on ANC)',
   WAR,'Colors: the 6-color list → the 18 current Cortech colors: '+C18+' (Cortech spec sheet)',ENDUR],
  variants=['136484 Bench (ADS-C601643): weight 255 lbs → 35 lbs. The ANC SKU is C601643-01; the ADS SKU stays as it is'],
- images=[CHART])
+ images=[CHART],
+ see=['The "About Cortech Endurance Furniture" paragraph near the end of the description is also removed, since the new sections replace it','The ADS SKU is C601643 and the ANC SKU is C601643-01. We will leave the ADS SKU as it is'])
 
 add(tab='Structured Seating - Beam Seating',h1='Cortech Structured Seating Connected Beam Seating',cat='dayroom',name='Cortech Structured Seating',
  ads='cortech-structured-seating-connected-beam-seating',anc='cortech-structured-seating-connected-beam-seating',
