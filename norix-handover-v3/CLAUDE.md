@@ -713,3 +713,6 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **VA600 PUBLISHED Dec 2** (1st save): Lagoon removed ("IMAGES removed 1 of 7" EXPECTED), Twilight first, 7 images. Registry (155). Sheet L289:L290.
 - **VA610 set GIVEN Dec 2**: shopify-html/VA610.html (doc diff none); replace img 1 Norix_Vesta_VA610_Guest_Armless_Chair_Lagoon.jpg with Twilight images/norix-va610/Norix-Vesta-Guest-Armless-Chair-VA610-Twilight-Angle-View.jpg (7 images). Variants unchanged. id 7885088522476. Sheet 291-292.
 - **VA610 PUBLISHED Dec 2** (3rd save: 2nd save deleted the NEW Twilight photo instead of Lagoon; fixed with step-by-step guide; Twilight file name now has a Shopify suffix _32068c67..., harmless). Registry (156). Sheet L291:L292.
+- **VA620 set GIVEN Dec 2**: shopify-html/VA620.html (doc diff none); no variant/photo changes (7 images, Twilight first). id 7885090193644. Sheet 293-294.
+- **VA620 PUBLISHED Dec 2** (1st save): ISSUES none, 7 images. Registry (157). Sheet L293:L294.
+- NEXT: VA630 (tab has NO Andrew marks; ask Zeemal: publish with the Vesta answers from VA600/610/620, or wait). Then B-Side (no tab in the original doc).
