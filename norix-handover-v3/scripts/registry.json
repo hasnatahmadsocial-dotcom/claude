@@ -1302,5 +1302,13 @@
   "seo_title": "Evac+Chair Power 800 Battery-Powered Stair Chair at Anchortex",
   "seo_desc": "Evac+Chair Power 800 is a battery powered stair climbing chair that carries a passenger up and down the stairs with one operator, for emergency evacuation and daily care. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-power-800-evacuation-stair-chair.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-power-900-battery-powered-evacuation-stair-chair",
+  "html": "shopify-html/EVAC-P900.html",
+  "subtitle": "Battery Powered Stair Climbing Wheelchair Alternative with Increased Weight Capacity, for Emergency Evacuation and Daily Care",
+  "seo_title": "Evac+Chair Power 900 Electric Stair Climber Chair at Anchortex",
+  "seo_desc": "Evac+Chair Power 900 is an electric stair climber chair with 4 speeds that does the job of a stair climbing wheelchair, for emergency evacuation and daily patient transport. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-power-900-battery-powered-evacuation-stair-chair.after-dec2.json"
  }
 ]
