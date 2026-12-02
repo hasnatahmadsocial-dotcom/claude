@@ -1366,5 +1366,13 @@
   "seo_title": "Evac+Chair Evac+Sheet Rescue Sheet – 220-SHEET at Anchortex",
   "seo_desc": "Evac+Chair Evac+Sheet is a rescue sheet that stays under the mattress, so staff can pull a non-ambulatory patient to safety on their own mattress, even down stairs. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-rescue-sheet.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-comfy-seat",
+  "html": "shopify-html/EVAC-1310.html",
+  "subtitle": "Clip-On Evacuation Chair Seat Cushion with Leg Straps for Passengers of Greater Girth, with Prostheses or Casts, or with Hip Conditions",
+  "seo_title": "Evac+Chair Comfy Seat Evacuation Chair Cushion – 1-310 at Anchortex",
+  "seo_desc": "Evac+Chair Comfy Seat is a clip-on evacuation chair seat cushion with leg straps for passengers of greater girth, with prosthetic legs or casts, or with hip conditions. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-comfy-seat.after-dec2.json"
  }
 ]
