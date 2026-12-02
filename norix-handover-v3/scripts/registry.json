@@ -1398,5 +1398,13 @@
   "seo_title": "Evac+Chair iEvac Smoke and Fire Escape Hood – EBP-900 at Anchortex",
   "seo_desc": "Evac+Chair iEvac is a fire escape hood that protects against smoke, carbon monoxide, and hydrogen cyanide while you get out of a burning building. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-ievac-smoke-fire-escape-hood.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-power-400h-evacuation-stair-chair",
+  "html": "shopify-html/EVAC-P400.html",
+  "subtitle": "Manual Evacuation Chair with Self-Braking Wide-Tread Tracks, a Dual-Position Seat, and a 4-Point Harness for One-Person Evacuation Down the Stairs",
+  "seo_title": "Evac+Chair 400H Emergency Evacuation Chair at Anchortex",
+  "seo_desc": "Evac+Chair 400H is a manual evacuation stair chair with a 440 lb capacity, armrests, footrest, and self-braking tracks that let one operator move a person down the stairs. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-power-400h-evacuation-stair-chair.after-dec2.json"
  }
 ]
