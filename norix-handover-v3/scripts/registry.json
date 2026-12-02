@@ -1390,5 +1390,13 @@
   "seo_title": "Evac+Chair EVAC+Alarm Anti-Theft Alarm – 1-312 at Anchortex",
   "seo_desc": "Evac+Chair EVAC+Alarm is a key-controlled anti-theft alarm with a battery-operated siren that sounds when an evacuation chair is removed from its housing. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-evac-alarm.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-ievac-smoke-fire-escape-hood",
+  "html": "shopify-html/EVAC-IEVAC.html",
+  "subtitle": "Fire Escape Hood That Protects Against Smoke, Carbon Monoxide, and Toxic Gases During a Building Evacuation",
+  "seo_title": "Evac+Chair iEvac Smoke and Fire Escape Hood – EBP-900 at Anchortex",
+  "seo_desc": "Evac+Chair iEvac is a fire escape hood that protects against smoke, carbon monoxide, and hydrogen cyanide while you get out of a burning building. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-ievac-smoke-fire-escape-hood.after-dec2.json"
  }
 ]
