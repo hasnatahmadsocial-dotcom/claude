@@ -1374,5 +1374,13 @@
   "seo_title": "Evac+Chair Comfy Seat Evacuation Chair Cushion – 1-310 at Anchortex",
   "seo_desc": "Evac+Chair Comfy Seat is a clip-on evacuation chair seat cushion with leg straps for passengers of greater girth, with prosthetic legs or casts, or with hip conditions. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-comfy-seat.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-metal-storage-cabinet",
+  "html": "shopify-html/EVAC-1313FP.html",
+  "subtitle": "Aluminum Evacuation Chair Storage Cabinet with a Wide Door and Non-Locking Paddle Handle for Quick Access, for Wall or Floor Mounting",
+  "seo_title": "Evac+Chair Evacuation Chair Storage Cabinet – 1-313FP at Anchortex",
+  "seo_desc": "Evac+Chair Metal Storage Cabinet is an aluminum evacuation chair storage cabinet with a wide, non-locking door. It ships flat packed and mounts on a wall or floor. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-metal-storage-cabinet.after-dec2.json"
  }
 ]
