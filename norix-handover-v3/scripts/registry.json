@@ -1382,5 +1382,13 @@
   "seo_title": "Evac+Chair Evacuation Chair Storage Cabinet – 1-313FP at Anchortex",
   "seo_desc": "Evac+Chair Metal Storage Cabinet is an aluminum evacuation chair storage cabinet with a wide, non-locking door. It ships flat packed and mounts on a wall or floor. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-metal-storage-cabinet.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-evac-alarm",
+  "html": "shopify-html/EVAC-1312.html",
+  "subtitle": "Key-Controlled Evacuation Chair Alarm with a Battery-Operated Siren That Sounds When the Chair Is Removed from Its Housing",
+  "seo_title": "Evac+Chair EVAC+Alarm Anti-Theft Alarm – 1-312 at Anchortex",
+  "seo_desc": "Evac+Chair EVAC+Alarm is a key-controlled anti-theft alarm with a battery-operated siren that sounds when an evacuation chair is removed from its housing. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-evac-alarm.after-dec2.json"
  }
 ]
