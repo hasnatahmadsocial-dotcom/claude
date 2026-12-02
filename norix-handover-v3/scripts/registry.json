@@ -1326,5 +1326,13 @@
   "seo_title": "Evac+Chair 600H Dual-Position Wheelchair Evacuation Chair at Anchortex",
   "seo_desc": "Evac+Chair 600H is a dual-position wheelchair evacuation chair with a flat or hammock seat and fold-away carry handles for downward and upward evacuation on stairs. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-600h-evacuation-stair-chair.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-300h-evacuation-stair-chair",
+  "html": "shopify-html/EVAC-P300.html",
+  "subtitle": "19 lb Evacuation Stair Chair with a 400 lb Capacity and a Flat or Hammock Seat for One-Person Emergency Evacuation Down the Stairs",
+  "seo_title": "Evac+Chair 300H Lightweight Evacuation Stair Chair at Anchortex",
+  "seo_desc": "Evac+Chair 300H is a lightweight evacuation stair chair with a 400 lb capacity and a dual-position seat that lets one operator move a person safely down the stairs. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-300h-evacuation-stair-chair.after-dec2.json"
  }
 ]
