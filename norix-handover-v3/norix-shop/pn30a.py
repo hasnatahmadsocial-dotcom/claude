@@ -330,7 +330,7 @@ add(tab='AA2-1 / AA2-2 - Affinity Armless Chair',short='AA2-1 / AA2-2: Affinity 
   '**AA2-2 – Wood Back:** Upholstered seat with a Maple or Walnut wood back',
   '**Options:** Ganging bracket, and TB133 upholstery upgrade (fully upholstered chair only)'],
  install=['**Assembly:** None required'],
- apps=apps('The Norix Affinity Armless Chair suits lobbies, meeting rooms, and dining areas that need a light, stackable chair with a strong frame.',AFF_APPS),
+ apps=apps('The Norix Affinity Armless Chair suits lobbies, meeting rooms, and dining areas that need a light, stackable chair with a strong frame. Upholstered furniture is not meant for the most intensive-use environments.',AFF_APPS),
  series=SEAT_SERIES,
  mt='Norix Affinity Stackable Steel-Frame Armless Chair at Anchortex',cur_mt=C(h)['cur_mt'],
  md='Norix Affinity Armless Chair is a stackable welded steel-frame chair with an upholstered seat and an upholstered or wood back, for lobbies and dining areas. Shop Anchortex.',cur_md=C(h)['cur_md'],
