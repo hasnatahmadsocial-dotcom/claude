@@ -1342,5 +1342,13 @@
   "seo_title": "Evac+Chair Ulti-Mat Evacuation Sled for Stairs at Anchortex",
   "seo_desc": "Evac+Chair Ulti-Mat is a padded evacuation sled for stairs, in standard and bariatric sizes, that lets two staff members roll and drag a person to safety with no lifting. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-ulti-mat-s-ultimat-b.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-220-sled-evac-sled-evacuation-sled",
+  "html": "shopify-html/EVAC-SLED.html",
+  "subtitle": "Lightweight One-Size-Fits-All Evacuation Sled with a 440 lb Capacity, Head Pillow, and Long Pulling Straps",
+  "seo_title": "Evac+Chair Evac+Sled Patient Evacuation Sled – 220-ME at Anchortex",
+  "seo_desc": "Evac+Chair Evac+Sled is a lightweight evacuation sled with a 440 lb capacity, head pillow, and long pulling straps for moving a person across floors and down stairs. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-220-sled-evac-sled-evacuation-sled.after-dec2.json"
  }
 ]
