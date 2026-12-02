@@ -1,0 +1,143 @@
+12/1/2026
+- H1 / Meta TitleSummary: Review and rework H1 and meta title for all products in this group. 
+Treat Power 800, 400H, etc.  as product names
+Examples: H1		Evac+Chair Power 800 Battery-Powered Stair Chair
+Meta title	Evac+Chair Power 800 Battery-Powered Stair Chair at Anchortex
+H1		Evac+Chair 400H Emergency Evacuation Chair
+Meta title	Evac+Chair 400H Emergency Evacuation Chair at Anchortex
+*MPN = manufacturer part numberStandard H1 structure
+Brand + Product Name (if applicable) + Product Description + MPN
+Standard meta title structure
+Brand + Product Name (if applicable) + Product Description + MPN + at Anchortex
+Read below from ChatGPT:
+1. Comparing the two formats
+| Consideration | Brand + Part Number + Description | Brand + Description + Part Number
+| SEO ranking potential | Comparable | Comparable
+| Natural readability | Generally weaker | Generally stronger
+| User experience | Good for part-number searches | Better for general product browsing
+| Product category recognition | Later in the title | Earlier in the title
+| Professional presentation | More technical | More descriptive
+| Exact part-number searches | More prominent | Still included
+| Suitability as an ecommerce standard | Good | Preferred
+The primary reason I prefer the second format is user experience rather than a significant SEO ranking advantage.
+Many of your customers know what type of product they need but do not necessarily know the manufacturer's part number. Presenting the product description earlier makes it easier to scan search results, collection pages and product listings.
+This is particularly relevant to your corrections, behavioral healthcare and public safety customers.
+## 2. Should the H1 and meta title match closely?
+Yes. I agree with your advisor that they should match closely, including the order of the primary elements, whenever practical.
+However, I would distinguish between an editorial best practice and an SEO requirement.
+Google's official guidance confirms that it uses several sources to generate the title displayed in search results, including the HTML title tag, the H1 and other prominent page content. Google recommends descriptive, concise and accurate titles. It does not require the H1 and meta title to match exactly or follow the same element order.
+I would aim for consistency for the following reasons:
+- Consistent product identification
+- Consistent keyword emphasis
+- Better continuity between search results and landing pages
+- More standardized and professional product listings
+- Easier implementation and quality control by your ecommerce product specialists
+Nevertheless, the meta title should be treated as an independently optimized title, rather than simply a copy of the H1 with “at Anchortex” added.
+## 3. Your Rapid Extraction example
+Current version:
+H1 Rapid Extraction Multi-Purpose Extraction Stretcher – REX DCS/CF
+64 characters
+Meta title Rapid Extraction REX DCS/CF Correctional Stretcher at Anchortex
+63 characters
+There are actually two inconsistencies here:
+- The positioning of the model number
+- The primary product description: “Multi-Purpose Extraction Stretcher” versus “Correctional Stretcher”
+I am more concerned about the second inconsistency than the first.
+Given that corrections is your primary target market, I like the inclusion of “Correctional Stretcher.” Assuming this accurately describes the product, I would consider incorporating it into both titles.
+Option A – Maximum consistency
+H1 Rapid Extraction Correctional Stretcher – REX DCS/CF
+Meta title Rapid Extraction Correctional Stretcher – REX DCS/CF at Anchortex
+65 characters in meta title
+Option B – Expanded H1, concise meta title
+H1 Rapid Extraction Multi-Purpose Correctional Stretcher – REX DCS/CF
+Meta title Rapid Extraction Correctional Stretcher – REX DCS/CF at Anchortex
+65 characters in meta title
+Option C – Model number first
+H1 Rapid Extraction REX DCS/CF Multi-Purpose Correctional Stretcher
+Meta title Rapid Extraction REX DCS/CF Correctional Stretcher at Anchortex
+63 characters in meta title
+I prefer Option B. It allows the H1 to be more descriptive while maintaining consistency in the primary keyword, product identity and element order.
+I have not independently verified the manufacturer's product naming or specifications for this example.
+## 4. Distinguishing model names from part numbers
+This is an important distinction that I would incorporate into your editorial guidelines.
+A recognizable product name or model name should not necessarily be treated the same way as an alphanumeric manufacturer part number (MPN).
+Consider these examples from your product assortment:
+| Brand | Recommended H1
+| Rapid Extraction | Rapid Extraction REX ONE Multi-Purpose Rescue Stretcher
+| Damascus Gear | Damascus Gear D-Flex Upper Body Protector – DFLX-UBP
+| Cortech | Cortech Endurance One-Piece Seating Bench
+| Shat-R-Shield | Shat-R-Shield Ironclad VTHB High Bay Light
+| MTJ American | MTJ American Econo Safe Green Detention Mattress – DES
+| Rapid Extraction | Rapid Extraction Correctional Stretcher – REX DCS/CF
+Notice that I am not moving every model designation to the end.
+Names such as REX ONE, D-Flex, Endurance, Ironclad and Econo Safe are part of the product's commercial identity. They naturally belong near the beginning of the title.
+Alphanumeric part numbers such as DFLX-UBP are generally better placed at the end, unless they are also the primary name by which customers recognize the product.
+## 5. Recommended editorial guidelines for Anchortex
+R1 – Standard H1 structure
+Brand + Product Name (if applicable) + Product Description + MPN
+R2 – Standard meta title structure
+Brand + Product Name (if applicable) + Product Description + MPN + at Anchortex
+R3 – Consistency
+Maintain the same general element order and primary product terminology in both titles whenever practical.
+R4 – Flexibility
+Allow the H1 to include additional descriptive words that are omitted from the meta title for length considerations. Allow keyword variations where they serve a legitimate search or marketing purpose.
+R5 – Punctuation
+Use a dash to separate the MPN from the descriptive product title when the MPN appears at the end. This improves readability but has no significant SEO benefit by itself.
+R6 – Meta title length
+Aim for 50–65 characters when practical, with 70 characters as a flexible editorial guideline rather than a strict limit. Google truncates titles according to available display width, not a fixed character count.
+R7 – Anchortex branding
+Continue using “at Anchortex” at the end of the meta title when space permits. Prioritize meaningful product keywords and product identification over the retailer name when space is limited.
+## Decision summary
+| Decision | Recommendation
+| D1 – Part number placement | At the end by default
+| D2 – Recognizable product or model name | Near the beginning
+| D3 – H1 and meta title element order | Match whenever practical
+| D4 – H1 and meta title wording | Closely aligned, but not necessarily identical
+| D5 – Anchortex branding | Retain “at Anchortex” when space permits
+| D6 – Existing PDPs | Update gradually as part of ongoing optimization
+Overall, I support your SEO advisor's recommendations as default editorial standards, but not as rigid SEO rules. The distinction is important when managing a large, multi-brand ecommerce website like Anchortex.
+For Evac-Chair products like "Power 800" and "400H" for example, should I treat "Power 800" and "400H" as product names or as part numbers?
+I would treat both “Power 800” and “400H” as product model names, rather than conventional manufacturer part numbers, and position them immediately after the Evac-Chair brand name.
+Although 400H looks like a conventional alphanumeric part number, the important distinction is how the manufacturer markets the product and how customers identify and search for it.
+## 1. Manufacturer naming convention
+I checked the manufacturer's website. Evac+Chair explicitly identifies its products using the following model names:
+- Evac+Chair 300H
+- Evac+Chair 400H
+- Evac+Chair 500H
+- Evac+Chair 600H
+- Evac+Chair IBEX 700H
+- Evac+Chair 750H
+- Evac+Chair Power 800
+- Evac+Chair Power 900
+These are the manufacturer's commercial product identities.
+Evacuation Chairs by Evac+Chair
++2
+## 2. Recommended H1 and meta titles
+| Element | Recommended copy
+| H1 | Evac+Chair Power 800 Battery-Powered Stair Chair
+| Meta title | Evac+Chair Power 800 Battery-Powered Stair Chair at Anchortex
+| H1 | Evac+Chair 400H Emergency Evacuation Chair
+| Meta title | Evac+Chair 400H Emergency Evacuation Chair at Anchortex
+Incidentally, I noticed two naming inconsistencies on your existing website:
+| Current Anchortex naming | Recommended naming
+| Evac+Chair Power 1-800 | Evac+Chair Power 800
+| Evac+Chair Power 400H | Evac+Chair 400H
+I would correct these to align with the manufacturer's naming conventions. In particular, “Power” should not appear in the 400H product name because it is not a powered model.
+Anchortex
++2
+## 3. General rule for your ecommerce product specialists
+I would refine our previous editorial guidelines as follows:
+| Type of identifier | Placement | Example
+| Commercial product name | After brand | Cortech Endurance
+| Commercial model number | After brand | Evac+Chair 400H
+| Named model | After brand | Evac+Chair Power 800
+| Conventional manufacturer part number | End of title | Damascus Gear D-Flex Upper Body Protector – DFLX-UBP
+| Anchortex internal SKU | Generally exclude from title | E601400
+A useful test for your product specialists is:
+Does the manufacturer market the product by this identifier, or does the manufacturer primarily use it for ordering and inventory identification?
+If it is a recognized commercial product or model name, place it immediately after the brand. If it is primarily an ordering or inventory identifier, place it at the end.
+## Decision summary
+- D1: Treat Power 800 and 400H as commercial model names.
+- D2: Use Brand + Model Name + Product Description for Evac+Chair products.
+- D3: Maintain the same element order in both H1 and meta titles.
+- D4: Use the manufacturer's official brand spelling, Evac+Chair, consistently.
