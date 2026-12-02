@@ -1294,5 +1294,13 @@
   "seo_title": "Rapid Extraction REX ONE Multi-Purpose Rescue Stretcher at Anchortex",
   "seo_desc": "Rapid Extraction REX ONE combines a rescue stretcher, backboard and treatment cot with all-terrain wheels for single-responder transport. Shop Anchortex.",
   "baseline": "baselines/evac/rapid-extraction-rex-one-multi-purpose-extraction-stretcher.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-power-800-evacuation-stair-chair",
+  "html": "shopify-html/EVAC-P800.html",
+  "subtitle": "Motorized Stair Climbing Chair for Emergency Evacuation and Daily Patient Transport, Up and Down the Stairs with One Operator",
+  "seo_title": "Evac+Chair Power 800 Battery-Powered Stair Chair at Anchortex",
+  "seo_desc": "Evac+Chair Power 800 is a battery powered stair climbing chair that carries a passenger up and down the stairs with one operator, for emergency evacuation and daily care. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-power-800-evacuation-stair-chair.after-dec2.json"
  }
 ]
