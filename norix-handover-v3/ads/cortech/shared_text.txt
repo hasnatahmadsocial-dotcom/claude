@@ -1,0 +1,59 @@
+Shared Sections: About Cortech and Applications (ADS)
+These sections replace the current "About Cortech USA by Correctional Technologies" paragraph at the end of every Cortech product page on ADS. They are written for corrections buyers and do not repeat the ANC wording. Each product tab shows the exact Applications section it will get.
+About Cortech (same on every ADS Cortech page)
+[H2] About Cortech
+Cortech USA (Correctional Technologies) makes durable molded furniture, food service equipment, and facility products for jails, prisons, detention centers, and other secure facilities. Its products are built to stand up to constant use and abuse in housing units, dayrooms, kitchens, and common areas, and to be easy to clean and maintain.
+Applications (one template per product category)
+Each product gets the template for its category, with the product name in the first sentence. The link goes to the ADS collection the product is already in.
+Template: Dayroom Seating and Tables
+[H2] Applications
+The [Product name] is made for housing unit dayrooms and common areas, where furniture is used all day and has to hold up to rough treatment.
+Typical applications include:
+Dayrooms and common areas in jail and prison housing units
+Visitation rooms
+Dining and multipurpose rooms
+Intake, booking, and holding areas
+Explore our Detention Furniture collection at American Detention Supplies.
+Template: Cell and Dormitory Furniture
+[H2] Applications
+The [Product name] is made for inmate housing, where furniture has to be safe, secure, and hard to damage or hide contraband in.
+Typical applications include:
+Single and double cells in jails and prisons
+Dormitory and open-bay housing units
+Mental health and special management units
+Juvenile detention centers
+Explore our Detention Furniture collection at American Detention Supplies.
+Template: Inmate Property Storage
+[H2] Applications
+The [Product name] keeps inmate property organized and secure from intake to release.
+Typical applications include:
+Intake, booking, and property rooms
+Cells and dormitory housing units
+Inmate transfers between facilities
+Explore our Inmate Property Storage collection at American Detention Supplies.
+Template: Food Service
+[H2] Applications
+The [Product name] is made for correctional food service, where meals are prepared in a central kitchen and delivered to housing units.
+Typical applications include:
+Jail and prison kitchens
+Meal delivery to housing units and cellblocks
+Dining halls and dayrooms
+Explore our Food Service & Kitchen Supplies collection at American Detention Supplies.
+Template: Facility Maintenance
+[H2] Applications
+The [Product name] is made for the heavy daily cleaning and waste handling in jails and prisons.
+Typical applications include:
+Kitchens and dining halls
+Housing units and common areas
+Laundry and maintenance areas
+Explore our Janitorial and Sanitation Supplies collection at American Detention Supplies.
+Template: Detention Hardware
+[H2] Applications
+The [Product name] is made for cells and other areas where fixtures must be tamper resistant and hard to use as a weapon or ligature point.
+Typical applications include:
+Cells and holding cells
+Dayrooms, corridors, and common areas
+Mental health and suicide watch areas
+Explore our Detention Facility Hardware and Equipment collection at American Detention Supplies.
+What else changes on each page (factual corrections)
+Following the Norix ADS work, each product tab lists the factual corrections we already made on ANC (for your information, they will be applied on ADS): weights, variant names, part numbers, colors, specs that disagree with the Cortech spec sheet, images, and merged products. Titles and the main description are not rewritten in this phase.

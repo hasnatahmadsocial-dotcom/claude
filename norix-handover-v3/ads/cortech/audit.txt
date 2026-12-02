@@ -1,0 +1,659 @@
+===== cortech-cobra-can-flame-retardant-trash-receptacle | Cortech Cobra Can Flame Retardant Trash Receptacle
+  NO ANC PAIR
+===== cortech-cobra-trash-can-dolly | Cortech Cobra Trash Can Dolly
+  NO ANC PAIR
+===== cortech-cobra-can-food-grade-general-use-trash-receptacle | Cortech Cobra Can Food Grade / General Use Trash Receptacle
+  ANC cortech-cobra-can-trash-receptacle | Cortech Cobra Can Trash Receptacle
+  variants ADS 9 / ANC 18; images ADS 1 / ANC 4
+   ADS-only 20620B - 20 gal Blue ADS-C601095-01 252.80 255.0
+   ADS-only 22620B - 22 gal Blue ADS-C601095-02 252.80 255.0
+   ADS-only 25620B - 25 gal Blue ADS-C601095-03 252.80 255.0
+   ADS-only 30620B - 30 gal Blue ADS-C601095-04 252.80 255.0
+   ADS-only 35620B - 35 gal Blue ADS-C601095-05 299.20 255.0
+   ADS-only 40620B - 40 gal Blue ADS-C601095-06 299.20 255.0
+   ADS-only 45620B - 45 gal Blue ADS-C601095-07 299.20 255.0
+   ADS-only 50620B - 50 gal Blue ADS-C601095-08 299.20 255.0
+   ADS-only 55620B - 55 gal Blue ADS-C601095-09 299.20 255.0
+   ANC-only 20200FR - Flame Retardant - 20 gal - Gray C601095 289.60 255.0
+   ANC-only 22200FR - Flame Retardant - 22 gal - Gray C601095 289.60 255.0
+   ANC-only 25200FR - Flame Retardant - 25 gal - Gray C601095 289.60 255.0
+   ANC-only 30200FR - Flame Retardant - 30 gal - Gray C601095 289.60 255.0
+   ANC-only 35200FR - Flame Retardant - 35 gal - Gray C601095 355.20 255.0
+   ANC-only 40200FR - Flame Retardant - 40 gal - Gray C601095 355.20 255.0
+   ANC-only 45200FR - Flame Retardant - 45 gal - Gray C601095 355.20 255.0
+   ANC-only 50200FR - Flame Retardant - 50 gal - Gray C601095 355.20 255.0
+   ANC-only 55200FR - Flame Retardant - 55 gal - Gray C601095 355.20 255.0
+   ANC-only 20620B - General Use - 20 gal - Blue C601095 252.80 255.0
+   ANC-only 22620B - General Use - 22 gal - Blue C601095 252.80 255.0
+   ANC-only 25620B - General Use - 25 gal - Blue C601095 252.80 255.0
+   ANC-only 30620B - General Use - 30 gal - Blue C601095 252.80 255.0
+   ANC-only 35620B - General Use - 35 gal - Blue C601095 299.20 255.0
+   ANC-only 40620B - General Use - 40 gal - Blue C601095 299.20 255.0
+   ANC-only 45620B - General Use - 45 gal - Blue C601095 299.20 255.0
+   ANC-only 50620B - General Use - 50 gal - Blue C601095 299.20 255.0
+   ANC-only 55620B - General Use - 55 gal - Blue C601095 299.20 255.0
+   ANC images not on ADS: ['cobra-22-gallon-flame-retardant-trash-can-gray-22200fr-cort-6.jpg', 'Cortech-Cobra-Can-22200FR-22-Gallon-Flame-Retardant.jpg', 'Cortech-Cobra-Can-Dolly.jpg']
+===== cortech-meal-tray-drying-rack | Cortech Meal Tray Drying Rack
+  ANC cortech-meal-tray-drying-rack | Cortech Meal Tray Drying Rack
+  variants ADS 6 / ANC 6; images ADS 1 / ANC 1
+    C601093-01 weight 255.0 -> 159.0
+    C601093-02 price 6910.00/6910.00 vs ANC 5528.00/6910.00
+    C601093-03 price 7330.00/7330.00 vs ANC 5864.00/7330.00; weight 255.0 -> 219.0
+    C601093-04 price 7400.00/7400.00 vs ANC 5920.00/7400.00
+    C601093-05 price 8350.00/8350.00 vs ANC 6680.00/8350.00
+    C601093-06 price 9470.00/9470.00 vs ANC 7576.00/9470.00
+===== cortech-101-101s3-solstice-safetyguard-behavioral-health-bed-with-guardrails | Cortech 101 / 101S3 Solstice Safetyguard Behavioral Health Bed with Guardrails
+  ANC cortech-101-101s3-solstice-safetyguard-behavioral-health-bed-with-guardrails | Cortech Solstice Safeguard Bed – 101 / 101S3
+  variants ADS 2 / ANC 2; images ADS 1 / ANC 7
+    C601080-01 weight 255.0 -> 136.0
+    C601080-02 weight 255.0 -> 136.0
+   ANC images not on ADS: ['Cortech-Solstice-Safeguard-Bed-101-Claylight-Angle-View.jpg', 'Cortech-Solstice-Safeguard-Bed-101-Midnight-Blue-Angle-View.jpg', 'Cortech-Solstice-Safeguard-Bed-101-Sand-Angle-View.jpg', 'Cortech-Solstice-Safeguard-Bed-101-Seagrass-Angle-View.jpg', 'Cortech-Solstice-Safeguard-Bed-101-Tide-Angle-View.jpg', 'Cortech-Endurance-18-Color-Chart_cd786f5d-de01-4c11-a52c-ec3cbe989c21.jpg']
+===== cortech-100-100s3-solstice-behavioral-health-bed | Cortech 100 / 100S3 Solstice Behavioral Health Bed
+  ANC cortech-100-100s3-solstice-behavioral-health-bed | Cortech Solstice Bed – 100 / 100S3
+  variants ADS 2 / ANC 2; images ADS 1 / ANC 7
+    C601076-01 weight 255.0 -> 120.0
+    C601076-02 weight 255.0 -> 120.0
+   ANC images not on ADS: ['Cortech-Solstice-Bed-100-Midnight-Blue-Angle-View.jpg', 'Cortech-Solstice-Bed-100-Sand-Angle-View.jpg', 'Cortech-Solstice-Bed-100-Tide-Angle-View.jpg', 'Cortech-Solstice-Bed-100-Claylight-Angle-View.jpg', 'Cortech-Solstice-Bed-100-Seagrass-Angle-View.jpg', 'Cortech-Endurance-18-Color-Chart_cd786f5d-de01-4c11-a52c-ec3cbe989c21.jpg']
+===== cortech-hmp-ligature-resistant-hookmax-wall-hooks | Cortech HMP Ligature Resistant HookMax+ Wall Hooks
+  NO ANC PAIR
+===== cortech-hm-ligature-resistant-hookmax-wall-hook | Cortech HM Ligature Resistant HookMax Wall Hook
+  ANC cortech-hm-ligature-resistant-hookmax-wall-hook | Cortech Ligature Resistant Wall Hooks – HookMax / HookMax+ / HM / HMP
+  variants ADS 1 / ANC 10; images ADS 1 / ANC 2
+   ADS-only HM - Pack of 5 ADS-C601082 196.80 255.0
+   ANC-only HMWH - HookMax, White, 5 Pack C601082-01 196.80 5.0
+   ANC-only HMGY - HookMax, Gray, 5 Pack C601082-02 196.80 5.0
+   ANC-only HMBK - HookMax, Black, 5 Pack C601082-03 196.80 5.0
+   ANC-only HMBE - HookMax, Beige, 5 Pack C601082-04 196.80 5.0
+   ANC-only HMMG - HookMax, Magenta, 5 Pack C601082-05 196.80 5.0
+   ANC-only HMPWH - HookMax+, White, 5 Pack C601082-06 196.80 5.0
+   ANC-only HMPGY - HookMax+, Gray, 5 Pack C601082-07 196.80 5.0
+   ANC-only HMPBK - HookMax+, Black, 5 Pack C601082-08 196.80 5.0
+   ANC-only HMPBE - HookMax+, Beige, 5 Pack C601082-09 196.80 5.0
+   ANC-only HMPMG - HookMax+, Magenta, 5 Pack C601082-10 196.80 5.0
+   ANC images not on ADS: ['Cortech-HookMax-Plus-HMP-Wall-Hook-Magenta-Hand-View.jpg']
+===== cortech-670s-endurance-cascade-table-42-round-top | Cortech 670S Endurance Cascade Base Table - 42" Round Top
+  ANC cortech-670s-endurance-cascade-table-42-round-top | Cortech Endurance Cascade Base Table with 42” Round Molded Top – 670S / 670GTS
+  variants ADS 2 / ANC 2; images ADS 2 / ANC 2
+    C601092-01 name '670S - Solid Top' -> '670S - Plain Top'; weight 255.0 -> 38.0
+    C601092-02 weight 255.0 -> 38.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7610-endurance-ada-compliant-wall-mounted-desk | Cortech 7610 Endurance ADA Compliant Wall Mounted Desk
+  ANC cortech-7610-endurance-ada-compliant-wall-mounted-desk | Cortech Endurance Wall Mount ADA Desk with Laminate Top – 7610
+  variants ADS 1 / ANC 1; images ADS 5 / ANC 5
+    C601206 weight 255.0 -> 34.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7600-8600-endurance-all-purpose-wall-mount-shelf-step | Cortech 7600 / 8600 Endurance All Purpose Wall Mount Shelf / Wall Step
+  ANC cortech-7600-8600-endurance-all-purpose-wall-mount-shelf-step | Cortech Endurance All Purpose Wall Mount Shelf / Step – 7600 / 8600
+  variants ADS 2 / ANC 2; images ADS 4 / ANC 4
+    C601203-01 name '7600 - Step' -> '7600 - Shelf / Step'; weight 5.0 -> 2.5
+    C601203-02 name '8600 - Step 2.0' -> '8600 - Shelf / Step 2.0'; weight 5.0 -> 4.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7484-endurance-crew-chair-with-arms | Cortech 7484 Endurance Crew Chair with Arms
+  ANC cortech-7484-endurance-crew-chair-with-arms | Cortech Endurance Crew Arm Chair – 7484 / 7484S / 7484KT
+  variants ADS 3 / ANC 3; images ADS 5 / ANC 5
+    C601205-01 weight 255.0 -> 30.0
+    C601205-02 weight 255.0 -> 30.0
+    C601205-03 weight 255.0 -> 30.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-6484-endurance-armless-crew-chair | Cortech 6484 Endurance Armless Crew Chair
+  ANC cortech-6484-endurance-armless-crew-chair | Cortech Endurance Crew Armless Chair – 6484 / 6484S / 6484KT
+  variants ADS 3 / ANC 3; images ADS 6 / ANC 6
+    C601204-01 weight 255.0 -> 30.0
+    C601204-02 weight 255.0 -> 30.0
+    C601204-03 weight 255.0 -> 30.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-276-endurance-sync-cube | Cortech 276 Endurance Sync Cube - Multi-Purpose Table/Ottoman
+  ANC cortech-276-endurance-sync-cube-table | Cortech Endurance Sync Durable Cube - Multi-Purpose Table / Ottoman - 276
+  variants ADS 2 / ANC 2; images ADS 5 / ANC 5
+   ADS-only 276 - without Access Door ADS-C601211 476.80 255.0
+   ADS-only 276S - with Access Door ADS-C601211 579.20 255.0
+   ANC-only 276 - without Access Door C601211-01 476.80 255.0
+   ANC-only 276S - with Access Door C601211-02 579.20 255.0
+===== cortech-274-endurance-sync-wedge-chair | Cortech 274 Endurance Sync Wedge Chair
+  ANC cortech-274-endurance-sync-wedge-chair | Cortech Endurance Sync Durable Wedge Chair - 274
+  variants ADS 2 / ANC 2; images ADS 6 / ANC 6
+   ADS-only 274 - without Access Door ADS-C601210 486.40 255.0
+   ADS-only 274S - with Access Door ADS-C601210 596.80 255.0
+   ANC-only 274 - without Access Door C601210-01 486.40 255.0
+   ANC-only 274S - with Access Door C601210-02 596.80 255.0
+===== cortech-270-endurance-sync-chair | Cortech 270 Endurance Sync Chair
+  ANC cortech-270-endurance-sync-chair | Cortech Endurance Sync Durable Chair - 270
+  variants ADS 2 / ANC 2; images ADS 5 / ANC 5
+   ADS-only 270 - without Access Door ADS-C601208 513.60 255.0
+   ADS-only 270S - with Access Door ADS-C601208 606.40 255.0
+   ANC-only 270 - without Access Door C601208-01 513.60 255.0
+   ANC-only 270S - with Access Door C601208-02 606.40 255.0
+   ANC images not on ADS: ['Cortech_Endurance_270_colors.jpg']
+===== cortech-272-endurance-sync-slim-chair | Cortech 272 Endurance Sync Slim Chair
+  ANC cortech-272-endurance-sync-slim-chair | Cortech Endurance Sync Durable Slim Chair - 272
+  variants ADS 2 / ANC 2; images ADS 5 / ANC 5
+   ADS-only 272 - without Access Door ADS-C601209 504.00 255.0
+   ADS-only 272S - with Access Door ADS-C601209 596.80 255.0
+   ANC-only 272 - without Access Door C601209-01 504.00 255.0
+   ANC-only 272S - with Access Door C601209-02 596.80 255.0
+===== cortech-endurance-42-cylinder-base-table | Cortech 668S Endurance Table - 42" Round Top with Cylinder Base
+  ANC cortech-668-endurance-42-cylinder-base-table | Cortech Endurance Cylinder Base Molded Table with Round Top – 668S / 668GTS
+  variants ADS 2 / ANC 2; images ADS 5 / ANC 5
+    C601207-01 name '668S - Solid Top' -> '668S - Plain Top'; weight 255.0 -> 38.0
+    C601207-02 weight 255.0 -> 38.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-484-endurance-wedge-table | Cortech 484 Endurance Wedge Table
+  ANC cortech-484-endurance-wedge-table | Cortech Endurance Wedge Table – 484 / 484S
+  variants ADS 3 / ANC 3; images ADS 13 / ANC 13
+    C601213-01 weight 255.0 -> 13.0
+    C601213-02 price 512.00/640.00 vs ANC 94.40/118.00; weight 255.0 -> 13.0
+    C601213-03 weight 255.0 -> 5.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7300-endurance-locker-lockable-property-storage-unit | Cortech Endurance Durable Locker - Lockable Property Storage Unit - 7300 / 7200
+  ANC cortech-7300-endurance-locker-lockable-property-storage-unit | Cortech Endurance Locker – 7300 / 7200
+  variants ADS 2 / ANC 2; images ADS 7 / ANC 7
+    C601202-01 weight 255.0 -> 105.0
+    C601202-02 weight 255.0 -> 105.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-flexible-lid-for-rock-trays-with-cor-flex | Cortech Flexible Lid for Rock Trays with Cor-Flex
+  ANC cortech-2000xfl-flexible-lid-for-rock-trays-with-cor-flex | Cortech Rock Tray Lid with Cor-Flex
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 1
+    C601396-01 name '2000CLF -  Chocolate Brown' -> '2000CLF - Brown'
+    C601396-04 name '2000DGLF - Dark Grey' -> '2000DGLF - Dark Gray'
+===== cortech-the-rock-flexible-insulated-food-tray-with-cor-flex | Cortech The Rock Flexible Insulated Food Tray
+  ANC cortech-2000xf-the-rock-flexible-insulated-food-tray-with-cor-flex | Cortech Rock Insulated Food Tray with Cor-Flex – 2000F
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 1
+    C601395-01 name '2000CF - Chocolate Brown' -> '2000CF - Brown'
+    C601395-03 name '2000TCF - Terra Cotta' -> '2000TCF - Terracotta'
+    C601395-04 name '2000DGF - Dark Grey' -> '2000DGF - Dark Gray'
+===== cortech-96484-sabre-sectional-lounge-chair | Cortech 96484 Sabre Sectional Lounge Chair
+  ANC cortech-96484-sabre-sectional-lounge-chair | Cortech Sabre Lounge Chair – 96484 / 96484S
+  variants ADS 2 / ANC 2; images ADS 7 / ANC 12
+    C601522-01 weight 255.0 -> 38.0
+    C601522-02 weight 255.0 -> 38.0
+   ANC images not on ADS: ['Cortech-Sabre-Lounge-Chair-96484-Claylight-Angle-View.jpg', 'Cortech-Sabre-Lounge-Chair-96484-Sand-Angle-View.jpg', 'Cortech-Sabre-Lounge-Chair-96484-Seagrass-Angle-View.jpg', 'Cortech-Sabre-Lounge-Chair-96484-Tide-Angle-View.jpg', 'Cortech-Sabre-Lounge-Chair-96484S-Black-with-Access-Door-Angle-View.jpg', 'Cortech-Endurance-18-Color-Chart_a15da46c-aa78-4bb0-a3b8-b73a36841d7e.jpg']
+===== cortech-86484-razorback-stackable-chair | Cortech 86484 Razorback Stackable Chair
+  ANC cortech-86484-razorback-stackable-chair | Cortech Razorback Stackable Chair – 86484
+  variants ADS 1 / ANC 1; images ADS 3 / ANC 11
+    C601521-01 weight 255.0 -> 8.2
+   ANC images not on ADS: ['Cortech-Razorback-Stackable-Chair-86484-Blue-Gray-Angle-View.jpg', 'Cortech-Razorback-Stackable-Chair-86484-Brown-Angle-View.jpg', 'Cortech-Razorback-Stackable-Chair-86484-Buff-Angle-View.jpg', 'Cortech-Razorback-Stackable-Chair-86484-Fog-Gray-Angle-View.jpg', 'Cortech-Razorback-Stackable-Chair-86484-Green-Angle-View.jpg', 'Cortech-Razorback-Stackable-Chair-86484-Plum-Angle-View.jpg', 'Cortech-Razorback-Stackable-Chair-86484-Slate-Blue-Angle-View.jpg', 'Cortech-Razorback-Stackable-Chair-86484-Teal-Angle-View.jpg']
+===== cortech-106484-sentinel-arm-chair | Cortech 106484 Sentinel Arm Chair
+  ANC cortech-106484-sentinel-arm-chair | Cortech Sentinel Arm Chair – 106484 / 106484S
+  variants ADS 2 / ANC 2; images ADS 5 / ANC 10
+    C601523-01 weight 255.0 -> 35.0
+    C601523-02 weight 255.0 -> 35.0
+   ANC images not on ADS: ['Cortech-Sentinel-Arm-Chair-106484-Black-Angle-View.jpg', 'Cortech-Sentinel-Arm-Chair-106484-Claylight-Angle-View.jpg', 'Cortech-Sentinel-Arm-Chair-106484-Sand-Angle-View.jpg', 'Cortech-Sentinel-Arm-Chair-106484-Seagrass-Angle-View.jpg', 'Cortech-Sentinel-Arm-Chair-106484-Tide-Angle-View.jpg', 'Cortech-Endurance-18-Color-Chart_a15da46c-aa78-4bb0-a3b8-b73a36841d7e.jpg']
+===== cortech-master-box-lockable-inmate-property-storage | Cortech Lockable Master Box - Inmate Property Storage
+  ANC cortech-master-box-lockable-inmate-property-storage | Cortech Master Box Lockable Inmate Property Storage Box – 3825M / 7268M / 8568M
+  variants ADS 3 / ANC 3; images ADS 1 / ANC 1
+    C601626-01 weight 255.0 -> 7.0
+    C601626-02 weight 255.0 -> 9.0
+    C601626-03 weight 255.0 -> 13.0
+===== cortech-kangaroo-cart | Cortech Kangaroo Cart
+  ANC cortech-kangaroo-cart | Cortech Kangaroo All Purpose Delivery Cart
+  variants ADS 8 / ANC 8; images ADS 1 / ANC 1
+    C601525-01 name 'CC116 - Black Repro Material' -> 'CC116 - Repro Black Material'; weight 255.0 -> 52.0
+    C601525-02 name 'CC2 - White Food Grade Material' -> 'CC2 - White General Use Material'; weight 255.0 -> 52.0
+    C601525-03 name 'CC720 - Green Food Grade Material' -> 'CC720 - Green General Use Material'; weight 255.0 -> 52.0
+    C601525-08 weight 255.0 -> 52.0
+    C601525-04 name 'CC280 - Gray Food Grade Material' -> 'CC280 - Gray General Use Material'; weight 255.0 -> 52.0
+    C601525-05 name 'CC620 - Blue Food Grade Material' -> 'CC620 - Blue General Use Material'; weight 255.0 -> 52.0
+    C601525-06 name 'CC200 - Blue/Gray Flame Retardant Material' -> 'CC200 - Blue Gray Flame Retardant Material'; weight 255.0 -> 52.0
+    C601525-07 weight 255.0 -> 52.0
+===== cortech-barracuda-inmate-property-storage-box-lid | Cortech Barracuda Inmate Property Storage Box Lid
+  ANC cortech-barracuda-inmate-property-storage-box-lid | Cortech Barracuda Box Inmate Property Storage Box Lid – 9689P / 8289P
+  variants ADS 2 / ANC 2; images ADS 1 / ANC 1
+    C601384-01 name '9689 - Lid Universal (for 1.5 and 2.0 cu.ft. boxes)' -> '9689P - Lid Universal (for 1.5 and 2.0 cu.ft. boxes)'; weight 255.0 -> 4.0
+    C601384-02 weight 255.0 -> 5.0
+===== cortech-c1717-chuckwagon-tray-transport-cart | Cortech C1717 Chuckwagon Tray Transport Cart
+  ANC cortech-c1717-chuckwagon-tray-transport-cart | Cortech Chuckwagon Insulated Food Tray Delivery Cart – C1717 / C1717LH
+  variants ADS 2 / ANC 2; images ADS 1 / ANC 3
+    C601385-01 weight 255.0 -> 250.0
+    C601385-02 weight 255.0 -> 250.0
+   ANC images not on ADS: ['Cortech_Chuckwagon_C1717_insulated_food_tray_delivery_cart_with_door_open_52b16ba4-0a02-445d-ac63-2bd05af8c1ec.jpg', 'Cortech_Chuckwagon_C1717_insulated_food_tray_delivery_cart_with_doors_closed_77d4b9e8-869f-4893-91a9-68557fc81cd8.jpg']
+===== cortech-c1716-chuckwagon-jr-tray-transport-cart | Cortech C1716 Chuckwagon Jr. Tray Transport Cart
+  ANC cortech-c1716-chuckwagon-jr-tray-transport-cart | Cortech Chuckwagon Jr. Insulated Food Tray Delivery Cart – C1716 / C1716LH
+  variants ADS 2 / ANC 2; images ADS 1 / ANC 2
+    C601387-01 weight 255.0 -> 195.0
+    C601387-02 weight 255.0 -> 195.0
+   ANC images not on ADS: ['Cortech_Chuckwagon_Jr._C1716_insulated_food_tray_delivery_cart.jpg']
+===== cortech-2000-the-rock-insulated-food-tray | Cortech 2000 The Rock Insulated Food Tray
+  ANC cortech-2000-the-rock-insulated-food-tray | Cortech Rock Insulated Food Tray – 2000
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 7
+    C601388-01 name '2000C - Chocolate Brown' -> '2000C - Brown'; weight 20.0 -> 24.0
+    C601388-02 weight 20.0 -> 24.0
+    C601388-03 name '2000TC - Terra Cotta' -> '2000TC - Terracotta'; weight 20.0 -> 24.0
+    C601388-04 name '2000DG - Dark Grey' -> '2000DG - Dark Gray'; weight 20.0 -> 24.0
+   ANC images not on ADS: ['Cortech-Rock-Lid-Brown.jpg', 'Cortech-Rock-Lid-Dark-Gray.jpg', 'Cortech-Rock-Lid-Orange.jpg', 'Cortech-Rock-Tray-2000C-Brown.jpg', 'Cortech-Rock-Tray-2000DG-Dark-Gray.jpg', 'Cortech-Rock-Tray-2000O-Orange.jpg']
+===== cortech-3000-x-tray-insulated-food-tray | Cortech 3000 X-Tray Insulated Food Tray
+  ANC cortech-3000-x-tray-insulated-food-tray | Cortech X-Tray Insulated Food Tray – 3000
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 5
+    C601389-01 weight 20.0 -> 24.0
+    C601389-02 weight 20.0 -> 24.0
+    C601389-03 weight 20.0 -> 24.0
+    C601389-04 weight 20.0 -> 24.0
+   ANC images not on ADS: ['Cortech-X-Tray-3000DG-Dark-Gray.jpg', 'Cortech-X-Tray-3000O-Orange.jpg', 'Cortech-X-Tray-3000TC-Terracotta-2.jpg', 'Cortech-X-Tray-3000TC-Terracotta.jpg']
+===== cortech-3000l-x-tray-food-tray-lid | Cortech 3000L X-Tray Food Tray Lid
+  ANC cortech-3000l-x-tray-food-tray-lid | Cortech X-Tray Insulated Food Tray Lid – 3000L
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 4
+    C601390-01 name '3000CL - Chocolate Brown' -> '3000CL - Brown'
+    C601390-03 name '3000TCL - Terra Cotta' -> '3000TCL - Terracotta'
+    C601390-04 name '3000DGL - Dark Grey' -> '3000DGL - Dark Gray'
+   ANC images not on ADS: ['Cortech-X-Tray-Lid-3000DGL-Dark-Gray.jpg', 'Cortech-X-Tray-Lid-3000OL-Orange.jpg', 'Cortech-X-Tray-Lid-3000TCL-Terracotta.jpg']
+===== cortech-2500-the-rock-2-0-insulated-food-tray | Cortech 2500 THE ROCK 2.0 Insulated Food Tray
+  ANC cortech-2500-the-rock-2-0-insulated-food-tray | Cortech Rock 2.0 Insulated Food Tray – 2500
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 2
+    C601391-01 name '2500C - Chocolate Brown' -> '2500C - Brown'; weight 255.0 -> 24.0
+    C601391-02 weight 255.0 -> 24.0
+    C601391-03 name '2500TC - Terra Cotta' -> '2500TC - Terracotta'; weight 255.0 -> 24.0
+    C601391-04 name '2500DG - Dark Grey' -> '2500DG - Dark Gray'; weight 255.0 -> 24.0
+   ANC images not on ADS: ['Cortech-Rock-2.0-Tray-2500O-Orange.jpg']
+===== cortech-ez-bunk-stackable-platform-bed-sleep-surface | Cortech EZ Bunk Stackable Platform Bed Sleep Surface
+  ANC cortech-ez-bunk-stackable-platform-bed-sleep-surface | Cortech EZ Bunk Stackable Platform Bed Sleep Surface – 7501 / 7502
+  variants ADS 2 / ANC 2; images ADS 2 / ANC 4
+    C601393-01 name '7501 - Grey' -> '7501 - Blue Gray'; weight 255.0 -> 39.0
+    C601393-02 name '7502 - Blue' -> '7502 - Slate Blue'; weight 255.0 -> 39.0
+   ANC images not on ADS: ['Cortech-EZ-Bunk-7501-Blue-Gray-Angle-View.webp', 'Cortech-EZ-Bunk-7502-Slate-Blue-Angle-View.jpg']
+===== cortech-7901-endurance-floor-mounted-stool | Cortech 7901 Endurance Floor Mounted Stool
+  ANC cortech-7901-endurance-floor-mounted-stool | Cortech Endurance Floor Mounted Stool – 7901
+  variants ADS 1 / ANC 1; images ADS 2 / ANC 2
+    C601617-01 weight 255.0 -> 8.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7201-endurance-open-chest | Cortech 7201 Endurance Open Chest
+  ANC cortech-7201-endurance-open-chest | Cortech Endurance Open Storage Chest – 7201
+  variants ADS 1 / ANC 1; images ADS 3 / ANC 3
+    C601618 name '7201 Open Chest' -> '7201 - Open Chest'; weight 255.0 -> 58.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7603-endurance-wall-mount-desk-w-laminate-top | Cortech Endurance Wall Mount Desk, Laminate Top or All Plastic – 7603 / 7605
+  ANC cortech-7603-endurance-wall-mount-desk-w-laminate-top | Cortech Endurance Wall Mount Desk, Laminate Top or All Plastic – 7603 / 7605
+  variants ADS 2 / ANC 2; images ADS 2 / ANC 2
+    C601619-01 price 1100.80/1470.00 vs ANC 1100.80/1376.00; weight 255.0 -> 35.0
+    C601619-02 weight 255.0 -> 35.0
+===== cortech-7602-endurance-night-table | Cortech 7602 / 7609 Endurance Night Table
+  ANC cortech-7602-endurance-night-table | Cortech Endurance Nightstand – 7602 / 7609
+  variants ADS 2 / ANC 2; images ADS 2 / ANC 2
+    C601620-01 weight 255.0 -> 26.0
+    C601620-02 weight 255.0 -> 26.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7111-endurance-4-shelf-wall-mount | Cortech 7111 Endurance 4-Shelf Wall Mount Open Storage Unit
+  ANC cortech-7111-endurance-4-shelf-wall-mount | Cortech Endurance 4-Shelf Wall Mount Storage Unit – 7111
+  variants ADS 1 / ANC 1; images ADS 5 / ANC 5
+    C601621 weight 255.0 -> 48.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7607-endurance-floor-mounted-desk | Cortech 7607 / 7608 Endurance Standing or Floor Mounted Desk
+  ANC cortech-7607-endurance-floor-mounted-desk | Cortech Endurance Floor Mounted Desk – 7607 / 7608
+  variants ADS 2 / ANC 2; images ADS 3 / ANC 3
+    C601622-01 weight 255.0 -> 47.0
+    C601622-02 weight 255.0 -> 47.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-7614-endurance-2-shelf-wall-mounted-shelf | Cortech 7614 Endurance 2-Shelf Wall Mounted Shelf
+  ANC cortech-7614-endurance-2-shelf-wall-mounted-shelf | Cortech Endurance 2-Shelf Wall Mounted Shelf – 7614
+  variants ADS 1 / ANC 1; images ADS 4 / ANC 4
+    C601623 weight 255.0 -> 20.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-66749-endurance-x-base-table-w-round-top | Cortech 66749 / 66751 Endurance X-Base Table with Round Top
+  ANC cortech-66749-endurance-x-base-table-w-round-top | Cortech Endurance X-Base Molded Table with Round Top – 66749 / 66751
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 5
+    C601624-01 name '66749 - 42" Solid Top' -> '66749 - 42" Plain Top'; weight 255.0 -> 55.0
+    C601624-02 weight 255.0 -> 55.0
+    C601624-03 name '66751 - 48" Solid Top' -> '66751 - 48" Plain Top'; weight 255.0 -> 60.0
+    C601624-04 weight 255.0 -> 60.0
+   ANC images not on ADS: ['Cortech-Endurance-X-Base-Round-Table-66751-Aqua-Angle-View.jpg', 'Cortech-Endurance-X-Base-Round-Table-66749-Claylight-Angle-View.jpg', 'Cortech-Endurance-X-Base-Round-Table-66749-Tide-Angle-View.jpg', 'Cortech-Endurance-X-Base-Round-Table-66749GT-Game-Top-Tide-Angle-View.jpg']
+===== cortech-116484-sentinel-armless-chair | Cortech 116484 Sentinel Armless Chair
+  ANC cortech-116484-sentinel-armless-chair | Cortech Sentinel Armless Chair – 116484 / 116484S
+  variants ADS 2 / ANC 2; images ADS 5 / ANC 10
+    C601625-01 weight 255.0 -> 30.0
+    C601625-02 weight 255.0 -> 30.0
+   ANC images not on ADS: ['Cortech-Sentinel-Armless-Chair-116484-Claylight-Angle-View.jpg', 'Cortech-Sentinel-Armless-Chair-116484-Seagrass-Angle-View.jpg', 'Cortech-Sentinel-Armless-Chair-116484-Tide-Angle-View.jpg', 'Cortech-Sentinel-Armless-Chair-116484-Sand-Angle-View.jpg', 'Cortech-Sentinel-Armless-Chair-116484-Midnight-Blue-Angle-View.jpg', 'Cortech-Endurance-18-Color-Chart_a15da46c-aa78-4bb0-a3b8-b73a36841d7e.jpg']
+===== cortech-barracuda-box-inmate-property-storage | Cortech Barracuda Box - Inmate Property Storage Box
+  ANC cortech-barracuda-box-inmate-property-storage | Cortech Barracuda Box Inmate Property Storage Box – 3825P / 7268P / 8568P
+  variants ADS 3 / ANC 3; images ADS 1 / ANC 4
+    C601524-01 weight 255.0 -> 6.0
+    C601524-02 weight 255.0 -> 8.0
+    C601524-03 weight 255.0 -> 12.0
+   ANC images not on ADS: ['Cortech-Barracuda-Box-8568P-Extra-Large-with-Lid-Angle-View.jpg', 'Cortech-Barracuda-Box-3825P-Standard-Angle-View.jpg', 'Cortech-Barracuda-Box-7268P-Large-Angle-View.jpg']
+===== cortech-master-box-lid-inmate-property-storage | Cortech Master Box Lid - Inmate Property Storage
+  ANC cortech-master-box-lid-inmate-property-storage | Cortech Master Box Inmate Property Storage Box Lid – 9689M / 8289M
+  variants ADS 2 / ANC 2; images ADS 1 / ANC 1
+    C601627-01 weight 255.0 -> 4.0
+    C601627-02 weight 255.0 -> 5.0
+===== cortech-c1719-the-tray-master-food-delivery-cart | Cortech C1719 Tray Master Food Delivery Cart
+  ANC cortech-c1719-the-tray-master-food-delivery-cart | Cortech Tray Master Non-Insulated Food Tray Delivery Cart – C1719
+  variants ADS 1 / ANC 1; images ADS 1 / ANC 1
+    C601630-01 weight 255.0 -> 240.0
+===== cortech-lid-for-rock-and-rock-2-0-food-trays | Cortech Lid for Rock and Rock 2.0 Food Trays
+  ANC cortech-lid-for-rock-and-rock-2-0-food-trays | Cortech Rock and Rock 2.0 Food Tray Lid
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 4
+    C601631-01 name '2000CL - Chocolate Brown' -> '2000CL - Brown'; weight 10.0 -> 15.0
+    C601631-02 weight 10.0 -> 15.0
+    C601631-03 name '2000TCL - Terra Cotta' -> '2000TCL - Terracotta'; weight 10.0 -> 15.0
+    C601631-04 name '2000DGL - Dark Grey' -> '2000DGL - Dark Gray'; weight 10.0 -> 15.0
+   ANC images not on ADS: ['Cortech-Rock-Lid-Brown_64024864-894a-48ad-88fa-68d20dd80066.jpg', 'Cortech-Rock-Lid-Dark-Gray_54b4ee78-a397-4af0-b416-ea77b451cd5c.jpg', 'Cortech-Rock-Lid-Orange_921f21a5-865d-471e-bb62-c526cf947401.jpg']
+===== cortech-bmx5-bevmax-beverage-dispenser | Cortech BMX5 BevMax Beverage Dispenser
+  ANC cortech-bmx5-bevmax-beverage-dispenser | Cortech BevMax Insulated Beverage Dispenser – BMX5
+  variants ADS 5 / ANC 5; images ADS 1 / ANC 3
+    C601632-01 weight 50.0 -> 18.0
+    C601632-02 weight 50.0 -> 18.0
+    C601632-03 weight 50.0 -> 18.0
+    C601632-04 weight 50.0 -> 18.0
+    C601632-05 weight 50.0 -> 18.0
+   ANC images not on ADS: ['Cortech-BevMax-BMX5BN-Brown-Stacked.jpg', 'Cortech-BevMax-BMX5GT-Granite.jpg']
+===== cortech-66750-endurance-square-top-table-w-x-base | Cortech 66750 Endurance X-Base Table with Square Top
+  ANC cortech-66750-endurance-square-top-table-w-x-base | Cortech Endurance X-Base Molded Table with Square Top – 66750
+  variants ADS 2 / ANC 2; images ADS 1 / ANC 2
+    C601633-01 name '66750 - Solid Top' -> '66750 - 42x42 Plain Top'; weight 255.0 -> 59.0
+    C601633-02 name '66750GT - Game Top' -> '66750GT - 42x42 Game Top'; weight 255.0 -> 59.0
+   ANC images not on ADS: ['Cortech-Endurance-X-Base-Tables-in-Library-Room-View.webp']
+===== cortech-endurance-x-series-laminate-table-w-xbase | Cortech Endurance Laminate Table with XBase
+  ANC cortech-endurance-x-series-laminate-table-w-xbase | Cortech Endurance X-Series Laminate Table with X-Base
+  variants ADS 14 / ANC 14; images ADS 3 / ANC 4
+    C601634-01 weight 255.0 -> 65.0
+    C601634-02 weight 255.0 -> 65.0
+    C601634-03 name '36SDGX - 36x36 Square, Game Top, Dura-Edge' -> '36SDGX - 36x36 Square, Game Top, Dura-Edge'; weight 255.0 -> 65.0
+    C601634-04 name '36SVGX - 36x36 Square, Game Top, Vinyl Edge' -> '36SVGX - 36x36 Square, Game Top, Vinyl Edge'; weight 255.0 -> 65.0
+    C601634-05 name '42RDPX - 42 Round, Plain, Dura-Edge' -> '42RDPX - 42" Round, Plain, Dura-Edge'; weight 255.0 -> 60.0
+    C601634-06 name '42RVPX - 42 Round, Plain, Vinyl Edge' -> '42RVPX - 42" Round, Plain, Vinyl Edge'; weight 255.0 -> 60.0
+    C601634-07 weight 255.0 -> 65.0
+    C601634-08 weight 255.0 -> 65.0
+    C601634-09 weight 255.0 -> 65.0
+    C601634-10 weight 255.0 -> 65.0
+    C601634-11 name '48RDPX - 48 Round, Plain, Dura-Edge' -> '48RDPX - 48" Round, Plain, Dura-Edge'; weight 255.0 -> 86.0
+    C601634-12 name '48RVPX - 48 Round, Plain, Vinyl Edge' -> '48RVPX - 48" Round, Plain, Vinyl Edge'; weight 255.0 -> 86.0
+    C601634-13 name '48RDGX - 48 Round, Game Top, Dura-Edge' -> '48RDGX - 48" Round, Game Top, Dura-Edge'; weight 255.0 -> 86.0
+    C601634-14 name '48RVGX - 48 Round, Game Top, Vinyl Edge' -> '48RVGX - 48" Round, Game Top, Vinyl Edge'; weight 255.0 -> 86.0
+   ANC images not on ADS: ['Cortech_Endurance_Laminate_Table_Colors_51107b2a-b9c9-4797-ae86-a39544ba2493.png']
+===== cortech-endurance-x-series-laminate-table-w-steel-legs | Cortech Endurance X-Series Laminate Table with Steel Legs
+  ANC cortech-endurance-x-series-laminate-table-w-steel-legs | Cortech Endurance Steel Leg Laminate Table
+  variants ADS 16 / ANC 16; images ADS 4 / ANC 4
+    C601635-01 weight 255.0 -> 65.0
+    C601635-03 weight 255.0 -> 65.0
+    C601635-05 weight 255.0 -> 65.0
+    C601635-07 weight 255.0 -> 65.0
+    C601635-09 weight 255.0 -> 65.0
+    C601635-11 weight 255.0 -> 65.0
+    C601635-13 weight 255.0 -> 65.0
+    C601635-14 name '42SVGS - 42"x42" Square Vinyl-Edge Game-Top Steel-Legs' -> '42SVGS - 42x42 Square, Game Top, Vinyl Edge'; weight 255.0 -> 65.0
+    C601635-15 name '42RDPS - 42 Round, Plain, Dura-Edge Edge' -> '42RDPS - 42" Round, Plain, Dura-Edge'; weight 255.0 -> 60.0
+    C601635-17 name '42RVPS - 42 Round, Plain, Vinyl Edge' -> '42RVPS - 42" Round, Plain, Vinyl Edge'; weight 255.0 -> 60.0
+    C601635-19 name '48RDPS - 48 Round, Plain, Dura-Edge' -> '48RDPS - 48" Round, Plain, Dura-Edge'; weight 255.0 -> 86.0
+    C601635-21 name '48RVPS - 48 Round, Plain, Vinyl Edge' -> '48RVPS - 48" Round, Plain, Vinyl Edge'; weight 255.0 -> 86.0
+    C601635-23 name '48RDGS - 48 Round, Game Top, Dura-Edge' -> '48RDGS - 48" Round, Game Top, Dura-Edge'; weight 255.0 -> 86.0
+    C601635-25 name '48RVGS - 48 Round, Game Top, Vinyl Edge' -> '48RVGS - 48" Round, Game Top, Vinyl Edge'; weight 255.0 -> 86.0
+   ANC images not on ADS: ['Cortech_Endurance_Square_Table_Steel_Legs-GameTop.png']
+===== cortech-anchor-table-4-seat-round-top | Cortech Anchor Table - 4 Seat, 42" Round Top or Square Top
+  ANC cortech-anchor-table-4-seat-round-top | Cortech Anchor 4-Seat Laminate Table with Molded Seats – 42RDAB / 42SDAB
+  variants ADS 2 / ANC 2; images ADS 2 / ANC 3
+    C601636-01 name '42RDAB - Round Top' -> '42RDAB - 42” Round Top, U-legs'; weight 255.0 -> 140.0
+    C601636-02 name '42SDAB - Square Top' -> '42SDAB - 42”×42” Square Top, U-legs'; weight 255.0 -> 140.0
+   ANC images not on ADS: ['Cortech-Anchor-table-4-seat-42inch-round-top-U-legs.png']
+===== cortech-anchor-table-6-seat-round-top | Cortech Anchor Table - 6 Seat, 48" Round Top
+  ANC cortech-anchor-table-6-seat-round-top | Cortech Anchor 6-Seat Round Laminate Table with Molded Seats – 48R6DAB
+  variants ADS 1 / ANC 1; images ADS 2 / ANC 3
+    C601637 name '48R6DAB - 6 Seat Round' -> '48R6DAB - 48” Round Top, U-legs'; weight 255.0 -> 150.0
+   ANC images not on ADS: ['Cortech-Anchor-table-6-seat-48inch-round-top-U-legs.png']
+===== cortech-anchor-table-6-seat-rectangle-top | Cortech Anchor Table - 6 Seat, 30"x72" Rectangle Top
+  ANC cortech-anchor-table-6-seat-rectangle-top | Cortech Anchor 6-Seat Rectangle Laminate Table with Molded Seats – 3072ADPB
+  variants ADS 1 / ANC 1; images ADS 2 / ANC 3
+    C601638 name '3072ADPB - 6 Seat Rectangle' -> '3072ADPB - 30”×72” Rectangle Top, U-legs'; weight 255.0 -> 200.0
+   ANC images not on ADS: ['Cortech-Anchor-table-6-seat-30x72-rectangle-top-U-legs.png']
+===== cortech-anchor-table-8-seat-rectangle-top | Cortech Anchor Table - 8 Seat, 30"x96" Rectangle Top
+  ANC cortech-anchor-table-8-seat-rectangle-top | Cortech Anchor 8-Seat Rectangle Laminate Table with Molded Seats – 3096ADPB
+  variants ADS 1 / ANC 1; images ADS 2 / ANC 3
+    C601639 name '3096ADPB - 8 Seat Rectangle' -> '3096ADPB - 30”×96” Rectangle Top, U-legs'; weight 255.0 -> 265.0
+   ANC images not on ADS: ['Cortech-Anchor-table-8-seat-30x96-rectangle-top-U-legs.png']
+===== cortech-146484-radial-rocker-chair | Cortech 146484 Radial Rocker Chair
+  ANC cortech-146484-radial-rocker-chair | Cortech Radial Rocker Molded Rocking Chair – 146484 / 146484S
+  variants ADS 2 / ANC 2; images ADS 5 / ANC 10
+    C601640-01 weight 255.0 -> 60.0
+    C601640-02 weight 255.0 -> 60.0
+   ANC images not on ADS: ['Cortech-Radial-Rocker-Molded-Rocking-Chair-146484-Claylight-Angle-View.jpg', 'Cortech-Radial-Rocker-Molded-Rocking-Chair-146484-Midnight-Blue-Angle-View.jpg', 'Cortech-Radial-Rocker-Molded-Rocking-Chair-146484-Sand-Angle-View.jpg', 'Cortech-Radial-Rocker-Molded-Rocking-Chair-146484-Seagrass-Angle-View.jpg', 'Cortech-Radial-Rocker-Molded-Rocking-Chair-146484-Tide-Angle-View.jpg', 'Cortech-Endurance-18-Color-Chart_7cd86c4d-8fb4-4c0d-9688-4350f4c41852.jpg']
+===== cortech-structured-seating-connected-beam-seating | Cortech Structured Seating Connected Beam Seating
+  ANC cortech-structured-seating-connected-beam-seating | Cortech Structured Seating Connected Beam Seating System
+  variants ADS 10 / ANC 10; images ADS 1 / ANC 2
+    C601641-01 weight 255.0 -> 35.0
+    C601641-08 weight 255.0 -> 62.0
+    C601641-15 weight 255.0 -> 80.0
+    C601641-22 weight 255.0 -> 147.0
+    C601641-29 weight 255.0 -> 62.0
+    C601641-36 weight 255.0 -> 80.0
+    C601641-43 name '42 - 3 seats, with arms' -> '42 - 4 seats, with arms'; weight 255.0 -> 147.0
+    C601641-50 weight 255.0 -> 62.0
+    C601641-57 weight 255.0 -> 80.0
+    C601641-64 weight 255.0 -> 147.0
+   ANC images not on ADS: ['Cortech-Structured-Seating-45-4-Seat-with-Arms-Blue-Gray-Angle-View.jpg']
+===== cortech-126484-endurance-cube-end-table | Cortech 126484 Endurance Cube All Purpose End Table
+  ANC cortech-126484-endurance-cube-end-table | Cortech Endurance Cube All Purpose End Table – 126484 / 126484S
+  variants ADS 2 / ANC 2; images ADS 2 / ANC 2
+    C601642-01 weight 255.0 -> 56.0
+    C601642-02 weight 255.0 -> 56.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-136484-endurance-bench | Cortech 136484 Endurance Bench
+  ANC cortech-136484-endurance-bench | Cortech Endurance Bench – 136484
+  variants ADS 1 / ANC 1; images ADS 2 / ANC 2
+   ADS-only 136484 Bench ADS-C601643 988.80 255.0
+   ANC-only 136484 - Bench C601643-01 988.80 35.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
+===== cortech-ventura-mirror | Cortech Ventura Acrylic Mirror
+  ANC cortech-ventura-mirror | Cortech Ventura Acrylic Mirror – VM1115 / VM1520 / VM1824
+  variants ADS 3 / ANC 3; images ADS 1 / ANC 1
+===== cortech-cc200l-lid-for-kangaroo-cart | Cortech Lid for Kangaroo Cart
+  ANC cortech-cc200l-lid-for-kangaroo-cart | Cortech Kangaroo Cart Lid
+  variants ADS 8 / ANC 8; images ADS 1 / ANC 1
+    C601646-02 name 'CC2L - White Food Grade Material' -> 'CC2L - White General Use Material'
+    C601646-03 name 'CC720L - Green Food Grade Material' -> 'CC720L - Green General Use Material'
+    C601646-04 name 'CC280L - Gray Food Grade Material' -> 'CC280L - Gray General Use Material'
+    C601646-05 name 'CC620L - Blue Food Grade Material' -> 'CC620L - Blue General Use Material'
+===== cortech-cg-corner-guards | Cortech CG Corner Guards
+  ANC cortech-cg-corner-guards | Cortech Heavy Duty PVC Corner Guards – CG
+  variants ADS 92 / ANC 92; images ADS 3 / ANC 7
+    C601647-01 name '1.5x1.5x48 Beige Grain' -> 'CGTBG - 1.5x1.5x48 Beige Grain'
+    C601647-01 name '1.5x1.5x48 Blue Grain' -> 'CGTBG - 1.5x1.5x48 Beige Grain'
+    C601647-01 name '1.5x1.5x48 White Grain' -> 'CGTBG - 1.5x1.5x48 Beige Grain'
+    C601647-01 name '1x1x48 Almond, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Almond, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Almond, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose  Almond, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Black, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Black, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Black, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Black, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Clear, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Clear, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Eggshell, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Eggshell, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Eggshell, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Eggshell, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Gray, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Gray, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Gray, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Gray, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Bronze, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Bronze, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Bronze, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Bronze, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Silver, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Silver, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Silver, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Silver, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 White, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 White, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose White, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose White, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Yellow, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '1x1x48 Yellow, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Yellow, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2.5x2.5x48 Bullnose Yellow, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 16.00/20.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Almond, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Almond, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Black, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Black, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Clear, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Eggshell, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Eggshell, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Gray, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Gray, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Bronze, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Bronze, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Silver, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Silver, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 White, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 White, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Yellow, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '2x2x48 Yellow, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 17.60/22.00 vs ANC 14.40/18.00
+    C601647-01 name '3x3x48 Almond, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Almond, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Black, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Black, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Clear, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Eggshell, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Eggshell, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Gray, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48  Gray, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Bronze, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Bronze, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Silver, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Silver, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 White, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 White, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Yellow, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '3x3x48 Yellow, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 20.80/26.00 vs ANC 14.40/18.00; weight 3.0 -> 2.0
+    C601647-01 name '4x4x48 Almond, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Almond, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Black, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Black, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Clear, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Eggshell, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Eggshell, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Gray, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Gray, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Bronze, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Bronze, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Silver, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Silver, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 White, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 White, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Yellow, Adhesive' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Yellow, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '3x3x48 Diamond Tread Silver, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '3x3x48 Diamond Tread Yellow, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Diamond Tread Yellow, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 22.40/28.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+    C601647-01 name '4x4x48 Diamond Tread Silver, Hardware' -> 'CGTBG - 1.5x1.5x48 Beige Grain'; price 25.60/32.00 vs ANC 14.40/18.00; weight 4.0 -> 2.0
+   ANC-only CGTBL - 1.5x1.5x48 Blue Grain C601647-02 14.40 2.0
+   ANC-only CGTWH - 1.5x1.5x48 White Grain C601647-03 14.40 2.0
+   ANC-only CGA1X1X48A - 1x1x48 Almond, Adhesive C601647-04 16.00 2.0
+   ANC-only CGA1X1X48FR - 1x1x48 Almond, Hardware C601647-05 16.00 2.0
+   ANC-only CGABNA - 2.5x2.5x48 Bullnose Almond, Adhesive C601647-06 16.00 3.0
+   ANC-only CGABNFR - 2.5x2.5x48 Bullnose Almond, Hardware C601647-07 16.00 3.0
+   ANC-only CGB1X1X48A - 1x1x48 Black, Adhesive C601647-08 16.00 4.0
+   ANC-only CGB1X1X48FR - 1x1x48 Black, Hardware C601647-09 16.00 4.0
+   ANC-only CGBBNA - 2.5x2.5x48 Bullnose Black, Adhesive C601647-10 16.00 4.0
+   ANC-only CGBBNFR - 2.5x2.5x48 Bullnose Black, Hardware C601647-11 16.00 4.0
+   ANC-only CGC1X1X48 - 1x1x48 Clear, Hardware C601647-12 16.00 3.0
+   ANC-only CGCBN - 2.5x2.5x48 Bullnose Clear, Hardware C601647-13 16.00 3.0
+   ANC-only CGE1X1X48A - 1x1x48 Eggshell, Adhesive C601647-14 16.00 2.0
+   ANC-only CGE1X1X48FR - 1x1x48 Eggshell, Hardware C601647-15 16.00 2.0
+   ANC-only CGEBNA - 2.5x2.5x48 Bullnose Eggshell, Adhesive C601647-16 16.00 3.0
+   ANC-only CGEBNFR - 2.5x2.5x48 Bullnose Eggshell, Hardware C601647-17 16.00 3.0
+   ANC-only CGG1X1X48A - 1x1x48 Gray, Adhesive C601647-18 16.00 4.0
+   ANC-only CGG1X1X48FR - 1x1x48 Gray, Hardware C601647-19 16.00 4.0
+   ANC-only CGGBNA - 2.5x2.5x48 Bullnose Gray, Adhesive C601647-20 16.00 4.0
+   ANC-only CGGBNFR - 2.5x2.5x48 Bullnose Gray, Hardware C601647-21 16.00 4.0
+   ANC-only CGH1X1X48A - 1x1x48 Bronze, Adhesive C601647-22 16.00 3.0
+   ANC-only CGH1X1X48FR - 1x1x48 Bronze, Hardware C601647-23 16.00 3.0
+   ANC-only CGHBNA - 2.5x2.5x48 Bullnose Bronze, Adhesive C601647-24 16.00 2.0
+   ANC-only CGHBNFR - 2.5x2.5x48 Bullnose Bronze, Hardware C601647-25 16.00 3.0
+   ANC-only CGS1X1X48A - 1x1x48 Silver, Adhesive C601647-26 16.00 4.0
+   ANC-only CGS1X1X48FR - 1x1x48 Silver, Hardware C601647-27 16.00 4.0
+   ANC-only CGSBNA - 2.5x2.5x48 Bullnose Silver, Adhesive C601647-28 16.00 3.0
+   ANC-only CGSBNFR - 2.5x2.5x48 Bullnose Silver, Hardware C601647-29 16.00 2.0
+   ANC-only CGW1X1X48A - 1x1x48 White, Adhesive C601647-30 16.00 2.0
+   ANC-only CGW1X1X48FR - 1x1x48 White, Hardware C601647-31 16.00 3.0
+   ANC-only CGWBNA - 2.5x2.5x48 Bullnose White, Adhesive C601647-32 16.00 3.0
+   ANC-only CGWBNFR - 2.5x2.5x48 Bullnose White, Hardware C601647-33 16.00 4.0
+   ANC-only CGY1X1X48A - 1x1x48 Yellow, Adhesive C601647-34 16.00 4.0
+   ANC-only CGY1X1X48FR - 1x1x48 Yellow, Hardware C601647-35 16.00 4.0
+   ANC-only CGYBNA - 2.5x2.5x48 Bullnose Yellow, Adhesive C601647-36 16.00 4.0
+   ANC-only CGYBNFR - 2.5x2.5x48 Bullnose Yellow, Hardware C601647-37 16.00 3.0
+   ANC-only CGA2X2X48A - 2x2x48 Almond, Adhesive C601647-38 17.60 3.0
+   ANC-only CGA2X2X48FR - 2x2x48 Almond, Hardware C601647-39 17.60 2.0
+   ANC-only CGB2X2X48A - 2x2x48 Black, Adhesive C601647-40 17.60 2.0
+   ANC-only CGB2X2X48FR - 2x2x48 Black, Hardware C601647-41 17.60 3.0
+   ANC-only CGC2X2X48 - 2x2x48 Clear, Hardware C601647-42 17.60 3.0
+   ANC-only CGE2X2X48A - 2x2x48 Eggshell, Adhesive C601647-43 17.60 4.0
+   ANC-only CGE2X2X48FR - 2x2x48 Eggshell, Hardware C601647-44 17.60 4.0
+   ANC-only CGG2X2X48A - 2x2x48 Gray, Adhesive C601647-45 17.60 4.0
+   ANC-only CGG2X2X48FR - 2x2x48 Gray, Hardware C601647-46 17.60 4.0
+   ANC-only CGH2X2X48A - 2x2x48 Bronze, Adhesive C601647-47 17.60 3.0
+   ANC-only CGH2X2X48FR - 2x2x48 Bronze, Hardware C601647-48 17.60 3.0
+   ANC-only CGS2X2X48A - 2x2x48 Silver, Adhesive C601647-49 17.60 2.0
+   ANC-only CGS2X2X48FR - 2x2x48 Silver, Hardware C601647-50 17.60 2.0
+   ANC-only CGW2X2X48A - 2x2x48 White, Adhesive C601647-51 17.60 3.0
+   ANC-only CGW2X2X48FR - 2x2x48 White, Hardware C601647-52 17.60 3.0
+   ANC-only CGY2X2X48A - 2x2x48 Yellow, Adhesive C601647-53 17.60 4.0
+   ANC-only CGY2X2X48FR - 2x2x48 Yellow, Hardware C601647-54 17.60 4.0
+   ANC-only CGA3X3X48A - 3x3x48 Almond, Adhesive C601647-55 20.80 4.0
+   ANC-only CGA3X3X48FR - 3x3x48 Almond, Hardware C601647-56 20.80 4.0
+   ANC-only CGB3X3X48A - 3x3x48 Black, Adhesive C601647-57 20.80 3.0
+   ANC-only CGB3X3X48FR - 3x3x48 Black, Hardware C601647-58 20.80 3.0
+   ANC-only CGC3X3X48 - 3x3x48 Clear, Hardware C601647-59 20.80 2.0
+   ANC-only CGE3X3X48A - 3x3x48 Eggshell, Adhesive C601647-60 20.80 2.0
+   ANC-only CGE3X3X48FR - 3x3x48 Eggshell, Hardware C601647-61 20.80 3.0
+   ANC-only CGG3X3X48A - 3x3x48 Gray, Adhesive C601647-62 20.80 3.0
+   ANC-only CGG3X3X48FR - 3x3x48 Gray, Hardware C601647-63 20.80 4.0
+   ANC-only CGH3X3X48A - 3x3x48 Bronze, Adhesive C601647-64 20.80 4.0
+   ANC-only CGH3X3X48FR - 3x3x48 Bronze, Hardware C601647-65 20.80 4.0
+   ANC-only CGS3X3X48A - 3x3x48 Silver, Adhesive C601647-66 20.80 4.0
+   ANC-only CGS3X3X48FR - 3x3x48 Silver, Hardware C601647-67 20.80 3.0
+   ANC-only CGW3X3X48A - 3x3x48 White, Adhesive C601647-68 20.80 3.0
+   ANC-only CGW3X3X48FR - 3x3x48 White, Hardware C601647-69 20.80 2.0
+   ANC-only CGY3X3X48A - 3x3x48 Yellow, Adhesive C601647-70 20.80 2.0
+   ANC-only CGY3X3X48FR - 3x3x48 Yellow, Hardware C601647-71 20.80 3.0
+   ANC-only CGA4X4X48A - 4x4x48 Almond, Adhesive C601647-72 22.40 3.0
+   ANC-only CGA4X4X48FR - 4x4x48 Almond, Hardware C601647-73 22.40 4.0
+   ANC-only CGB4X4X48A - 4x4x48 Black, Adhesive C601647-74 22.40 4.0
+   ANC-only CGB4X4X48FR - 4x4x48 Black, Hardware C601647-75 22.40 4.0
+   ANC-only CGC4X4X48 - 4x4x48 Clear, Hardware C601647-76 22.40 4.0
+   ANC-only CGE4X4X48A - 4x4x48 Eggshell, Adhesive C601647-77 22.40 3.0
+   ANC-only CGE4X4X48FR - 4x4x48 Eggshell, Hardware C601647-78 22.40 3.0
+   ANC-only CGG4X4X48A - 4x4x48 Gray, Adhesive C601647-79 22.40 2.0
+   ANC-only CGG4X4X48FR - 4x4x48 Gray, Hardware C601647-80 22.40 2.0
+   ANC-only CGH4X4X48A - 4x4x48 Bronze, Adhesive C601647-81 22.40 3.0
+   ANC-only CGH4X4X48FR - 4x4x48 Bronze, Hardware C601647-82 22.40 3.0
+   ANC-only CGS4X4X48A - 4x4x48 Silver, Adhesive C601647-83 22.40 4.0
+   ANC-only CGS4X4X48FR - 4x4x48 Silver, Hardware C601647-84 22.40 4.0
+   ANC-only CGW4X4X48A - 4x4x48 White, Adhesive C601647-85 22.40 4.0
+   ANC-only CGW4X4X48FR - 4x4x48 White, Hardware C601647-86 22.40 4.0
+   ANC-only CGY4X4X48A - 4x4x48 Yellow, Adhesive C601647-87 22.40 3.0
+   ANC-only CGY4X4X48FR - 4x4x48 Yellow, Hardware C601647-88 22.40 3.0
+   ANC-only CGDS3x3x48FR - 3x3x48 Diamond Tread Silver, Hardware C601647-89 22.40 4.0
+   ANC-only CGDY3x3x48FR - 3x3x48 Diamond Tread Yellow, Hardware C601647-90 22.40 4.0
+   ANC-only CGDY4x4x48FR - 4x4x48 Diamond Tread Yellow, Hardware C601647-91 22.40 4.0
+   ANC-only CGDS4x4x48FR - 4x4x48 Diamond Tread Silver, Hardware C601647-92 25.60 4.0
+   ANC images not on ADS: ['Cortech-Corner-Guard-CG-Black-Angle-View.jpg', 'Cortech-Corner-Guard-CG-Gray-on-Wall-View.jpg', 'Cortech-Corner-Guard-CG-White-Angle-View.jpg', 'Cortech-Corner-Guard-CG-Yellow-Angle-View.jpg']
+===== cortech-tp-tiger-series-security-wall-plates | Cortech TP Tiger Series Security Wall Plates
+  ANC cortech-tp-tiger-series-security-wall-plates | Cortech Tiger Plate Security Wall Plate Covers – TP
+  variants ADS 8 / ANC 8; images ADS 1 / ANC 9
+    C601648-01 name 'TPSS -  Single Switch' -> 'TPSS - Single Switch'; weight 2.0 -> 0.2
+    C601648-02 name 'TPDR - Single Duplex' -> 'TPDR - Duplex Receptacle'; weight 2.0 -> 0.2
+    C601648-03 name 'TPBB - Single Blank' -> 'TPBB - Blank'; weight 2.0 -> 0.2
+    C601648-04 name 'TPGF - Single GFI' -> 'TPGF - Ground Fault Interrupter Receptacle'; weight 2.0 -> 0.2
+    C601648-05 weight 2.0 -> 0.2
+    C601648-06 name 'TPDD - Double Duplex' -> 'TPDD - Double Duplex Receptacle'; weight 2.0 -> 0.2
+    C601648-07 name 'TPDGF - Double GFI' -> 'TPDGF - Double Ground Fault Interrupter Receptacles'; weight 2.0 -> 0.2
+    C601648-08 name 'TPDS - Double Switch' -> 'TPDS - Duplex Switch'; weight 2.0 -> 0.2
+   ANC images not on ADS: ['Cortech-Tiger-Plate-TPBB-Blank-Front-View.jpg', 'Cortech-Tiger-Plate-TPDR-Duplex-Receptacle-Front-View.jpg', 'Cortech-Tiger-Plate-TPDBB-Double-Blank-Front-View.jpg', 'Cortech-Tiger-Plate-TPDD-Double-Duplex-Receptacle-Front-View.jpg', 'Cortech-Tiger-Plate-TPDGF-Double-Ground-Fault-Interrupter-Receptacles-Front-View.jpg', 'Cortech-Tiger-Plate-TPDS-Duplex-Switch-Front-View.jpg', 'Cortech-Tiger-Plate-TPGF-Ground-Fault-Interrupter-Receptacle-Front-View.jpg', 'Cortech-Tiger-Plate-TPSS-Single-Switch-Front-View.jpg']
+===== cortech-cobra-mini-can-trash-receptacle | Cortech 710/714 Cobra Mini Can Trash Receptacle
+  ANC cortech-cobra-mini-can-trash-receptacle | Cortech Cobra Mini Can Trash Receptacle – 710 / 714
+  variants ADS 10 / ANC 10; images ADS 2 / ANC 3
+   ANC images not on ADS: ['Cortech-Cobra-Mini-Can-710-Overcast_3c0662ea-a2f5-4f5c-a122-0ba11c1718f9.jpg', 'Cortech-Cobra-Mini-Can-714-Midnight-Blue_3e2ca6a2-0219-4876-bc85-27c59c842d00.jpg', 'Cortech-Endurance-18-Color-Chart_eca9f763-aafb-4b3c-bd3f-444f33e7662f.jpg']
+===== cortech-c1720-chuckwagon-max-tray-transport-cart | Cortech C1720 Chuckwagon Max Tray Transport Cart with Stainless Steel Base
+  ANC cortech-c1720-chuckwagon-max-tray-transport-cart | Cortech Chuckwagon Max Insulated Tray Delivery Cart with Stainless Steel Base – C1720
+  variants ADS 4 / ANC 4; images ADS 1 / ANC 2
+    C602009-01 weight 255.0 -> 300.0
+    C602009-02 weight 255.0 -> 300.0
+    C602009-03 weight 255.0 -> 300.0
+    C602009-04 weight 255.0 -> 300.0
+   ANC images not on ADS: ['Cortech-Chuckwagon-Max-C1720LH-Delivery-Cart.jpg']
+===== cortech-7701-endurance-wall-mount-bunk | Cortech 7701 Endurance Wall Mount Bunk
+  ANC cortech-7701-endurance-wall-mount-bunk | Cortech Endurance Wall Mount Bunk – 7701
+  variants ADS 4 / ANC 4; images ADS 2 / ANC 2
+    C602048-01 weight 255.0 -> 150.0
+    C602048-02 weight 255.0 -> 14.0
+    C602048-03 name '703 - Endurance Wall Bunk Small Safety Rail' -> '7703 - Endurance Wall Bunk Small Safety Rail'; weight 255.0 -> 9.0
+    C602048-04 weight 255.0 -> 34.0
+   ANC images not on ADS: ['Cortech-Endurance-18-Color-Chart.jpg']
