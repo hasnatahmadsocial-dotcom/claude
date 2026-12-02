@@ -1358,5 +1358,13 @@
   "seo_title": "Evac+Chair Transporter Patient Transfer Device – 1-311 at Anchortex",
   "seo_desc": "Evac+Chair Transporter is a portable patient transfer device that lets staff lift a person from a wheelchair into an Evac+Chair evacuation chair for stair evacuation. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-311-transporter-patient-transport-seat.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-rescue-sheet",
+  "html": "shopify-html/EVAC-SHEET.html",
+  "subtitle": "Bed Evacuation Sheet That Stays Under the Mattress, So Staff Can Pull a Non-Ambulatory Patient to Safety on Their Own Mattress",
+  "seo_title": "Evac+Chair Evac+Sheet Rescue Sheet – 220-SHEET at Anchortex",
+  "seo_desc": "Evac+Chair Evac+Sheet is a rescue sheet that stays under the mattress, so staff can pull a non-ambulatory patient to safety on their own mattress, even down stairs. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-rescue-sheet.after-dec2.json"
  }
 ]
