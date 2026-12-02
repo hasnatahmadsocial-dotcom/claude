@@ -936,14 +936,6 @@
   "baseline": "baselines/cortech/cortech-cg-corner-guards.json"
  },
  {
-  "handle": "rex-dcs-cf-multi-purpose-extraction-stretcher-for-correctional-facilities",
-  "html": "shopify-html/REX-DCSCF.html",
-  "subtitle": "Folding Rescue Stretcher with Humane Restraints and Stair Descent Control for Jail and Prison Response Teams",
-  "seo_title": "Rapid Extraction REX DCS/CF Correctional Stretcher at Anchortex",
-  "seo_desc": "Rapid Extraction's Multi-Purpose Extraction Stretcher, the REX DCS/CF, is a folding correctional facility stretcher with Humane Restraint cuffs and stair descent control. Shop it at Anchortex.",
-  "baseline": "baselines/evac/rex-dcs-cf-multi-purpose-extraction-stretcher-for-correctional-facilities.json"
- },
- {
   "handle": "rex-one-dcs-multi-purpose-extraction-stretcher-with-descent-control-system",
   "html": "shopify-html/REX-DCS.html",
   "subtitle": "Multi-Purpose Extraction Stretcher and Stair Stretcher with a Hand Brake for Controlled Descent Down Stairwells and Steep Terrain",
@@ -1286,5 +1278,13 @@
   "seo_title": "Norix B-Side Molded Side Table and Stool at Anchortex",
   "seo_desc": "Norix B-Side is a one-piece molded piece that works as a side table or a stool, in an 18” round or square shape, with a lifetime warranty. Shop Anchortex.",
   "baseline": "baselines/norix-nov30/norix-be970-be985-b-side-table-chair-n700387.after-dec2.json"
+ },
+ {
+  "handle": "rex-dcs-cf-multi-purpose-extraction-stretcher-for-correctional-facilities",
+  "html": "shopify-html/REX-DCSCF.html",
+  "subtitle": "Folding Rescue Stretcher with Humane Restraints and Stair Descent Control for Jail and Prison Response Teams",
+  "seo_title": "Rapid Extraction Correctional Stretcher – REX DCS/CF at Anchortex",
+  "seo_desc": "Rapid Extraction's Multi-Purpose Extraction Stretcher, the REX DCS/CF, is a folding correctional facility stretcher with Humane Restraint cuffs and stair descent control. Shop Anchortex.",
+  "baseline": "baselines/evac/rex-dcs-cf-multi-purpose-extraction-stretcher-for-correctional-facilities.after-dec2.json"
  }
 ]
