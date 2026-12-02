@@ -59,16 +59,15 @@ Norix manufactures durable furniture for demanding environments, including behav
 ## Meta Title and Description
 **Meta title (60 characters):** Norix Vesta Molded Lounge Armless Chair - VA630 at Anchortex
 **Current meta title:** Norix Vesta - Armless Lounge Chair - One-Piece Rotationally-Molded - Model VA630 at Anchortex
-**Meta description (177 characters):** Norix Vesta Lounge Armless Chair is a one-piece molded chair with an extra-wide 27 inch seat, a ligature resistant design, and a ballast port for dayrooms. Shop it at Anchortex.
+**Meta description (177 characters):** Norix Vesta Lounge Armless Chair is a one-piece molded chair with an extra-wide 27” [STRIKE  inch ]seat, a ligature resistant design, and a ballast port for dayrooms. Shop [STRIKE it at ]Anchortex.
 **Current meta description:** Norix’s Vesta Armless Lounge Chair features a durable design with no openings for safe use in behavioral health facilities. Anchortex provides access to a full range of anti‑ligature furniture.
 ## Notes and Questions
   - Series section: I used the "About Norix Seating" section from the C920 Progress Chair tab instead of our current "About Norix Vesta Seating Series" paragraphs, which describe the guest and lounge chairs together. The new copy explains each chair on its own.
   - Height: our current page says 33” high. The spec sheet says 32.8”, so I used the spec sheet. The worksheet height (rows 295-296) is 32.8.
   - Prices checked: $564 (not upholstered) and $1,080.80 (upholstered, Grade B) are 80% of the Norix list prices of $705 and $1,351 (compare-at $705 and $1,351). No change.
-  - Upholstered variant: our page sells the Grade B upholstered seat. The price list also has grades C through H and COM. Would you like any of them as variants? If yes, please give me the SKUs.
+  - Upholstered variant: our page sells the Grade B upholstered seat. The price list also has grades C through H and COM. Would you like any of them as variants? [HL No]  If yes, please give me the SKUs.
   - Options: the price list shows the bolt-down kit (C011-053) at $100 and factory ballasting (50 lbs) at $84 (list). They are in the text but are not variants.
-  - Images: the 7 current images are kept. The first image shows the chair in Lagoon, a color Norix no longer lists. Norix has a 600×600 photo in Twilight (Vesta_Lng_Armless_Twilight_web.jpg). Would you like me to replace the Lagoon photo with it?
+  - Images: the 7 current images are kept. The first image shows the chair in Lagoon, a color Norix no longer lists. Norix has a 600×600 photo in Twilight (Vesta_Lng_Armless_Twilight_web.jpg). Would you like me to replace the Lagoon photo with it? [HL yes]
   - Removed: the long old "About Norix Furniture" paragraph; replaced with the standard paragraph used on all Norix pages.
 
-  - 
 
