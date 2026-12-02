@@ -1198,5 +1198,13 @@
   "seo_title": "Norix Terra Upholstered Steel-Frame Arm Chair at Anchortex",
   "seo_desc": "Norix Terra is an upholstered arm chair on a welded steel sled base, with 22” or 30” seats and open, half, or full arms for lobbies and waiting rooms. Shop Anchortex.",
   "baseline": "baselines/norix-nov30/norix-terra-steel-frame-arm-chairs-ta1-ta2.after-dec1.json"
+ },
+ {
+  "handle": "norix-terra-tandem-seating-2-or-3-chairs",
+  "html": "shopify-html/TC1.html",
+  "subtitle": "Two- and Three-Seat Upholstered Tandem Seating on a Welded Steel Sled Base, with 22” or 30” Seats and Open, Half, or Full Arms",
+  "seo_title": "Norix Terra Upholstered Tandem Seating at Anchortex",
+  "seo_desc": "Norix Terra Tandem Seating is a two or three seat upholstered unit on a welded steel sled base, with 22” or 30” seats and three arm styles for waiting rooms. Shop Anchortex.",
+  "baseline": "baselines/norix-nov30/norix-terra-tandem-seating-2-or-3-chairs.after-dec1.json"
  }
 ]
