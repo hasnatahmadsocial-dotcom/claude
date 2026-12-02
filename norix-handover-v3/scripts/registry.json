@@ -1318,5 +1318,13 @@
   "seo_title": "Evac+Chair 700H Tran-Seat Transport Chair for Stairs at Anchortex",
   "seo_desc": "Evac+Chair IBEX 700H Tran-Seat is a two-person transport chair for stairs that moves a patient up and down spiral and tight stairways with no lifting. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-ibex-700h-tran-seat-patient-stair-evacuation-seat.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-600h-evacuation-stair-chair",
+  "html": "shopify-html/EVAC-P600.html",
+  "subtitle": "Flat or Hammock Seat and Fold-Away Carry Handles for Downward and Upward Evacuation, Used in Place of an Evacuation Wheelchair on Stairs",
+  "seo_title": "Evac+Chair 600H Dual-Position Wheelchair Evacuation Chair at Anchortex",
+  "seo_desc": "Evac+Chair 600H is a dual-position wheelchair evacuation chair with a flat or hammock seat and fold-away carry handles for downward and upward evacuation on stairs. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-600h-evacuation-stair-chair.after-dec2.json"
  }
 ]
