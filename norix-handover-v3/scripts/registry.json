@@ -1334,5 +1334,13 @@
   "seo_title": "Evac+Chair 300H Lightweight Evacuation Stair Chair at Anchortex",
   "seo_desc": "Evac+Chair 300H is a lightweight evacuation stair chair with a 400 lb capacity and a dual-position seat that lets one operator move a person safely down the stairs. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-300h-evacuation-stair-chair.after-dec2.json"
+ },
+ {
+  "handle": "evac-chair-ulti-mat-s-ultimat-b",
+  "html": "shopify-html/EVAC-ULTIMAT.html",
+  "subtitle": "Padded Patient Evacuation Mat with a 660 lb or 1,000 lb Capacity for Two-Person Roll-and-Drag Evacuation Down Stairs",
+  "seo_title": "Evac+Chair Ulti-Mat Evacuation Sled for Stairs at Anchortex",
+  "seo_desc": "Evac+Chair Ulti-Mat is a padded evacuation sled for stairs, in standard and bariatric sizes, that lets two staff members roll and drag a person to safety with no lifting. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-ulti-mat-s-ultimat-b.after-dec2.json"
  }
 ]
