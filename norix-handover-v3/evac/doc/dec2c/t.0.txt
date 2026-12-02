@@ -1,0 +1,7 @@
+This project is to optimize all products in this category: https://www.anchortex.com/collections/work-place-safety-evacuation-chairs-and-stretchers 
+The process is the same as what we have been doing, with the addition of training Claude to consider the following keywords when optimizing the product pages.  Also, first ask Claude to optimize the collection page.
+Primary keyword: evacuation chair - volume per month is 600 searches
+Secondary keywords (vol/month): evac chair (500), evacuation chairs for stairs (150), emergency evacuation chair (100), stair evacuation chair (90), emergency stair chair (90), evacuation wheelchair* (80), evacuation sled (80), rescue chair (50)
+* we do not sell an evacuation wheelchair.  We could use this like: ”The REX chair can be used instead of an evacuation wheelchair in some circumstances.”
+Note: do not start this yet
+Waiting for more input from Ricky
