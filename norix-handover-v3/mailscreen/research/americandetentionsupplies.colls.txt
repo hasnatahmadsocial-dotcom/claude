@@ -1,0 +1,53 @@
+all	All
+sheets-pillowcases	Bed Sheets & Pillowcases
+blankets	Blankets
+inmate-apparel-and-footwear	Clothing and Footwear for Prisons and Corrections Facilities
+security-equipment	Contraband Security Equipment for Prisons and Detention Centers
+officer-accessories	Corrections Officer Accessories
+officer-footwear	Corrections Officer Footwear
+officer-uniforms	Corrections Officer Uniforms
+corrections-officer-products	Corrections Officer Uniforms and Gear
+corrections-and-detention-hardware-and-equipment	Detention Facility Hardware and Equipment
+detention-furniture	Detention Furniture
+disposable-transport-clothing	Disposable & Transport Clothing
+disposable-gloves	Disposable Gloves
+electronics	Electronics & Clear Radios
+evacuation-chairs-and-evacuation-stretchers	Evacuation Chairs & Stretchers
+corrections-facility-supplies	Facility
+feminine-hygiene	Feminine Hygiene
+kitchen-supplies	Food Service & Kitchen Supplies
+games	Games
+hair-care	Hair Care
+restraints	Handcuffs and Restraints for Prisons and Corrections Facilities
+health-personal-care	Health & Personal Care Products for Prisons and Detention Facilities
+hygiene-personal-care	Hygiene & Personal Care Items
+hygiene-kits	Hygiene Kits
+clothing-footwear-accessories	Inmate Clothing & Footwear Accessories
+inmate-footwear	Inmate Footwear for Prisons and Corrections Facilities
+inmate-management	Inmate Management
+inmate-outerwear	Inmate Outerwear
+property-storage	Inmate Property Storage
+inmate-slippers	Inmate Slippers
+janitorial	Janitorial and Sanitation Supplies (Jan-San)
+laundry-supplies	Laundry Supplies
+lockshop-armory	Lockshop & Armory Supplies for Prisons and Detention Centers
+mattresses-pillows	Mattresses & Pillows
+medical	Medical Supplies
+mens-underwear	Men's Inmate Underwear for Prisons and Corrections Facilities
+more-corrections-supplies	More
+oral-care	Oral Care
+ppe-products	PPE Products
+detention-furniture-home-page-copy	Prison and Detention Furniture
+inmate-clothing	Prison Inmate and Detainee Clothing and Uniforms
+mattresses-linens	Prison Mattresses, Sheets, and Towels
+shower-supplies	Prison Shower Curtains and Supplies
+mens-inmate-underwear-home-page-copy	Prison Underwear
+release-discharge-clothing	Release and Discharge Clothing (R&D) for Prisons and Corrections Facilities
+shower-shoes-slippers	Shower Shoes & Slippers
+sports-exercise-equipment	Sports & Exercise Equipment
+resident-safety	Suicide Prevention and Patient Safety
+tactical-riot-gear	Tactical & Riot Gear for Prisons and Detention Centers
+tactical-riot-gear-home-page-copy	Tactical & Riot Gear for Prisons and Detention Centers
+towels-washcloths	Towels & Washcloths
+womens-underwear	Women's Inmate Underwear for Prisons and Corrections Facilities
+office-supplies	Writing Supplies
