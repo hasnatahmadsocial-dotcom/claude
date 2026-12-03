@@ -1,10 +1,15 @@
-# ADS Cortech shared sections v2 (Dec 2, Andrew: add "correctional facilities", "detention centers", "institutional furniture used in correctional and detention environments")
+# ADS Cortech shared sections v3 (Dec 3: Andrew's About Cortech + Seating Applications from his 86484 marks)
+# v2 (Dec 2, Andrew: add "correctional facilities", "detention centers", "institutional furniture used in correctional and detention environments")
 ADS='https://www.americandetentionsupplies.com/collections/'
-ABOUT_CT=('Cortech USA (Correctional Technologies) makes durable institutional furniture, food service equipment, and facility products '
- 'for jails, prisons, detention centers, and other correctional facilities. Its products are built to stand up to constant use and abuse '
- 'in housing units, dayrooms, kitchens, and common areas, and to be easy to clean and maintain.')
+ABOUT_CT=('Cortech USA (Correctional Technologies) manufactures durable molded furniture, correctional food service equipment, and facility products '
+ 'for prisons, jails, detention centers, behavioral healthcare facilities, and other institutional environments. Its products are designed to withstand '
+ 'heavy daily use while addressing the durability, security, and maintenance needs of correctional and detention facilities.')
 APPS={
- 'dayroom':('Dayroom Seating and Tables',
+ 'seating':('Seating',
+   'is designed for correctional facility dayrooms and common areas where seating must withstand frequent use and demanding conditions.',
+   ['Dayrooms and common areas in jail and prison housing units','Inmate visitation rooms','Dining and multipurpose rooms','Other supervised areas where freestanding seating is appropriate'],
+   'detention-furniture','Detention Furniture'),
+ 'dayroom':('Dayroom Tables',
    'is institutional furniture used in correctional and detention environments. It is made for housing unit dayrooms and common areas, where furniture is used all day and has to hold up to rough treatment.',
    ['Dayrooms and common areas in jails, prisons, and detention centers','Visitation rooms in correctional facilities','Dining and multipurpose rooms','Intake, booking, and holding areas'],
    'detention-furniture','Detention Furniture'),

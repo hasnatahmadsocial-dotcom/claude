@@ -18,9 +18,9 @@ add('42RDAB - Anchor 4-Seat Table','42RDAB / 42SDAB: Cortech Anchor 4-Seat Lamin
 add('48R6DAB - Anchor 6-Seat Round Table','48R6DAB: Cortech Anchor 6-Seat Round Laminate Table with Molded Seats','Cortech Anchor 6-Seat Round Table','dayroom')
 add('3072ADPB - Anchor 6-Seat Rectangle Table','3072ADPB: Cortech Anchor 6-Seat Rectangle Laminate Table with Molded Seats','Cortech Anchor 6-Seat Rectangle Table','dayroom')
 add('3096ADPB - Anchor 8-Seat Rectangle Table','3096ADPB: Cortech Anchor 8-Seat Rectangle Laminate Table with Molded Seats','Cortech Anchor 8-Seat Rectangle Table','dayroom')
-add('270 - Sync Chair','270 / 270S: Cortech Sync Durable Chair','Cortech Sync Chair','dayroom',[ENDN,SYNC,sku_dup('270','C601208')])
-add('272 - Sync Slim Chair','272 / 272S: Cortech Sync Durable Slim Chair','Cortech Sync Slim Chair','dayroom',[ENDN,SYNC,sku_dup('272','C601209')])
-add('274 - Sync Wedge Chair','274 / 274S: Cortech Sync Durable Wedge Chair','Cortech Sync Wedge Chair','dayroom',[ENDN,SYNC,sku_dup('274','C601210')])
+add('270 - Sync Chair','270 / 270S: Cortech Sync Durable Chair','Cortech Sync Chair','seating',[ENDN,SYNC,sku_dup('270','C601208')])
+add('272 - Sync Slim Chair','272 / 272S: Cortech Sync Durable Slim Chair','Cortech Sync Slim Chair','seating',[ENDN,SYNC,sku_dup('272','C601209')])
+add('274 - Sync Wedge Chair','274 / 274S: Cortech Sync Durable Wedge Chair','Cortech Sync Wedge Chair','seating',[ENDN,SYNC,sku_dup('274','C601210')])
 add('276 - Sync Cube','276 / 276S: Cortech Sync Durable Cube Multi-Purpose Table / Ottoman','Cortech Sync Cube','dayroom',[ENDN,SYNC,sku_dup('276','C601211')])
 # --- Cell and dormitory furniture
 add('100 - Solstice Bed','100 / 100S3: Cortech Solstice Bed','Cortech Solstice Bed','cell')
