@@ -1,0 +1,337 @@
+55
+===== 100 - Solstice Bed | cortech-100-100s3-solstice-behavioral-health-bed
+  - OLD: Optional underside ballast doors (3 doors) for adding weight with sandbags (sandbags sold separately, loose sand not recommended) - order model 100S3
+  - OLD: Option to bolt to the floor via concealed pilot holes and hardware of your choice
+  - OLD: 10-Year Factory Warranty
+  + NEW: Optional underside ballast doors (3 doors) for adding weight with sandbags (sandbags sold separately; do not use loose sand) - order model 100S3
+  + NEW: Option to bolt to the floor via concealed pilot holes (hardware not included)
+  + NEW: Lifetime warranty against manufacturing defects
+  V 100 - Standard: weight 255.0 -> 120.0 lb
+  V 100S3 - 3 Doors: weight 255.0 -> 120.0 lb
+  IMG + 6 - 0 []
+===== 101 - Solstice Safeguard Bed | cortech-101-101s3-solstice-safetyguard-behavioral-health-bed-with-guardrails
+  - OLD: Optional underside ballast doors (3 doors) for adding weight with sandbags (sandbags sold separately, loose sand not recommended) - order model 101S3
+  - OLD: Option to bolt to the floor via concealed pilot holes and hardware of your choice (not included)
+  - OLD: 10-Year Factory Warranty
+  - OLD: Patent Pending
+  + NEW: Optional underside ballast doors (3 doors) for adding weight with sandbags (sandbags sold separately; do not use loose sand) - order model 101S3
+  + NEW: Option to bolt to the floor via concealed pilot holes (hardware not included)
+  + NEW: Lifetime warranty against manufacturing defects
+  V 101 - Standard: weight 255.0 -> 136.0 lb
+  V 101S3 - Ballastable: weight 255.0 -> 136.0 lb
+  IMG + 6 - 0 []
+===== 106484 - Sentinel Arm Chair | cortech-106484-sentinel-arm-chair
+  - OLD: 1500 lb. static load (Test reports available upon request)
+  - OLD: Specify with or without ballast access door: Without: 106484GR Green, 106484BK Black, 106484G Gray, 106484BR Brown, 106484BG Blue-Gray, 106484SB Slate Blue
+  - OLD: With access door: 106484GRS Green, 106484BKS Black, 106484GS Gray, 106484BRS Brown, 106484BGS Blue-Gray, 106484SBS Slate Blue
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  - OLD: 10 Year Warranty
+  - OLD: Categories: Behavioral Health Chairs, Furniture, Rotationally Molded Furniture, Behavioral/Mental Health Furniture, Commercial, Correctional Furniture, Corrections, Corrections Seating, Mental Health 
+  + NEW: Specify with or without ballast access door: 106484 - without ballast door
+  + NEW: 106484S - with access door
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Lifetime warranty against manufacturing defects
+  V 106484 - No Access Door: weight 255.0 -> 35.0 lb
+  V 106484S - With Access Door: weight 255.0 -> 35.0 lb
+  IMG + 6 - 1 ['Cortech_Sentinel_chair_colors.jpg']
+===== 116484 - Sentinel Armless Chair | cortech-116484-sentinel-armless-chair
+  - OLD: The Cortech Sentinel Arm Chair is a one-piece, rotationally molded chair designed to stand alone or be bolted together in group seating areas. Ergonomically designed and infused with CORx antimicrobia
+  - OLD: 1500 lb. static load (Test reports available upon request)
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  - OLD: 10 Year Warranty
+  - OLD: Categories: Behavioral Health Chairs, Furniture, Rotationally Molded Furniture, Behavioral/Mental Health Furniture, Commercial, Correctional Furniture, Corrections, Corrections Seating, Mental Health 
+  + NEW: The Cortech Sentinel Armless Chair is a one-piece, rotationally molded chair designed to stand alone or be bolted together in group seating areas. Ergonomically designed and infused with CORx antimicr
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Lifetime warranty against manufacturing defects
+  V 116484 - No Access Door: weight 255.0 -> 30.0 lb
+  V 116484S - With Access Door: weight 255.0 -> 30.0 lb
+  IMG + 6 - 1 ['Cortech_Sentinel_chair_colors_5da1e674-e70e-4db5-9c07-192d6e3c4078.jpg']
+===== 126484 - Endurance Cube End Table | cortech-126484-endurance-cube-end-table
+  - OLD: Bolt to the wall or floor via concealed pilot holes with hardware of your choice
+  - OLD: Specify with or without access door for adding ballast (sold separately): 126484 - Without access door: 126484GN Green, 126484BK Black, 96484G Gray, 126484BN Brown, 126484BG Blue-Gray, 96484SB Slate B
+  - OLD: 126484S - With access door: 126484GNS Green, 126484BKS Black, 96484GS Gray, 126484BNS Brown, 126484BGS Blue-Gray, 96484SBS Slate Blue, 126484SDS Sand
+  - OLD: 10 Year Warranty
+  + NEW: Bolt to the floor via concealed pilot holes (hardware not included)
+  + NEW: Specify with or without access door for adding ballast (sold separately): 126484 - Without access door
+  + NEW: 126484S - With access door
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Lifetime warranty against manufacturing defects
+  V 126484 - Cube Without Access Door: weight 255.0 -> 56.0 lb
+  V 126484S - Cube With Access Door: weight 255.0 -> 56.0 lb
+  IMG + 1 - 1 ['Cortech_Endurance_colors_85a266e4-861e-4e60-8788-b1a578807aeb.jpg']
+===== 136484 - Endurance Bench | cortech-136484-endurance-bench
+  - OLD: 10 Year Warranty
+  - OLD: Optional: UV stabilized
+  - OLD: Can be bolted to the floor via concealed pilot holes with hardware of your choice.
+  - OLD: Colors: 136484BK Black, 136484BG Blue Gray, 136484BN Brown, 136484GN Green, 136484SD Sand, and 136484SB Slate Blue
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Can be bolted to the floor via concealed pilot holes (hardware not included).
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 136484 Bench: weight 255.0 -> 35.0 lb
+  IMG + 1 - 1 ['Cortech_Endurance_colors_5fb6c570-35d3-41b6-99cd-cd5cfeac0e7e.jpg']
+===== 146484 - Radial Rocker | cortech-146484-radial-rocker-chair
+  - OLD: 10 Year Warranty (Warranty valid on manufacturing defects only)
+  - OLD: Seat Height of 17" is an ergonomic standard
+  - OLD: 1500 lb. static load (Test reports available upon request).
+  - OLD: Available colors: Without access door: 146484BK Black, 146484BG Blue Gray, 146484BN Brown, 146484GN Green, 146484GY Gray, 146484SB Slated Blue, 146484SD Sand
+  - OLD: With access door: 146484BKS Black, 146484BGS Blue Gray, 146484BNS Brown, 146484GNS Green, 146484GYS Gray, 146484SBS Slated Blue, 146484SDS Sand
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Specify with or without ballast access door: 146484 - without ballast door
+  + NEW: 146484S - with access door
+  + NEW: Available colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 146484 - without Ballast Access Door: weight 255.0 -> 60.0 lb
+  V 146484S - with Ballast Access Door: weight 255.0 -> 60.0 lb
+  IMG + 6 - 1 ['Cortech_146484_Radial_Rocker_colors.jpg']
+===== 270 - Sync Chair | cortech-270-endurance-sync-chair
+  V 270 - without Access Door: SKU ADS-C601208 -> ADS-C601208-01
+  V 270S - with Access Door: SKU ADS-C601208 -> ADS-C601208-02
+===== 272 - Sync Slim Chair | cortech-272-endurance-sync-slim-chair
+  V 272 - without Access Door: SKU ADS-C601209 -> ADS-C601209-01
+  V 272S - with Access Door: SKU ADS-C601209 -> ADS-C601209-02
+===== 274 - Sync Wedge Chair | cortech-274-endurance-sync-wedge-chair
+  V 274 - without Access Door: SKU ADS-C601210 -> ADS-C601210-01
+  V 274S - with Access Door: SKU ADS-C601210 -> ADS-C601210-02
+===== 276 - Sync Cube | cortech-276-endurance-sync-cube
+  V 276 - without Access Door: SKU ADS-C601211 -> ADS-C601211-01
+  V 276S - with Access Door: SKU ADS-C601211 -> ADS-C601211-02
+===== 484 - Endurance Wedge Table | cortech-484-endurance-wedge-table
+  - OLD: 10 Year Factory Warranty
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 484 - Standard Table: weight 255.0 -> 13.0 lb
+  V 484S - Table with Access Door: weight 255.0 -> 13.0 lb
+  V 484KIT - Boltdown kit only: weight 255.0 -> 5.0 lb
+  IMG + 1 - 1 ['Cortech_484_Endurance_Wedge_Table-color-options.jpg']
+===== 6484 - Endurance Crew Armless Chair | cortech-6484-endurance-armless-crew-chair
+  - OLD: Durable, one piece, rotationally molded design for increased strength. Constructed of high impact “no break” polyethylene and infused with CORx antimicrobial compound
+  - OLD: 10 Year Factory Warranty
+  - OLD: 10 Year Warranty
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  + NEW: Durable, one piece, rotationally molded design for increased strength. Constructed of high impact “no break” polyethylene
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 6484 - Standard: weight 255.0 -> 30.0 lb
+  V 6484S - with Access Door: weight 255.0 -> 30.0 lb
+  V 6484KT - with Bolt Down Kit: weight 255.0 -> 30.0 lb
+  IMG + 1 - 1 ['Cortech_Endurance_colors_536bc8cd-9d59-40ea-99f7-f87a929bc68c.jpg']
+===== 66749 - Endurance X-Base Round Table | cortech-66749-endurance-x-base-table-w-round-top
+  - OLD: Table top and base are made with durable, one piece, rotationally molded design for increased strength. Constructed of high impact polytheylene
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  + NEW: Table top and base are made with durable, one piece, rotationally molded design for increased strength. Constructed of high impact polyethylene
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Lifetime warranty against manufacturing defects
+  V 66749 - 42" Solid Top: name 66749 - 42" Solid Top -> 66749 - 42" Plain Top
+  V 66749 - 42" Plain Top: weight 255.0 -> 55.0 lb
+  V 66749GT - 42" Game Top: weight 255.0 -> 55.0 lb
+  V 66751 - 48" Solid Top: name 66751 - 48" Solid Top -> 66751 - 48" Plain Top
+  V 66751 - 48" Plain Top: weight 255.0 -> 60.0 lb
+  V 66751GT - 48" Game Top: weight 255.0 -> 60.0 lb
+  IMG + 4 - 0 []
+===== 66750 - Endurance X-Base Square Table | cortech-66750-endurance-square-top-table-w-x-base
+  - OLD: Table top and base are made with durable, one piece, rotationally molded design for increased strength. Constructed of high impact polytheylene
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  + NEW: Table top and base are made with durable, one piece, rotationally molded design for increased strength. Constructed of high impact polyethylene
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Lifetime warranty against manufacturing defects
+  V 66750 - Solid Top: name 66750 - Solid Top -> 66750 - 42x42 Plain Top
+  V 66750 - 42x42 Plain Top: weight 255.0 -> 59.0 lb
+  V 66750GT - Game Top: name 66750GT - Game Top -> 66750GT - 42x42 Game Top
+  V 66750GT - 42x42 Game Top: weight 255.0 -> 59.0 lb
+  IMG + 1 - 0 []
+===== 670S - Endurance Cascade Base Table | cortech-670s-endurance-cascade-table-42-round-top
+  - OLD: Options: Laminated table top: 42" or 48" round, 42"x42" square, solid or Game Top
+  - OLD: 10-Year Factory Warranty
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  + NEW: Options: Laminated table top: 42" or 48" round, 42"x42" square, plain or Game Top (not recommended for outdoor use)
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 670S - Solid Top: name 670S - Solid Top -> 670S - Plain Top
+  V 670S - Plain Top: weight 255.0 -> 38.0 lb
+  V 670GTS - Game Top: weight 255.0 -> 38.0 lb
+  IMG + 1 - 1 ['Cortech_Endurance_670S_colors.jpg']
+===== 7484 - Endurance Crew Arm Chair | cortech-7484-endurance-crew-chair-with-arms
+  - OLD: Durable, one piece, rotationally molded design for increased strength. Constructed of high impact “no break” polyethylene and infused with CORx antimicrobial compound
+  - OLD: 10 Year Factory Warranty
+  - OLD: 10 Year Warranty
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  + NEW: Durable, one piece, rotationally molded design for increased strength. Constructed of high impact “no break” polyethylene
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 7484 - Standard: weight 255.0 -> 30.0 lb
+  V 7484S - with Access Door: weight 255.0 -> 30.0 lb
+  V 7484KT - with Bolt Down Kit: weight 255.0 -> 30.0 lb
+  IMG + 1 - 1 ['Cortech_Endurance_colors_d4f6c5fd-d2ef-4064-9366-b0f8f1d03825.jpg']
+===== 7701 - Endurance Wall Mount Bunk | cortech-7701-endurance-wall-mount-bunk
+  - OLD: Colors: 7701BK Black, 7701SB Slate Blue, 7701GN Green, 7701BN Brown, 7701BG Blue Gray
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 7701 - Wall Mount Bunk: weight 255.0 -> 150.0 lb
+  V 7702 - Endurance Wall Bunk Safety Rail: weight 255.0 -> 14.0 lb
+  V 703 - Endurance Wall Bunk Small Safety Rail: name 703 - Endurance Wall Bunk Small Safety Rail -> 7703 - Endurance Wall Bunk Small Safety Rail
+  V 7703 - Endurance Wall Bunk Small Safety Rail: weight 255.0 -> 9.0 lb
+  V 7704 - Endurance Wall Bunk Ladder: weight 255.0 -> 34.0 lb
+  IMG + 1 - 1 ['Cortech_Endurance_colors_09e6b64c-7108-4544-9259-5d06bb96eca4.jpg']
+===== 86484 - Razorback Stackable Chair | cortech-86484-razorback-stackable-chair
+  - OLD: Light weight - Only 8 lbs.
+  - OLD: Optional chair dolly (Cortech DY9000, sold separately)
+  - OLD: The RazorBack carries a 10 year warranty.
+  - OLD: Available colors: 86484BK Black, 86484B Buff, 86484FG Fog Gray, 86484T Teal, 86484SB Slate Blue, 86484P Plum, 86484BG Blue Gray, 86484GN Green, 86884BN Brown
+  + NEW: Light weight - 8.25 lbs.
+  + NEW: Optional chair dolly (sold separately)
+  + NEW: The RazorBack carries a lifetime warranty against manufacturing defects.
+  + NEW: Available colors: 86484BK Black, 86484B Buff, 86484FG Fog Gray, 86484T Teal, 86484SB Slate Blue, 86484P Plum, 86484BG Blue Gray, 86484GN Green, 86484BN Brown
+  V 86484: weight 255.0 -> 8.25 lb
+  IMG + 8 - 0 []
+===== 96484 - Sabre Lounge Chair | cortech-96484-sabre-sectional-lounge-chair
+  - OLD: Durable, one piece, rotationally molded design for increased strength. Constructed of high impact “no break” polyethylene. No steel or wood components.
+  - OLD: Integral plinth base for increased stability and floor mounting integrity
+  - OLD: 10 Year Factory Warranty
+  - OLD: Manufactured to ISO Quality Standards in the USA.
+  - OLD: 1500 lb. static load (Test reports available upon request).
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  - OLD: 10 Year Warranty
+  - OLD: Categories: Behavioral Health Chairs, Furniture, Rotationally Molded Furniture, Behavioral/Mental Health Furniture, Commercial, Correctional Furniture, Corrections, Corrections Seating, Mental Health 
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 96484 - No Access Door: weight 255.0 -> 38.0 lb
+  V 96484S - With Access Door: weight 255.0 -> 38.0 lb
+  IMG + 6 - 1 ['Cortech_Sabre_chair_colors.jpg']
+===== 42RDAB - Anchor 4-Seat Table | cortech-anchor-table-4-seat-round-top
+  - OLD: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Indigo, Midnight Blue, Slate Blue, Stone Gray
+  - OLD: Warranty: 3 year factory warranty, must be bolted down
+  + NEW: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Warranty: 3-year warranty on the steel legs (must be bolted down); 5-year warranty on the laminate top
+  V 42RDAB - Round Top: name 42RDAB - Round Top -> 42RDAB - 42” Round Top, U-legs
+  V 42RDAB - 42” Round Top, U-legs: weight 255.0 -> 140.0 lb
+  V 42SDAB - Square Top: name 42SDAB - Square Top -> 42SDAB - 42”×42” Square Top, U-legs
+  V 42SDAB - 42”×42” Square Top, U-legs: weight 255.0 -> 140.0 lb
+  IMG + 1 - 0 []
+===== 3072ADPB - Anchor 6-Seat Rectangle Table | cortech-anchor-table-6-seat-rectangle-top
+  - OLD: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Indigo, Midnight Blue, Slate Blue, Stone Gray
+  - OLD: Warranty: 3 year factory warranty, must be bolted down.
+  + NEW: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Warranty: 3-year warranty on the steel legs (must be bolted down); 5-year warranty on the laminate top
+  V 3072ADPB - 6 Seat Rectangle: name 3072ADPB - 6 Seat Rectangle -> 3072ADPB - 30”×72” Rectangle Top, U-legs
+  V 3072ADPB - 30”×72” Rectangle Top, U-legs: weight 255.0 -> 200.0 lb
+  IMG + 1 - 0 []
+===== 48R6DAB - Anchor 6-Seat Round Table | cortech-anchor-table-6-seat-round-top
+  - OLD: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Indigo, Midnight Blue, Slate Blue, Stone Gray
+  - OLD: Round top - 42" diameter (also available in 42" square top 42SDAB)
+  - OLD: Warranty: 3 year factory warranty, must be bolted down
+  + NEW: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Round top - 48" diameter
+  + NEW: Warranty: 3-year warranty on the steel legs (must be bolted down); 5-year warranty on the laminate top
+  V 48R6DAB - 6 Seat Round: name 48R6DAB - 6 Seat Round -> 48R6DAB - 48” Round Top, U-legs
+  V 48R6DAB - 48” Round Top, U-legs: weight 255.0 -> 150.0 lb
+  IMG + 1 - 0 []
+===== 3096ADPB - Anchor 8-Seat Rectangle Table | cortech-anchor-table-8-seat-rectangle-top
+  - OLD: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Indigo, Midnight Blue, Slate Blue, Stone Gray
+  - OLD: Warranty: 3 year factory warranty, must be bolted down.
+  + NEW: Seat colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  + NEW: Warranty: 3-year warranty on the steel legs (must be bolted down); 5-year warranty on the laminate top
+  V 3096ADPB - 8 Seat Rectangle: name 3096ADPB - 8 Seat Rectangle -> 3096ADPB - 30”×96” Rectangle Top, U-legs
+  V 3096ADPB - 30”×96” Rectangle Top, U-legs: weight 255.0 -> 265.0 lb
+  IMG + 1 - 0 []
+===== 668S - Endurance Cylinder Base Table | cortech-endurance-42-cylinder-base-table
+  - OLD: Solid top or optional Game Top
+  - OLD: 10-Year Factory Warranty
+  - OLD: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Gray, Green, Indigo, Midnight Blue, Sand, Slate Blue, Stone Gray
+  + NEW: Plain top or optional Game Top
+  + NEW: Lifetime warranty against manufacturing defects
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 668S - Solid Top: name 668S - Solid Top -> 668S - Plain Top
+  V 668S - Plain Top: weight 255.0 -> 38.0 lb
+  V 668GTS - Game Top: weight 255.0 -> 38.0 lb
+  IMG + 1 - 1 ['Cortech_Endurance_colors_94b1e94c-f9e9-4da8-9132-dacd38fff292.jpg']
+===== Steel Leg - Endurance Laminate Table | cortech-endurance-x-series-laminate-table-w-steel-legs
+  - OLD: Endurance Steel Leg Laminate Tables are versatile, heavy duty tables designed for continuous use in dayrooms and dining areas. Cortech's Endurance X Series Tables have an extreme load capacity due to 
+  - OLD: Constructed of high impact polyethylene in a durable, one piece, rotationally molded design for increased strength
+  - OLD: Legs can be easily filled with sand to weigh down as ballast
+  - OLD: 36SVGS - 36" X 36" Square, Vinyl, Game Top Top
+  - OLD: 48SVPS - 48" Round, Vinyl, Plain Top
+  - OLD: Specify leg bottom: _G Floor Glide or _B Bolt Down (can be bolted to the floor via concealed pilot holes with exclusive Sabre Mount System)
+  - OLD: 10 Year Warranty
+  + NEW: Endurance Steel Leg Laminate Tables are versatile, heavy duty tables designed for continuous use in dayrooms and dining areas. Cortech's Endurance X Series Tables have an extreme load capacity and the
+  + NEW: 4" diameter, 14-gauge tubular steel legs, fully welded to ¼" steel mounting plates
+  + NEW: 36SVGS - 36" X 36" Square, Vinyl, Game Top
+  + NEW: 48RVPS - 48" Round, Vinyl, Plain Top
+  + NEW: Leg bottom: Your choice of G (Floor Glide) or B (Bolt Down)
+  + NEW: 3-year warranty on the steel legs; 5-year warranty on the laminate top
+  V 36SDPS - 36x36 Square, Plain, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 36SVPS - 36x36 Square, Plain, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 36SDGS - 36x36 Square, Game Top, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 36SVGS - 36x36 Square, Game Top, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 42SDPS - 42x42 Square, Plain, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 42SVPS - 42x42 Square, Plain, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 42SDGS - 42x42 Square, Game Top, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 42SVGS - 42"x42" Square Vinyl-Edge Game-Top Steel-Legs: name 42SVGS - 42"x42" Square Vinyl-Edge Game-Top Steel-Legs -> 42SVGS - 42x42 Square, Game Top, Vinyl Edge
+  V 42SVGS - 42x42 Square, Game Top, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 42RDPS - 42 Round, Plain, Dura-Edge Edge: name 42RDPS - 42 Round, Plain, Dura-Edge Edge -> 42RDPS - 42" Round, Plain, Dura-Edge
+  V 42RDPS - 42" Round, Plain, Dura-Edge: weight 255.0 -> 60.0 lb
+  V 42RVPS - 42 Round, Plain, Vinyl Edge: name 42RVPS - 42 Round, Plain, Vinyl Edge -> 42RVPS - 42" Round, Plain, Vinyl Edge
+  V 42RVPS - 42" Round, Plain, Vinyl Edge: weight 255.0 -> 60.0 lb
+  V 48RDPS - 48 Round, Plain, Dura-Edge: name 48RDPS - 48 Round, Plain, Dura-Edge -> 48RDPS - 48" Round, Plain, Dura-Edge
+  V 48RDPS - 48" Round, Plain, Dura-Edge: weight 255.0 -> 86.0 lb
+  V 48RVPS - 48 Round, Plain, Vinyl Edge: name 48RVPS - 48 Round, Plain, Vinyl Edge -> 48RVPS - 48" Round, Plain, Vinyl Edge
+  V 48RVPS - 48" Round, Plain, Vinyl Edge: weight 255.0 -> 86.0 lb
+  V 48RDGS - 48 Round, Game Top, Dura-Edge: name 48RDGS - 48 Round, Game Top, Dura-Edge -> 48RDGS - 48" Round, Game Top, Dura-Edge
+  V 48RDGS - 48" Round, Game Top, Dura-Edge: weight 255.0 -> 86.0 lb
+  V 48RVGS - 48 Round, Game Top, Vinyl Edge: name 48RVGS - 48 Round, Game Top, Vinyl Edge -> 48RVGS - 48" Round, Game Top, Vinyl Edge
+  V 48RVGS - 48" Round, Game Top, Vinyl Edge: weight 255.0 -> 86.0 lb
+===== X-Series - Laminate Table with X-Base | cortech-endurance-x-series-laminate-table-w-xbase
+  - OLD: Colors: X-Base is black. Plain table tops are gray. Game tops are white.
+  - OLD: 10 Year Warranty
+  + NEW: Colors: X-Base in Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, or Tide. Dura-Edge in Atlantis
+  + NEW: Lifetime warranty on the base; 5-year warranty on the laminate top
+  V 36SVPX - 36x36 Square, Plain, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 36SDPX - 36x36 Square, Plain, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 36SDGX - 36x36 Square, Game Top, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 36SVGX - 36x36 Square, Game Top, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 42RDPX - 42 Round, Plain, Dura-Edge: name 42RDPX - 42 Round, Plain, Dura-Edge -> 42RDPX - 42" Round, Plain, Dura-Edge
+  V 42RDPX - 42" Round, Plain, Dura-Edge: weight 255.0 -> 60.0 lb
+  V 42RVPX - 42 Round, Plain, Vinyl Edge: name 42RVPX - 42 Round, Plain, Vinyl Edge -> 42RVPX - 42" Round, Plain, Vinyl Edge
+  V 42RVPX - 42" Round, Plain, Vinyl Edge: weight 255.0 -> 60.0 lb
+  V 42SDPX - 42x42 Square, Plain, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 42SVPX - 42x42 Square, Plain, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 42SDGX - 42x42 Square, Game Top, Dura-Edge: weight 255.0 -> 65.0 lb
+  V 42SVGX - 42x42 Square, Game Top, Vinyl Edge: weight 255.0 -> 65.0 lb
+  V 48RDPX - 48 Round, Plain, Dura-Edge: name 48RDPX - 48 Round, Plain, Dura-Edge -> 48RDPX - 48" Round, Plain, Dura-Edge
+  V 48RDPX - 48" Round, Plain, Dura-Edge: weight 255.0 -> 86.0 lb
+  V 48RVPX - 48 Round, Plain, Vinyl Edge: name 48RVPX - 48 Round, Plain, Vinyl Edge -> 48RVPX - 48" Round, Plain, Vinyl Edge
+  V 48RVPX - 48" Round, Plain, Vinyl Edge: weight 255.0 -> 86.0 lb
+  V 48RDGX - 48 Round, Game Top, Dura-Edge: name 48RDGX - 48 Round, Game Top, Dura-Edge -> 48RDGX - 48" Round, Game Top, Dura-Edge
+  V 48RDGX - 48" Round, Game Top, Dura-Edge: weight 255.0 -> 86.0 lb
+  V 48RVGX - 48 Round, Game Top, Vinyl Edge: name 48RVGX - 48 Round, Game Top, Vinyl Edge -> 48RVGX - 48" Round, Game Top, Vinyl Edge
+  V 48RVGX - 48" Round, Game Top, Vinyl Edge: weight 255.0 -> 86.0 lb
+===== 7501 - EZ Bunk Stackable Platform Bed | cortech-ez-bunk-stackable-platform-bed-sleep-surface
+  - OLD: The Cortech EZ Bunk is a one piece roto-molded sleep surface designed for space saving as well as being cost effective. This stackable platform bed is designed and manufactured for frequent use as a t
+  - OLD: Colors: 7501 Grey, 7502 Blue
+  + NEW: The Cortech EZ Bunk is a one piece roto-molded sleep surface designed for space saving as well as being cost effective. This stackable platform bed is designed and manufactured for frequent use as a t
+  + NEW: Colors: 7501 Blue Gray, 7502 Slate Blue
+  V 7501 - Grey: name 7501 - Grey -> 7501 - Blue Gray
+  V 7501 - Blue Gray: weight 255.0 -> 39.0 lb
+  V 7502 - Blue: name 7502 - Blue -> 7502 - Slate Blue
+  V 7502 - Slate Blue: weight 255.0 -> 39.0 lb
+  IMG + 2 - 0 []
+===== Structured Seating - Beam Seating | cortech-structured-seating-connected-beam-seating
+  - OLD: Cortech's Structured Seating is a unique beam seating arrangement designed for continuous use in extreme environments. The seating has superior load capacity, and is designed specifically for waiting 
+  - OLD: Can be used in Straight, U-Shaped or Corner L arrangements with variable table placement
+  - OLD: 1500 lb. static load
+  - OLD: Passes ASTM F1561-03
+  - OLD: Colors: Black, Brown, Green, Gray, Slate Blue, Sand, Blue Gray
+  + NEW: Cortech's Structured Seating is a unique beam seating arrangement designed for continuous use in extreme environments. The seating has superior load capacity, and is designed specifically for waiting 
+  + NEW: 2,000 lb. static load
+  + NEW: 3-year warranty against manufacturing defects
+  + NEW: Colors: Aqua, Black, Blue Gray, Brown, Burgundy, Canvas, Claylight, Gray, Green, Indigo, Midnight Blue, Moss, Overcast, Sand, Seagrass, Slate Blue, Stone Gray, Tide
+  V 10 - 1 seat, No Arms: weight 255.0 -> 35.0 lb
+  V 20 - 2 seats, No arms: weight 255.0 -> 62.0 lb
+  V 30 - 3 seats, No arms: weight 255.0 -> 80.0 lb
+  V 40 - 4 seats, No arms: weight 255.0 -> 147.0 lb
+  V 22 - 2 seats, with arms: weight 255.0 -> 62.0 lb
+  V 32 - 3 seats, with arms: weight 255.0 -> 80.0 lb
+  V 42 - 3 seats, with arms: name 42 - 3 seats, with arms -> 42 - 4 seats, with arms
+  V 42 - 4 seats, with arms: weight 255.0 -> 147.0 lb
+  V 23 - 2 seats, with arms & dividers: weight 255.0 -> 62.0 lb
+  V 34 - 3 seats, with arms & dividers: weight 255.0 -> 80.0 lb
+  V 45 - 4 seats, with arms & dividers: weight 255.0 -> 147.0 lb
+  IMG + 1 - 0 []
