@@ -1414,5 +1414,13 @@
   "seo_title": "Evac+Chair 750H Emergency Stair Chair with Carry Handles at Anchortex",
   "seo_desc": "Evac+Chair 750H is an emergency stair chair with a 500 lb capacity, self-braking tracks for one-person descent, and carry handles for going up the stairs. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-750h-evacuation-stair-chair.after-dec2.json"
+ },
+ {
+  "handle": "mailscreen-suspicious-mail-isolation-system",
+  "html": "shopify-html/MAILSCREEN-ANC.html",
+  "subtitle": "Airtight Clear Acrylic Glove Box for Containing Suspicious Letters and Packages in the Mailroom",
+  "seo_title": "MailScreen Suspicious Mail Isolation Glove Box at Anchortex",
+  "seo_desc": "MailScreen Suspicious Mail Isolation System is an airtight, clear acrylic glove box for containing suspicious letters and packages in the mailroom. Shop Anchortex.",
+  "baseline": "baselines/mailscreen/mailscreen-suspicious-mail-isolation-system.after-dec4.json"
  }
 ]
