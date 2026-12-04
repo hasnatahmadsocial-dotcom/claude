@@ -1,0 +1,85 @@
+# MailScreen Suspicious Mail Isolation System (Anchortex)
+Product URL: https://www.anchortex.com/products/mailscreen-suspicious-mail-isolation-system
+Same product on ADS: https://www.americandetentionsupplies.com/products/mailscreen-suspicious-mail-isolation-system
+Source (Square One): https://www.squareonebiz.com/product/mailscreen-contaminated-mail-isolation-system/
+Dealer listing used to confirm specs: https://www.whitakerbrothers.com/products/squareone-mailscreen-suspicious-mail-isolation-system
+Keywords: there is no keyword sheet for this product. I used the terms that dealers and mail-safety guides use: suspicious mail, mail isolation, contaminated mail containment, glove box, mailroom, and X-ray.
+## Recommended H1 and Subtitle
+H1: MailScreen Suspicious Mail Isolation System
+Current H1: MAILSCREEN Suspicious Mail Isolation System
+Subtitle: Airtight Clear Acrylic Glove Box for Containing Suspicious Letters and Packages in the Mailroom
+Current subtitle: Mailscreen Mail Safety Device - Contaminated Mail Containment System
+## Revised Product Description
+Headings marked [H2] should be set as H2 on the page.
+The MailScreen Suspicious Mail Isolation System is an airtight, clear acrylic glove box for isolating suspicious letters and packages. Staff place the item inside, seal the lid, and handle it through built-in gloves, so it can be examined and moved to a testing facility without exposing the people and the air around it.
+Each box is hand built from ½” cast acrylic with airtight, solvent-bonded joints, and the ¾” lid seals on an O-ring under eight clamps. MailScreen was developed in cooperation with law enforcement as the updated replacement for the Powdersafe contaminated mail containment boxes.
+- Material: Custom fabricated from ½” cast acrylic, which keeps the walls rigid so they do not bow or flex
+- Construction: Hand built, with joints bonded and sealed with plastic solvent for an airtight box and no molded corners that can crack
+- Lid: ¾” thick, with an O-ring seal held tight by 8 evenly placed clamps; a frame inside the box supports the O-ring
+- Gloves: Built-in pair of thick handling gloves, so the item can be handled without opening the box
+- Visibility: Clear on all four sides, the top, and the bottom, so the contents can be seen from every angle
+- Interior Dimensions: 24”L×18”W×13½”H
+- Weight: 52 lbs
+- Transport: Stays sealed while it is carried to a secure location or testing facility
+- X-Ray Screening: Sized to pass through X-ray inspection machines, so the item can be screened without opening the box
+- Evidence: Keeps the item and any residue contained, so evidence can be preserved for investigators
+- Replaces: Powdersafe PS 400-2AR Contaminated Mail Containment System with Transport Case and Powdersafe PS Lite Contaminated Mail Containment System
+- [HL Made To Order][HL : Allow 30-60 days to ship. Non-cancellable and non-returnable
+]
+Available Models and Options
+- MailScreen Suspicious Mail Isolation System: Delivery within the continental United States (CONUS) included
+### [H2] Applications
+The MailScreen suits any organization that receives incoming mail and wants a planned, safe way to deal with a suspicious letter or package.
+Typical applications include:
+- Mailrooms in government and law enforcement facilities
+- Corporate offices, banks, and other financial institutions
+- Hospitals and healthcare organizations
+- Campuses and utilities
+- First responders moving suspicious mail to a testing facility
+Explore Anchortex's Explosives and Narcotics Trace Detection Equipment and X-Ray Security Scanners collections for more mail and package screening equipment.
+### [H2] Frequently Asked Questions
+How is a suspicious mail isolation system used?
+Place the suspicious letter or package in the box, close the lid, and fasten the clamps. Trained staff can then turn and inspect the item through the built-in gloves, and the sealed box can be moved to a secure location for first responders. Follow your mail-security plan and contact the authorities.
+Can the MailScreen go through an X-ray scanner?
+Yes. The box is sized to pass through X-ray inspection machines, so the item can be screened without opening the box. Check that the scanner opening is larger than the box.
+Does the MailScreen test for powders, drugs, or explosives?
+No. The MailScreen isolates and contains the item. Testing is done separately, with trace detection equipment or at a testing facility.
+### [H2] About MailScreen
+MailScreen is the updated replacement for the Powdersafe Contaminated Mail Containment System. Law enforcement, government facilities, and first responders use it to isolate suspicious mail and move it safely for testing.
+## Meta Title and Description
+Meta title (59 characters): MailScreen Suspicious Mail Isolation Glove Box at Anchortex
+Current meta title: MAILSCREEN Suspicious Mail Isolation System
+Meta description (163 characters): MailScreen Suspicious Mail Isolation System is an airtight, clear acrylic glove box for containing suspicious letters and packages in the mailroom. Shop Anchortex.
+Current meta description (127 characters): Government and GSA pricing on MAILSCREEN Suspicious Mail Isolation System and other top brands of security screening equipment.
+## Notes and Questions
+- SKU: your note says P800260, but both live pages use P800290 (ADS-P800290 on ADS). Which is right? I did not change anything.   [HL P800290
+]
+- Duplicate content: the current ANC and ADS descriptions are word for word the same, and the Whitaker Brothers dealer page has the same text. The new ANC and ADS copies are written separately, so each page is unique.
+- Sources: the Square One page (https://www.squareonebiz.com/product/mailscreen-contaminated-mail-isolation-system/) has no specs, only general text about use and who buys it. The specs come from our current page and match the Whitaker Brothers listing for the same product (https://www.whitakerbrothers.com/products/squareone-mailscreen-suspicious-mail-isolation-system): ½” cast acrylic, 24”×18”×13½”, 52 lbs, ¾” lid, O-ring, 8 clamps.
+- Gloves: our page and the Whitaker text say "natural latex, extra-thick", but the Whitaker spec list says "non-allergenic gloves." Latex can cause allergies, so these disagree. I left the glove material out. Which is right? [HL Will ask 
+]
+- Size: our page gives 24”×18”×13½” as the interior size; Whitaker lists the same numbers as "Dimensions." The outside size is not published, and buyers need it to check the box fits their X-ray scanner. Do you know it? [HL Will ask 
+]
+- Weight: the variant is set to 255 lbs (placeholder). The box weighs 52 lbs. Should the shipping weight be 52 lbs, or more with packing? [HL Use 55 ]
+- Price: $5,180 (compare-at $6,475) on both sites. Whitaker Brothers lists it at $4,200 (compare-at $5,999). No change made. [HL FYI, our price includes a tariff surcharge
+]
+- Current meta description says "Government and GSA pricing." Is that still true? [HL Yes] If so, should it go in the description?  [HL Yes]
+- Vendor: the Shopify vendor is "Powdersafe" and the tags say Powdersafe, but the product is now sold as MailScreen through Square One. Should the vendor change? [HL Maybe later
+]
+- Images: the 2 current images are small (about 378×283 and 261×185) and show the older Powdersafe box with side handles. Square One has a 1448×1086 photo of the current MailScreen (8 clamps, round glove ports). Add it as image 1? [HL Replace
+]
+- Left out: Square One offers training, installation, and ongoing support (their service, not ours), and the old claims "Letter mail threats are on the rise" and the anthrax example. Kept: "developed in cooperation with law enforcement."
+- H1: there is no manufacturer model number, so the H1 has no model at the end. "MAILSCREEN" is written "MailScreen", as Square One writes it.
+- The variant name "Delivery within CONUS included" is kept; I added it under Available Models and Options.
+[HL Please avoid asking the same question.  Depending on the situation, it may be enough to say something like “See questions on Product X tab”.
+]
+[HL 
+]
+[HL I will try to avoid asking same questions in each doc
+]
+[HL 
+]
+[HL 
+]
+[HL 
+]
