@@ -40,7 +40,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 36 | 7600 - Endurance Wall Mount Shelf / Step | CT-7600 | cortech-7600-8600-endurance-all-purpose-wall-mount-shelf-step | BH bullet (added last) | ✅ Dec 7 17:01 |
 | 37 | 7300 - Endurance Locker | CT-7300 | cortech-7300-endurance-locker-lockable-property-storage-unit | BH bullet (added last) | ✅ Dec 7 17:02 |
 | 38 | 7603 - Endurance Wall Mount Desk | CT-7603 | cortech-7603-endurance-wall-mount-desk-w-laminate-top | BH bullet (added last); 7605 - All Plastic compare-at $1,470 -> $1,376 | ✅ Dec 7 17:06 |
-| 39 | 7607 - Endurance Floor Mounted Desk | CT-7607 | cortech-7607-endurance-floor-mounted-desk | BH bullet (added last) | [ ] |
+| 39 | 7607 - Endurance Floor Mounted Desk | CT-7607 | cortech-7607-endurance-floor-mounted-desk | BH bullet (added last) | ✅ Dec 7 17:07 |
 | 40 | 7610 - Endurance ADA Wall Mount Desk | CT-7610 | cortech-7610-endurance-ada-compliant-wall-mounted-desk | BH bullet (added last) | [ ] |
 | 41 | 7901 - Endurance Floor Mounted Stool | CT-7901 | cortech-7901-endurance-floor-mounted-stool | BH bullet (added last) | [ ] |
 | 42 | Barracuda Box - Property Storage Box | CT-BARRACUDA | cortech-barracuda-box-inmate-property-storage | text: "Each Barracuda Box is individually numbered for effecti" | [ ] |

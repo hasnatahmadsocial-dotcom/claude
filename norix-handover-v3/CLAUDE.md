@@ -1024,3 +1024,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #34 7600/8600 Shelf-Step PUBLISHED Dec 7 17:01: chk passed (2 variants 2.5/4 lb, prices same, 4 images + alts unchanged). Next: #35 7300.
 - ADS #35 7300 Locker PUBLISHED Dec 7 17:02: chk passed (2 variants 105 lb, prices same, 7 images + alts unchanged). Next: #36 7603 (BH + 7605 compare-at).
 - ADS #36 7603 PUBLISHED Dec 7 17:06: BH + 7605 compare-at 1470 -> 1376 (Andrew Summary 2; = ANC); 7603 unchanged 1176/1470; chk passed (35 lb, 2 images + alts unchanged). Next: #37 7607.
+- ADS #37 7607 Floor Desk PUBLISHED Dec 7 17:07: chk passed (2 variants 47 lb, prices same, 3 images + alts unchanged). Next: #38 7610.
