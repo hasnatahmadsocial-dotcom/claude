@@ -1036,3 +1036,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #49 3000 X-Tray PUBLISHED Dec 7 17:22: 4 text edits (patent/LIGHTEST claims out) + weights 20 -> 24 x4 (= ANC); chk passed (no "LIGHTEST"/"patent" left). Next: #50 3000L (text only).
 - ADS #50 3000L X-Tray Lid PUBLISHED Dec 7 17:24: "patent pending" out; 15 lb unchanged; chk passed. Next: #51 BMX5 BevMax.
 - ADS #51 BMX5 BevMax PUBLISHED Dec 7 17:26: "almost indestructible" sentence + "Virtually indestructible." bullet out; 18 lb unchanged; chk passed. Next: #52 C1716.
+- ADS #52 C1716 Chuckwagon Jr. PUBLISHED Dec 7 17:27: "chemically resistant" clause out; 195 lb unchanged; chk passed. Next: #53 C1717.
