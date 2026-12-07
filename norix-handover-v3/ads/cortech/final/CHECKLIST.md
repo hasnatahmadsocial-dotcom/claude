@@ -51,7 +51,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 47 | 2500 - Rock 2.0 Insulated Food Tray | CT-2500 | cortech-2500-the-rock-2-0-insulated-food-tray | NO CHANGE | - |
 | 48 | 2000F - Rock Tray with Cor-Flex | CT-2000F | cortech-the-rock-flexible-insulated-food-tray-with-cor-flex | weight 20 -> 24 lb (4 variants) | ✅ Dec 7 17:16 |
 | 49 | 2000CL - Rock and Rock 2.0 Tray Lid | CT-2000CL | cortech-lid-for-rock-and-rock-2-0-food-trays | weight 10 -> 15 lb (4 variants) | ✅ Dec 7 17:18 |
-| 50 | 2000CLF - Rock Tray Lid with Cor-Flex | CT-2000CLF | cortech-flexible-lid-for-rock-trays-with-cor-flex | weight 10 -> 15 lb (4 variants) | [ ] |
+| 50 | 2000CLF - Rock Tray Lid with Cor-Flex | CT-2000CLF | cortech-flexible-lid-for-rock-trays-with-cor-flex | weight 10 -> 15 lb (4 variants) | ✅ Dec 7 17:20 |
 | 51 | 3000 - X-Tray Insulated Food Tray | CT-3000 | cortech-3000-x-tray-insulated-food-tray | text: "X-TRAY is the LIGHTEST insulated food tray in the indus"; text: "Tongue and groove patent pending design seals"; text: "for superior temperature control (process patented), an"; text: "X-TRAYs patented one piece design features"; weight 20 -> 24 lb (4 variants) | [ ] |
 | 52 | 3000L - X-Tray Food Tray Lid | CT-3000L | cortech-3000l-x-tray-food-tray-lid | text: "Tongue and groove patent pending design seals" | [ ] |
 | 53 | BMX5 - BevMax Beverage Dispenser | CT-BMX5 | cortech-bmx5-bevmax-beverage-dispenser | text: "The one piece base design, provides an almost indestruc"; text: "Virtually indestructible." | [ ] |
