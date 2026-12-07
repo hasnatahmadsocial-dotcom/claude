@@ -54,7 +54,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 50 | 2000CLF - Rock Tray Lid with Cor-Flex | CT-2000CLF | cortech-flexible-lid-for-rock-trays-with-cor-flex | weight 10 -> 15 lb (4 variants) | ✅ Dec 7 17:20 |
 | 51 | 3000 - X-Tray Insulated Food Tray | CT-3000 | cortech-3000-x-tray-insulated-food-tray | text: "X-TRAY is the LIGHTEST insulated food tray in the indus"; text: "Tongue and groove patent pending design seals"; text: "for superior temperature control (process patented), an"; text: "X-TRAYs patented one piece design features"; weight 20 -> 24 lb (4 variants) | ✅ Dec 7 17:22 |
 | 52 | 3000L - X-Tray Food Tray Lid | CT-3000L | cortech-3000l-x-tray-food-tray-lid | text: "Tongue and groove patent pending design seals" | ✅ Dec 7 17:24 |
-| 53 | BMX5 - BevMax Beverage Dispenser | CT-BMX5 | cortech-bmx5-bevmax-beverage-dispenser | text: "The one piece base design, provides an almost indestruc"; text: "Virtually indestructible." | [ ] |
+| 53 | BMX5 - BevMax Beverage Dispenser | CT-BMX5 | cortech-bmx5-bevmax-beverage-dispenser | text: "The one piece base design, provides an almost indestruc"; text: "Virtually indestructible." | ✅ Dec 7 17:26 |
 | 54 | C1716 - Chuckwagon Jr. Tray Cart | CT-C1716 | cortech-c1716-chuckwagon-jr-tray-transport-cart | text: "for maximum strength and impact resistance and is also " | [ ] |
 | 55 | C1717 - Chuckwagon Tray Cart | CT-C1717 | cortech-c1717-chuckwagon-tray-transport-cart | text: "for maximum strength and impact resistance and is also " | [ ] |
 | 56 | C1720 - Chuckwagon Max Tray Cart | CT-C1720 | cortech-c1720-chuckwagon-max-tray-transport-cart | NO CHANGE | - |
