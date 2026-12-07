@@ -42,7 +42,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 38 | 7603 - Endurance Wall Mount Desk | CT-7603 | cortech-7603-endurance-wall-mount-desk-w-laminate-top | BH bullet (added last); 7605 - All Plastic compare-at $1,470 -> $1,376 | ✅ Dec 7 17:06 |
 | 39 | 7607 - Endurance Floor Mounted Desk | CT-7607 | cortech-7607-endurance-floor-mounted-desk | BH bullet (added last) | ✅ Dec 7 17:07 |
 | 40 | 7610 - Endurance ADA Wall Mount Desk | CT-7610 | cortech-7610-endurance-ada-compliant-wall-mounted-desk | BH bullet (added last) | ✅ Dec 7 17:08 |
-| 41 | 7901 - Endurance Floor Mounted Stool | CT-7901 | cortech-7901-endurance-floor-mounted-stool | BH bullet (added last) | [ ] |
+| 41 | 7901 - Endurance Floor Mounted Stool | CT-7901 | cortech-7901-endurance-floor-mounted-stool | BH bullet (added last) | ✅ Dec 7 17:09 |
 | 42 | Barracuda Box - Property Storage Box | CT-BARRACUDA | cortech-barracuda-box-inmate-property-storage | text: "Each Barracuda Box is individually numbered for effecti" | [ ] |
 | 43 | Barracuda Box Lid | CT-BARRACUDA-LID | cortech-barracuda-inmate-property-storage-box-lid | text: "Each Barracuda Box Lid is individually numbered for eff" | [ ] |
 | 44 | Master Box - Lockable Property Storage Box | CT-MASTERBOX | cortech-master-box-lockable-inmate-property-storage | NO CHANGE | - |
