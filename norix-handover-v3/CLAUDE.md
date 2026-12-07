@@ -1043,3 +1043,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Dec 7 17:32: store-wide update again (all 1,203 ADS products updated_at 17:32). Checked: all 46 done pages still = expected HTML (7300 nbsp vs space only, normalized OK); BH bullet on 34 pages, all ours. #58 Mini Can 1st save NOT live (body = before) -> asked Zeemal to re-save.
 - ADS #58 Mini Can PUBLISHED Dec 7 17:36 (3rd save; 1st + 2nd saves did not keep the description): BH bullet added; variants unchanged; chk passed. Next: #59 Kangaroo Cart.
 - ADS #59 Kangaroo Cart PUBLISHED Dec 7 17:37: BH bullet added; 8 variants unchanged; chk passed. Next: #60 Kangaroo Lid.
+- ADS #60 Kangaroo Lid PUBLISHED Dec 7 17:39: BH bullet added; 8 variants unchanged; chk passed. Next: #61 HM (MH line -> BH + collection).
