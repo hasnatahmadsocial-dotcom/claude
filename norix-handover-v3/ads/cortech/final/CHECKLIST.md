@@ -15,7 +15,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 11 | Structured Seating - Beam Seating | CT-StructuredSeating | cortech-structured-seating-connected-beam-seating | BH bullet (added last) | ✅ Dec 7 16:07 |
 | 12 | 66750 - Endurance X-Base Square Table | CT-66750 | cortech-66750-endurance-square-top-table-w-x-base | BH bullet (added last) | ✅ Dec 7 16:10 |
 | 13 | X-Series - Laminate Table with X-Base | CT-XSERIES-XBASE | cortech-endurance-x-series-laminate-table-w-xbase | BH bullet (added last) | ✅ Dec 7 16:11 |
-| 14 | Steel Leg - Endurance Laminate Table | CT-STEEL-LEG | cortech-endurance-x-series-laminate-table-w-steel-legs | BH bullet (added last) | [ ] |
+| 14 | Steel Leg - Endurance Laminate Table | CT-STEEL-LEG | cortech-endurance-x-series-laminate-table-w-steel-legs | BH bullet (added last) | ✅ Dec 7 16:14 |
 | 15 | 66749 - Endurance X-Base Round Table | CT-66749 | cortech-66749-endurance-x-base-table-w-round-top | BH bullet (added last) | [ ] |
 | 16 | 668S - Endurance Cylinder Base Table | CT-668 | cortech-endurance-42-cylinder-base-table | BH bullet (added last) | [ ] |
 | 17 | 670S - Endurance Cascade Base Table | CT-670S | cortech-670s-endurance-cascade-table-42-round-top | BH bullet (added last) | [ ] |

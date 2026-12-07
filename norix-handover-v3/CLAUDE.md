@@ -1004,3 +1004,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #9 Structured Seating PUBLISHED Dec 7 16:07: chk passed (10 variants, prices/weights same, 2 images + alts unchanged). Next: #10 66750.
 - ADS #10 66750 PUBLISHED Dec 7 16:10: chk passed (2 variants 59 lb, prices same, 2 images + alts unchanged). Next: #11 X-Series.
 - ADS #11 X-Series X-Base PUBLISHED Dec 7 16:11: chk passed (14 variants, prices/weights same, 3 images + alts unchanged). Next: #12 Steel Leg.
+- ADS #12 Steel Leg PUBLISHED Dec 7 16:14 (check at 16:12 still showed the old body; live updated 16:14): chk passed (16 variants same incl. 3072 x2 at 255 as ANC, 4 images + alts unchanged). Next: #13 66749.
