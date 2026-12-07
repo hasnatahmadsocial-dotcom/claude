@@ -1027,3 +1027,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #37 7607 Floor Desk PUBLISHED Dec 7 17:07: chk passed (2 variants 47 lb, prices same, 3 images + alts unchanged). Next: #38 7610.
 - ADS #38 7610 ADA Desk PUBLISHED Dec 7 17:08: chk passed (1 variant 34 lb, price same, 5 images + alts unchanged). Next: #39 7901.
 - ADS #39 7901 Stool PUBLISHED Dec 7 17:09: chk passed (1 variant 8 lb, price same, 2 images + alts unchanged). Next: #40 Barracuda Box (numbered line out, no BH).
+- ADS #40 Barracuda Box PUBLISHED Dec 7 17:11: 'individually numbered' bullet removed (no BH, Andrew excluded); chk passed (3 variants 6/8/12 lb, prices same, 4 images + alts unchanged). Next: #41 Barracuda Lid.
