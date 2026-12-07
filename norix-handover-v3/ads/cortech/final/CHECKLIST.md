@@ -61,7 +61,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 57 | C1719 - Tray Master Delivery Cart | CT-C1719 | cortech-c1719-the-tray-master-food-delivery-cart | NO CHANGE | - |
 | 58 | Meal Tray Drying Rack | CT-DRYING-RACK | cortech-meal-tray-drying-rack | text: "6″ x 2″ platform-type swivel casters" | ✅ Dec 7 17:29 |
 | 59 | Cobra Can - Trash Receptacle (merge 3 pages) | CT-COBRA | cortech-cobra-can-food-grade-general-use-trash-receptacle | BH bullet (added last) | ✅ Dec 7 17:31 |
-| 60 | 710 - Cobra Mini Can | CT-710 | cortech-cobra-mini-can-trash-receptacle | BH bullet (added last) | [ ] |
+| 60 | 710 - Cobra Mini Can | CT-710 | cortech-cobra-mini-can-trash-receptacle | BH bullet (added last) | ✅ Dec 7 17:36 |
 | 61 | Kangaroo Cart | CT-KANGAROO | cortech-kangaroo-cart | BH bullet (added last) | [ ] |
 | 62 | Kangaroo Cart Lid | CT-KANGAROO-LID | cortech-cc200l-lid-for-kangaroo-cart | BH bullet (added last) | [ ] |
 | 63 | HM / HMP - HookMax Wall Hooks (merge 2 pages) | CT-HM | cortech-hm-ligature-resistant-hookmax-wall-hook | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | [ ] |

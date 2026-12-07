@@ -1041,3 +1041,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #56 Drying Rack PUBLISHED Dec 7 17:29: "6″ x 2″" out of the casters bullet; weights unchanged; chk passed. Next: #57 Cobra (BH bullet).
 - ADS #57 Cobra Can PUBLISHED Dec 7 17:31: BH bullet added; 18 variants unchanged (255 lb placeholders = as before); chk passed. Next: #58 710 Mini Can.
 - Dec 7 17:32: store-wide update again (all 1,203 ADS products updated_at 17:32). Checked: all 46 done pages still = expected HTML (7300 nbsp vs space only, normalized OK); BH bullet on 34 pages, all ours. #58 Mini Can 1st save NOT live (body = before) -> asked Zeemal to re-save.
+- ADS #58 Mini Can PUBLISHED Dec 7 17:36 (3rd save; 1st + 2nd saves did not keep the description): BH bullet added; variants unchanged; chk passed. Next: #59 Kangaroo Cart.
