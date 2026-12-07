@@ -1033,3 +1033,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #46 2000F PUBLISHED Dec 7 17:16: weights 20 -> 24 x4 (= ANC); chk passed. Next: #47 2000CL (10 -> 15).
 - ADS #47 2000CL PUBLISHED Dec 7 17:18: weights 10 -> 15 x4 (= ANC); chk passed. Next: #48 2000CLF.
 - ADS #48 2000CLF PUBLISHED Dec 7 17:20: weights 10 -> 15 x4 (= ANC); chk passed. Next: #49 3000 X-Tray (4 text edits + 24 lb).
+- ADS #49 3000 X-Tray PUBLISHED Dec 7 17:22: 4 text edits (patent/LIGHTEST claims out) + weights 20 -> 24 x4 (= ANC); chk passed (no "LIGHTEST"/"patent" left). Next: #50 3000L (text only).
