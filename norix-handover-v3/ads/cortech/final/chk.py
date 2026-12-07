@@ -16,7 +16,7 @@ def live():
         o = subprocess.run(['curl', '-s', f'https://www.americandetentionsupplies.com/products/{h}.json?x={random.randint(1, 99999)}'], capture_output=True, text=True).stdout
         if o.startswith('{'): return json.loads(o)['product']
         time.sleep(4)
-if r[5]:
+if any(x.startswith(('BH', 'text')) for x in r[5]):   # only when the description should change
     for i in range(12):
         L = live()
         if L and L['body_html'] != A['body_html']: break

@@ -47,7 +47,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 43 | Barracuda Box Lid | CT-BARRACUDA-LID | cortech-barracuda-inmate-property-storage-box-lid | text: "Each Barracuda Box Lid is individually numbered for eff" | ✅ Dec 7 17:12 |
 | 44 | Master Box - Lockable Property Storage Box | CT-MASTERBOX | cortech-master-box-lockable-inmate-property-storage | NO CHANGE | - |
 | 45 | Master Box Lid | CT-MASTERBOX-LID | cortech-master-box-lid-inmate-property-storage | NO CHANGE | - |
-| 46 | 2000 - Rock Insulated Food Tray | CT-2000 | cortech-2000-the-rock-insulated-food-tray | weight 20 -> 24 lb (4 variants) | [ ] |
+| 46 | 2000 - Rock Insulated Food Tray | CT-2000 | cortech-2000-the-rock-insulated-food-tray | weight 20 -> 24 lb (4 variants) | ✅ Dec 7 17:14 |
 | 47 | 2500 - Rock 2.0 Insulated Food Tray | CT-2500 | cortech-2500-the-rock-2-0-insulated-food-tray | NO CHANGE | - |
 | 48 | 2000F - Rock Tray with Cor-Flex | CT-2000F | cortech-the-rock-flexible-insulated-food-tray-with-cor-flex | weight 20 -> 24 lb (4 variants) | [ ] |
 | 49 | 2000CL - Rock and Rock 2.0 Tray Lid | CT-2000CL | cortech-lid-for-rock-and-rock-2-0-food-trays | weight 10 -> 15 lb (4 variants) | [ ] |

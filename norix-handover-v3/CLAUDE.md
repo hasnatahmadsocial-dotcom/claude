@@ -1029,3 +1029,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #39 7901 Stool PUBLISHED Dec 7 17:09: chk passed (1 variant 8 lb, price same, 2 images + alts unchanged). Next: #40 Barracuda Box (numbered line out, no BH).
 - ADS #40 Barracuda Box PUBLISHED Dec 7 17:11: 'individually numbered' bullet removed (no BH, Andrew excluded); chk passed (3 variants 6/8/12 lb, prices same, 4 images + alts unchanged). Next: #41 Barracuda Lid.
 - ADS #41 Barracuda Lid PUBLISHED Dec 7 17:12: 'individually numbered' bullet removed (no BH); chk passed (2 variants 4/5 lb, prices same, 1 image + alt unchanged). Master Box + Lid (#42-43) no change. Next: #44 2000 Rock (weight 20 -> 24).
+- ADS #44 2000 Rock PUBLISHED Dec 7 17:14: weights 20 -> 24 x4 (Andrew 'Match ANC'; ANC = 24); chk passed (prices, SKUs, text, 7 images unchanged). chk.py waits only when the description changes. 2500 (#45) no change. Next: #46 2000F.
