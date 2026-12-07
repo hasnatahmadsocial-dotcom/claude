@@ -10,6 +10,18 @@ W = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else ','.join(str(round(v['
 P = sys.argv[3] if len(sys.argv) > 3 else ''
 print(f'=== #{r[0] - 2} {r[1]} | {h}')
 print('planned:', '; '.join(r[5]) or 'NO CHANGE')
+# Wait for the save to reach the store: if the live description still equals the before copy, re-fetch (up to ~60 s).
+def live():
+    for i in range(5):
+        o = subprocess.run(['curl', '-s', f'https://www.americandetentionsupplies.com/products/{h}.json?x={random.randint(1, 99999)}'], capture_output=True, text=True).stdout
+        if o.startswith('{'): return json.loads(o)['product']
+        time.sleep(4)
+if r[5]:
+    for i in range(12):
+        L = live()
+        if L and L['body_html'] != A['body_html']: break
+        print('ℹ️ live description still the old one, waiting 5 s...'); time.sleep(5)
+    else: print('⚠️ after 60 s the live description is still the OLD one (save not reached the store)')
 subprocess.run(['python3', '-I', 'ads/check.py', h, f'ads/cortech/final/{h}.before.json', f'ads/html/{code}.html', W, P])
 for i in range(5):
     o = subprocess.run(['curl', '-s', f'https://www.americandetentionsupplies.com/products/{h}.json?x={random.randint(1, 99999)}'], capture_output=True, text=True).stdout
