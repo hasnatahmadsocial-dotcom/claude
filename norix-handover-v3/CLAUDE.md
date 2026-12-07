@@ -1013,3 +1013,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #22 270 Sync Chair PUBLISHED Dec 7 16:38: chk passed (2 variants 255 lb as before, prices same, 5 images + alts unchanged). Zeemal confirmed: continue ADS (BH on ADS only). Next: #23 272.
 - ADS #23 272 Sync Slim PUBLISHED Dec 7 16:43: chk passed (2 variants 255 lb as before, prices same, 5 images + alts unchanged). Next: #24 274.
 - ADS #24 274 Sync Wedge PUBLISHED Dec 7 16:44: chk passed (2 variants 255 lb as before, prices same, 6 images + alts unchanged). Next: #25 276.
+- ADS #25 276 Sync Cube PUBLISHED Dec 7 16:46: chk passed (2 variants 255 lb as before, prices same, 5 images + alts unchanged). Next: #26 100 (BH + noise test + Patent Pending out).
