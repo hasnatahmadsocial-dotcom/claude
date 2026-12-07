@@ -1,6 +1,6 @@
 # ADS Cortech final update checklist (Andrew Dec 7)
 
-Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   [ ] Drying Rack ANC 96704/96087/96705/96706/96707 price = compare-at ($6,910 / $7,330 / $7,400 / $8,350 / $9,470); 96090 stays $4,100
+Step 0 (ANC, Andrew-flagged errors): [✅ verified live Dec 7 18:13] 484S ANC $94.40/$118 -> $544.00/$680   [✅ verified live Dec 7 18:13] Drying Rack ANC 96704/96087/96705/96706/96707 price = compare-at ($6,910 / $7,330 / $7,400 / $8,350 / $9,470); 96090 stays $4,100
 
 | # | Doc tab | Code | ADS handle | Changes | Status |
 |---|---|---|---|---|---|
@@ -67,6 +67,6 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 63 | HM / HMP - HookMax Wall Hooks (merge 2 pages) | CT-HM | cortech-hm-ligature-resistant-hookmax-wall-hook | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | ✅ Dec 7 17:52 |
 | 64 | VM1115 - Ventura Acrylic Mirror | CT-VM | cortech-ventura-mirror | BH bullet (replaces "Mental health and suicide watch areas"); text: "236 nominal thickness" | ✅ Dec 7 17:55 |
 | 65 | TP - Tiger Plates Security Wall Plates | CT-TP | cortech-tp-tiger-series-security-wall-plates | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | ✅ Dec 7 18:07 |
-| 66 | CG - Corner Guards | CT-CG | cortech-cg-corner-guards | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | [ ] |
+| 66 | CG - Corner Guards | CT-CG | cortech-cg-corner-guards | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | ✅ Dec 7 18:11 |
 
 Pages with changes: 53 of 64 (no change: 11)
