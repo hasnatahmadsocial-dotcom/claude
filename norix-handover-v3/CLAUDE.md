@@ -997,3 +997,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #2 96484 Sabre PUBLISHED Dec 7 15:57: BH bullet; chk passed (2 variants 38 lb, prices same, 12 images + alts unchanged). Next: #3 106484.
 - ADS #3 106484 Sentinel Arm PUBLISHED Dec 7 16:00 (1st save 15:58 did not keep the bullet; 2nd save OK): chk passed (2 variants 35 lb, prices same, 10 images + alts unchanged). Next: #4 116484.
 - ADS #4 116484 Sentinel Armless PUBLISHED Dec 7 16:01: chk passed (2 variants 30 lb, prices same, 10 images + alts unchanged). Next: #5 146484.
+- ADS #5 146484 Radial Rocker PUBLISHED Dec 7 16:02: chk passed (2 variants 60 lb, prices same, 10 images + alts unchanged). Next: #6 6484.
