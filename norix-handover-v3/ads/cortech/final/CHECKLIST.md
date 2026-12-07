@@ -19,7 +19,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 15 | 66749 - Endurance X-Base Round Table | CT-66749 | cortech-66749-endurance-x-base-table-w-round-top | BH bullet (added last) | ✅ Dec 7 16:17 |
 | 16 | 668S - Endurance Cylinder Base Table | CT-668 | cortech-endurance-42-cylinder-base-table | BH bullet (added last) | ✅ Dec 7 16:18 |
 | 17 | 670S - Endurance Cascade Base Table | CT-670S | cortech-670s-endurance-cascade-table-42-round-top | BH bullet (added last) | ✅ Dec 7 16:19 |
-| 18 | 484 - Endurance Wedge Table | CT-484 | cortech-484-endurance-wedge-table | BH bullet (added last); 484S price $512.00 / $640 -> $544.00 / $680; alt text on 12 photos "448S" -> "484S" | [ ] |
+| 18 | 484 - Endurance Wedge Table | CT-484 | cortech-484-endurance-wedge-table | BH bullet (added last); 484S price $512.00 / $640 -> $544.00 / $680; alt text on 12 photos "448S" -> "484S" | ✅ Dec 7 16:25 |
 | 19 | 126484 - Endurance Cube End Table | CT-126484 | cortech-126484-endurance-cube-end-table | BH bullet (added last) | [ ] |
 | 20 | 42RDAB - Anchor 4-Seat Table | CT-ANCHOR-4 | cortech-anchor-table-4-seat-round-top | NO CHANGE | - |
 | 21 | 48R6DAB - Anchor 6-Seat Round Table | CT-ANCHOR-6R | cortech-anchor-table-6-seat-round-top | NO CHANGE | - |
