@@ -1044,3 +1044,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #58 Mini Can PUBLISHED Dec 7 17:36 (3rd save; 1st + 2nd saves did not keep the description): BH bullet added; variants unchanged; chk passed. Next: #59 Kangaroo Cart.
 - ADS #59 Kangaroo Cart PUBLISHED Dec 7 17:37: BH bullet added; 8 variants unchanged; chk passed. Next: #60 Kangaroo Lid.
 - ADS #60 Kangaroo Lid PUBLISHED Dec 7 17:39: BH bullet added; 8 variants unchanged; chk passed. Next: #61 HM (MH line -> BH + collection).
+- ADS #61 HM 1st check Dec 7 17:43: BH line in, MH line out, variants/images OK, BUT the "Detention Facility Hardware and Equipment" LINK was lost (plain text now) and product NOT in that collection -> asked Zeemal to re-paste HTML + tick collection.
