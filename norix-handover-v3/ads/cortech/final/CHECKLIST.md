@@ -6,7 +6,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 |---|---|---|---|---|---|
 | 3 | 86484 - Razorback Stackable Chair | CT-86484 | cortech-86484-razorback-stackable-chair | BH bullet (added last) | ✅ Dec 7 15:55 |
 | 4 | 96484 - Sabre Lounge Chair | CT-96484 | cortech-96484-sabre-sectional-lounge-chair | BH bullet (added last) | ✅ Dec 7 15:57 |
-| 5 | 106484 - Sentinel Arm Chair | CT-106484 | cortech-106484-sentinel-arm-chair | BH bullet (added last) | [ ] |
+| 5 | 106484 - Sentinel Arm Chair | CT-106484 | cortech-106484-sentinel-arm-chair | BH bullet (added last) | ✅ Dec 7 16:00 |
 | 6 | 116484 - Sentinel Armless Chair | CT-116484 | cortech-116484-sentinel-armless-chair | BH bullet (added last) | [ ] |
 | 7 | 146484 - Radial Rocker | CT-146484 | cortech-146484-radial-rocker-chair | BH bullet (added last) | [ ] |
 | 8 | 6484 - Endurance Crew Armless Chair | CT-6484 | cortech-6484-endurance-armless-crew-chair | BH bullet (added last) | [ ] |
