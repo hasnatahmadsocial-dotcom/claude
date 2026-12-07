@@ -65,7 +65,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 61 | Kangaroo Cart | CT-KANGAROO | cortech-kangaroo-cart | BH bullet (added last) | ✅ Dec 7 17:37 |
 | 62 | Kangaroo Cart Lid | CT-KANGAROO-LID | cortech-cc200l-lid-for-kangaroo-cart | BH bullet (added last) | ✅ Dec 7 17:39 |
 | 63 | HM / HMP - HookMax Wall Hooks (merge 2 pages) | CT-HM | cortech-hm-ligature-resistant-hookmax-wall-hook | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | ✅ Dec 7 17:52 |
-| 64 | VM1115 - Ventura Acrylic Mirror | CT-VM | cortech-ventura-mirror | BH bullet (replaces "Mental health and suicide watch areas"); text: "236 nominal thickness" | [ ] |
+| 64 | VM1115 - Ventura Acrylic Mirror | CT-VM | cortech-ventura-mirror | BH bullet (replaces "Mental health and suicide watch areas"); text: "236 nominal thickness" | ✅ Dec 7 17:55 |
 | 65 | TP - Tiger Plates Security Wall Plates | CT-TP | cortech-tp-tiger-series-security-wall-plates | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | [ ] |
 | 66 | CG - Corner Guards | CT-CG | cortech-cg-corner-guards | BH bullet (replaces "Mental health and suicide watch areas"); add collection Detention Facility Hardware and Equipment | [ ] |
 
