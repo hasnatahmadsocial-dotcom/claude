@@ -1015,3 +1015,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #24 274 Sync Wedge PUBLISHED Dec 7 16:44: chk passed (2 variants 255 lb as before, prices same, 6 images + alts unchanged). Next: #25 276.
 - ADS #25 276 Sync Cube PUBLISHED Dec 7 16:46: chk passed (2 variants 255 lb as before, prices same, 5 images + alts unchanged). Next: #26 100 (BH + noise test + Patent Pending out).
 - ADS #26 100 Solstice PUBLISHED Dec 7 16:47: noise test + Patent Pending removed, BH added; chk passed (2 variants 120 lb, prices same, 7 images + alts unchanged). Next: #27 101.
+- ADS #27 101 1st check Dec 7 16:52: NOT saved (live = old). MY ERROR: set gave a wrong admin ID 8644280057902 (not an ADS product; scan of all 1,203 ADS products: 101 text only on the 101 page). Correct ID 8644287004846 (rows.json col 4: always use it). Store-wide updated_at 16:52 on all 1,203 products (app/bulk sync?); all 22 done pages still have BH.
