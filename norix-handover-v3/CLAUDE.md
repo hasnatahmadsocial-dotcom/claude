@@ -1007,3 +1007,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #12 Steel Leg PUBLISHED Dec 7 16:14 (check at 16:12 still showed the old body; live updated 16:14): chk passed (16 variants same incl. 3072 x2 at 255 as ANC, 4 images + alts unchanged). Next: #13 66749.
 - ADS #13 66749 PUBLISHED Dec 7 16:17: chk passed (4 variants 55/60 lb, prices same, 5 images + alts unchanged). chk.py now waits up to 60 s for the save. Next: #14 668S.
 - ADS #14 668S PUBLISHED Dec 7 16:18: chk passed (2 variants 38 lb, prices same, 5 images + alts unchanged). Next: #15 670S.
+- ADS #15 670S PUBLISHED Dec 7 16:19: chk passed (2 variants 38 lb, prices same, 2 images + alts unchanged). Next: #16 484 (BH + 484S price + alt 448S->484S).
