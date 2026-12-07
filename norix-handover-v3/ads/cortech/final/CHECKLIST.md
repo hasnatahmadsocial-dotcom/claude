@@ -34,7 +34,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 30 | 7701 - Endurance Wall Mount Bunk | CT-7701 | cortech-7701-endurance-wall-mount-bunk | NO CHANGE | - |
 | 31 | 7501 - EZ Bunk Stackable Platform Bed | CT-7501 | cortech-ez-bunk-stackable-platform-bed-sleep-surface | NO CHANGE | - |
 | 32 | 7602 - Endurance Nightstand | CT-7602 | cortech-7602-endurance-night-table | BH bullet (added last) | ✅ Dec 7 16:57 |
-| 33 | 7201 - Endurance Open Storage Chest | CT-7201 | cortech-7201-endurance-open-chest | BH bullet (added last) | [ ] |
+| 33 | 7201 - Endurance Open Storage Chest | CT-7201 | cortech-7201-endurance-open-chest | BH bullet (added last) | ✅ Dec 7 16:58 |
 | 34 | 7111 - Endurance 4-Shelf Wall Mount Unit | CT-7111 | cortech-7111-endurance-4-shelf-wall-mount | BH bullet (added last) | [ ] |
 | 35 | 7614 - Endurance 2-Shelf Wall Mounted Shelf | CT-7614 | cortech-7614-endurance-2-shelf-wall-mounted-shelf | BH bullet (added last) | [ ] |
 | 36 | 7600 - Endurance Wall Mount Shelf / Step | CT-7600 | cortech-7600-8600-endurance-all-purpose-wall-mount-shelf-step | BH bullet (added last) | [ ] |
