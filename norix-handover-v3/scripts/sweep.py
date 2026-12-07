@@ -1,6 +1,8 @@
 OK_NAMES={'7600 - Shelf / Step','8600 - Shelf / Step 2.0'}  # Andrew approved Nov 13
 OK_NAMES|={f'{h} Hinge / {m}' for h in ('Left','Right') for m in ('No Mirror','Steel Mirror','Polycarbonate Mirror')}  # ARC801 (Nov 24): one option 'Hinge and Mirror', values contain ' / '
 # Evac/REX: REX has no compare-at (Rapid Extraction has no MSRP on our page); Evac+Chair price = 75% of compare-at (not 80%).
+# Andrew Dec 7: drying racks have no set discount, listed at MSRP (price = compare-at).
+MSRP={'cortech-meal-tray-drying-rack'}
 NO_CA={'rex-dcs-cf-multi-purpose-extraction-stretcher-for-correctional-facilities','rex-one-dcs-multi-purpose-extraction-stretcher-with-descent-control-system','rapid-extraction-rex-one-multi-purpose-extraction-stretcher'}
 PCT75_PREFIX='evac-chair-'
 import json,sys,urllib.request,random,time,collections
@@ -25,6 +27,8 @@ for h in H:
             if h not in NO_CA: iss.append(f'compare-at $0 {v["sku"]} {t}')
         elif h.startswith(PCT75_PREFIX):
             if abs(pr-ca*0.75)>1: iss.append(f'price not 75% of compare-at {v["sku"]} {pr} vs {ca}')
+        elif h in MSRP:
+            if abs(pr-ca)>0.01: iss.append(f'price not MSRP (= compare-at) {v["sku"]} {pr} vs {ca}')
         elif pr and abs(pr-ca*0.8)>0.01: iss.append(f'price not 80% of compare-at {v["sku"]} {pr} vs {ca}')
         if v['grams'] in (115666,0): iss.append(f'weight 255/0 {v["sku"]} {t}')
         if 'Solid' in t: iss.append(f'Solid in name {v["sku"]} {t}')
