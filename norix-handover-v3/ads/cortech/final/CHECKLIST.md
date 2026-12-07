@@ -12,7 +12,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 8 | 6484 - Endurance Crew Armless Chair | CT-6484 | cortech-6484-endurance-armless-crew-chair | BH bullet (added last) | ✅ Dec 7 16:03 |
 | 9 | 7484 - Endurance Crew Arm Chair | CT-7484 | cortech-7484-endurance-crew-chair-with-arms | BH bullet (added last) | ✅ Dec 7 16:04 |
 | 10 | 136484 - Endurance Bench | CT-136484 | cortech-136484-endurance-bench | BH bullet (added last) | ✅ Dec 7 16:05 |
-| 11 | Structured Seating - Beam Seating | CT-StructuredSeating | cortech-structured-seating-connected-beam-seating | BH bullet (added last) | [ ] |
+| 11 | Structured Seating - Beam Seating | CT-StructuredSeating | cortech-structured-seating-connected-beam-seating | BH bullet (added last) | ✅ Dec 7 16:07 |
 | 12 | 66750 - Endurance X-Base Square Table | CT-66750 | cortech-66750-endurance-square-top-table-w-x-base | BH bullet (added last) | [ ] |
 | 13 | X-Series - Laminate Table with X-Base | CT-XSERIES-XBASE | cortech-endurance-x-series-laminate-table-w-xbase | BH bullet (added last) | [ ] |
 | 14 | Steel Leg - Endurance Laminate Table | CT-STEEL-LEG | cortech-endurance-x-series-laminate-table-w-steel-legs | BH bullet (added last) | [ ] |

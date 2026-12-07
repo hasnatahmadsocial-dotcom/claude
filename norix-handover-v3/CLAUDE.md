@@ -1001,3 +1001,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #6 6484 Crew Armless PUBLISHED Dec 7 16:03: chk passed (3 variants 30 lb, prices same, 6 images + alts unchanged). Next: #7 7484.
 - ADS #7 7484 Crew Arm PUBLISHED Dec 7 16:04: chk passed (3 variants 30 lb, prices same, 5 images + alts unchanged). Next: #8 136484.
 - ADS #8 136484 Bench PUBLISHED Dec 7 16:05: chk passed (1 variant 35 lb, price same, 2 images + alts unchanged). Next: #9 Structured Seating.
+- ADS #9 Structured Seating PUBLISHED Dec 7 16:07: chk passed (10 variants, prices/weights same, 2 images + alts unchanged). Next: #10 66750.
