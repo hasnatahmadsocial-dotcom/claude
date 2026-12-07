@@ -1022,3 +1022,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - ADS #32 7111 4-Shelf PUBLISHED Dec 7 16:59: chk passed (1 variant 48 lb, price same, 5 images + alts unchanged). Next: #33 7614.
 - ADS #33 7614 2-Shelf PUBLISHED Dec 7 17:00: chk passed (1 variant 20 lb, price same, 4 images + alts unchanged). Next: #34 7600.
 - ADS #34 7600/8600 Shelf-Step PUBLISHED Dec 7 17:01: chk passed (2 variants 2.5/4 lb, prices same, 4 images + alts unchanged). Next: #35 7300.
+- ADS #35 7300 Locker PUBLISHED Dec 7 17:02: chk passed (2 variants 105 lb, prices same, 7 images + alts unchanged). Next: #36 7603 (BH + 7605 compare-at).
