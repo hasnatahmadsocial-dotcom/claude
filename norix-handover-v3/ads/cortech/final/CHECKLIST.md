@@ -30,7 +30,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 26 | 274 - Sync Wedge Chair | CT-274 | cortech-274-endurance-sync-wedge-chair | BH bullet (added last) | ✅ Dec 7 16:44 |
 | 27 | 276 - Sync Cube | CT-276 | cortech-276-endurance-sync-cube | BH bullet (added last) | ✅ Dec 7 16:46 |
 | 28 | 100 - Solstice Bed | CT-100 | cortech-100-100s3-solstice-behavioral-health-bed | BH bullet (added last); text: "Noise Generation Test RAL-AN23-010 conclude half as man"; text: "Lifetime warranty against manufacturing defects  Patent" | ✅ Dec 7 16:47 |
-| 29 | 101 - Solstice Safeguard Bed | CT-101 | cortech-101-101s3-solstice-safetyguard-behavioral-health-bed-with-guardrails | BH bullet (added last); text: "Noise Generation Test RAL-AN23-010 conclude half as man" | [ ] |
+| 29 | 101 - Solstice Safeguard Bed | CT-101 | cortech-101-101s3-solstice-safetyguard-behavioral-health-bed-with-guardrails | BH bullet (added last); text: "Noise Generation Test RAL-AN23-010 conclude half as man" | ✅ Dec 7 16:54 |
 | 30 | 7701 - Endurance Wall Mount Bunk | CT-7701 | cortech-7701-endurance-wall-mount-bunk | NO CHANGE | - |
 | 31 | 7501 - EZ Bunk Stackable Platform Bed | CT-7501 | cortech-ez-bunk-stackable-platform-bed-sleep-surface | NO CHANGE | - |
 | 32 | 7602 - Endurance Nightstand | CT-7602 | cortech-7602-endurance-night-table | BH bullet (added last) | [ ] |
