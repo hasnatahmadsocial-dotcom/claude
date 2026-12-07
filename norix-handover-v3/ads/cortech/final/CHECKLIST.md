@@ -26,7 +26,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 22 | 3072ADPB - Anchor 6-Seat Rectangle Table | CT-ANCHOR-6RECT | cortech-anchor-table-6-seat-rectangle-top | NO CHANGE | - |
 | 23 | 3096ADPB - Anchor 8-Seat Rectangle Table | CT-ANCHOR-8RECT | cortech-anchor-table-8-seat-rectangle-top | NO CHANGE | - |
 | 24 | 270 - Sync Chair | CT-270 | cortech-270-endurance-sync-chair | BH bullet (added last) | ✅ Dec 7 16:38 |
-| 25 | 272 - Sync Slim Chair | CT-272 | cortech-272-endurance-sync-slim-chair | BH bullet (added last) | [ ] |
+| 25 | 272 - Sync Slim Chair | CT-272 | cortech-272-endurance-sync-slim-chair | BH bullet (added last) | ✅ Dec 7 16:43 |
 | 26 | 274 - Sync Wedge Chair | CT-274 | cortech-274-endurance-sync-wedge-chair | BH bullet (added last) | [ ] |
 | 27 | 276 - Sync Cube | CT-276 | cortech-276-endurance-sync-cube | BH bullet (added last) | [ ] |
 | 28 | 100 - Solstice Bed | CT-100 | cortech-100-100s3-solstice-behavioral-health-bed | BH bullet (added last); text: "Noise Generation Test RAL-AN23-010 conclude half as man"; text: "Lifetime warranty against manufacturing defects  Patent" | [ ] |
