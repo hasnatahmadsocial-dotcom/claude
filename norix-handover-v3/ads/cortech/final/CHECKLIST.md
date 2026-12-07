@@ -56,7 +56,7 @@ Step 0 (ANC, Andrew-flagged errors): [ ] 484S ANC $94.40/$118 -> $544.00/$680   
 | 52 | 3000L - X-Tray Food Tray Lid | CT-3000L | cortech-3000l-x-tray-food-tray-lid | text: "Tongue and groove patent pending design seals" | ✅ Dec 7 17:24 |
 | 53 | BMX5 - BevMax Beverage Dispenser | CT-BMX5 | cortech-bmx5-bevmax-beverage-dispenser | text: "The one piece base design, provides an almost indestruc"; text: "Virtually indestructible." | ✅ Dec 7 17:26 |
 | 54 | C1716 - Chuckwagon Jr. Tray Cart | CT-C1716 | cortech-c1716-chuckwagon-jr-tray-transport-cart | text: "for maximum strength and impact resistance and is also " | ✅ Dec 7 17:27 |
-| 55 | C1717 - Chuckwagon Tray Cart | CT-C1717 | cortech-c1717-chuckwagon-tray-transport-cart | text: "for maximum strength and impact resistance and is also " | [ ] |
+| 55 | C1717 - Chuckwagon Tray Cart | CT-C1717 | cortech-c1717-chuckwagon-tray-transport-cart | text: "for maximum strength and impact resistance and is also " | ✅ Dec 7 17:28 |
 | 56 | C1720 - Chuckwagon Max Tray Cart | CT-C1720 | cortech-c1720-chuckwagon-max-tray-transport-cart | NO CHANGE | - |
 | 57 | C1719 - Tray Master Delivery Cart | CT-C1719 | cortech-c1719-the-tray-master-food-delivery-cart | NO CHANGE | - |
 | 58 | Meal Tray Drying Rack | CT-DRYING-RACK | cortech-meal-tray-drying-rack | text: "6″ x 2″ platform-type swivel casters" | [ ] |
