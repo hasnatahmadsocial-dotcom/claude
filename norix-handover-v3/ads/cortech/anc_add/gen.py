@@ -38,9 +38,11 @@ S={
 'Kangaroo Cart Lid':dict(rm=[1]),'Kangaroo Cart':dict(rm=[14]),
 'VM1115':dict(rm=[7],add=['Lifetime warranty']),'TP ':dict(rm=[7],add=['10-year factory warranty']),
 'CG ':dict(add=['10-year factory warranty']),
+# Dec 8: Zeemal "copy as is as in ANC" for the 2 held pages (Cobra full ANC color list; C1719 warranty in a new list as on ANC)
+'Cobra Can':dict(repl={9:['Optional Cobra Can dolly, sold separately']},add=['10-year factory warranty']),
+'C1719':dict(newul=['3-year factory warranty']),
 }
-HOLD={'Cobra Can':'ANC lists Green/Red/White/Yellow/Black models; ADS sells only Blue (general use) and Gray (FR). Ask before adding.',
-      'C1719':'ADS has no feature list; warranty placement needs a decision.'}
+HOLD={}
 def spec(tab):
     ks=sorted([k for k in S if tab.startswith(k)],key=len,reverse=True)
     return S[ks[0]] if ks else {}
@@ -74,6 +76,10 @@ def build(r):
             log+=['ADDED BULLET: '+x for x in sp['add']]
         b=b[:f[0]]+ul+b[f[1]:]
     blk=anc_block(c)
+    if sp.get('newul'):
+        assert not f,r['tab']
+        blk='<ul>\n'+''.join('<li>%s</li>\n'%x for x in sp['newul'])+'</ul>\n'+blk
+        log+=['NEW LIST BULLET: '+x for x in sp['newul']]
     for o,n in sp.get('tw',[]):
         assert blk.count(o)==1,(r['tab'],o); blk=blk.replace(o,n); log.append('TEXT FIX: '+T(o)+'  ->  '+(T(n) or '(removed)'))
     if 'hardware of your choice' in blk: log.append('!! hardware of your choice still in block')
@@ -87,7 +93,7 @@ for r in CMP:
     if any(r['tab'].startswith(h) for h in HOLD): OUT[r['tab']]={'code':code,'hold':[v for h,v in HOLD.items() if r['tab'].startswith(h)][0]}; continue
     b,log=build(r)
     open('out/%s.html'%code,'w').write(b)
-    OUT[r['tab']]={'code':code,'handle':r['ads'],'id':r['ads_id'],'log':log}
+    OUT[r['tab']]={'code':code,'handle':P('ads/'+r['ads']+'.json')['handle'],'id':r['ads_id'],'log':log}  # real handle (Cobra file name differs)
 json.dump(OUT,open('out/log.json','w'),indent=1,ensure_ascii=False)
 for t,v in OUT.items(): print(v['code'],'|',t[:38],'|',v.get('hold') or ('; '.join(v['log']) or 'add sections only')[:260])
 print(len(OUT))

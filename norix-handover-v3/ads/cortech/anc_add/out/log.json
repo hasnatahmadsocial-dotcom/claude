@@ -369,7 +369,11 @@
  },
  "C1719 - Tray Master Delivery Cart": {
   "code": "CT-C1719",
-  "hold": "ADS has no feature list; warranty placement needs a decision."
+  "handle": "cortech-c1719-the-tray-master-food-delivery-cart",
+  "id": 6557806756014,
+  "log": [
+   "NEW LIST BULLET: 3-year factory warranty"
+  ]
  },
  "Meal Tray Drying Rack": {
   "code": "CT-DRYING-RACK",
@@ -381,7 +385,12 @@
  },
  "Cobra Can - Trash Receptacle (merge 3 pages)": {
   "code": "CT-COBRA",
-  "hold": "ANC lists Green/Red/White/Yellow/Black models; ADS sells only Blue (general use) and Gray (FR). Ask before adding."
+  "handle": "cortech-cobra-can-trash-receptacle",
+  "id": 8728717557934,
+  "log": [
+   "REPLACED: Optional Cobra Can dolly, sold separately: DCC for 20-30 gallon cans, DCCL for 35-55 gallon cans  ->  Optional Cobra Can dolly, sold separately",
+   "ADDED BULLET: 10-year factory warranty"
+  ]
  },
  "710 - Cobra Mini Can": {
   "code": "CT-710",
