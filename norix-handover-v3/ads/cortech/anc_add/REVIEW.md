@@ -9,7 +9,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-106484 | 106484 - Sentinel Arm Chair | REMOVED: Specify with or without ballast access door: 106484 - without ballast door 106484S - with access door | ✅ live Dec 8 |
 | CT-116484 | 116484 - Sentinel Armless Chair | REMOVED: Specify with or without ballast access door: 116484 - without ballast door 116484S - with access door | ✅ live Dec 8 |
 | CT-146484 | 146484 - Radial Rocker | REMOVED: Specify with or without ballast access door: 146484 - without ballast door 146484S - with access door | ✅ live Dec 8 |
-| CT-6484 | 6484 - Endurance Crew Armless Chair | REMOVED: Available with optional Bolt Down Kit 6484 - Armless Crew Chair without boltdown kit 6484S - Armless Crew Chair with Access Door 6484KT - Armless Crew Chair with boltdown kit to bolt to the floor | |
+| CT-6484 | 6484 - Endurance Crew Armless Chair | REMOVED: Available with optional Bolt Down Kit 6484 - Armless Crew Chair without boltdown kit 6484S - Armless Crew Chair with Access Door 6484KT - Armless Crew Chair with boltdown kit to bolt to the floor | ✅ live Dec 8 |
 | CT-7484 | 7484 - Endurance Crew Arm Chair | REMOVED: Available models: 7484 - Crew Arm Chair without boltdown kit 7484S - Crew Arm Chair with Access Door 7484KT - Crew Arm Chair with boltdown kit | |
 | CT-136484 | 136484 - Endurance Bench | - | |
 | CT-StructuredSeating | Structured Seating - Beam Seating | REMOVED: Styles: 10 - 1 seat, no arms 20 - 2 seats, no arms 30 - 3 seats, no arms 40 - 4 seats, no arms 22 - 2 seats, with arms on sides 32 - 3 seats, with arms on sides 42 - 4 seats, with arms on sides 23 - 2 seats, with arms and dividers 34 - 3 seats, with arms and dividers 45 - 4 seats, with arms and dividers | |
