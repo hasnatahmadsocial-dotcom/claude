@@ -117,7 +117,7 @@
    "REMOVED: Available options: Model 484KIT - bolt down kit for floor mounting Model 484S has access door to add ballast (not included)",
    "TEXT FIX: with hardware of your choice, sold separately  ->  , sold separately. Hardware not included",
    "TEXT FIX: with the optional bolt-down kit and hardware of your choice  ->  with the optional bolt-down kit. Hardware not included",
-   "TEXT FIX: Underside ballast doors for adding sandbags<  ->  Underside ballast doors for adding sandbags (not included)<"
+   "TEXT FIX: Underside ballast doors for adding sandbags<  ->  Underside ballast doors for adding sandbags; sandbags not included<"
   ]
  },
  "126484 - Endurance Cube End Table": {
@@ -126,7 +126,7 @@
   "id": 6558035378350,
   "log": [
    "REMOVED: Specify with or without access door for adding ballast (sold separately): 126484 - Without access door 126484S - With access door",
-   "TEXT FIX: Underside ballast doors for adding sandbags,  ->  Underside ballast doors for adding sandbags (sold separately),"
+   "TEXT FIX: Underside ballast doors for adding sandbags, 56 lbs<  ->  Underside ballast doors for adding sandbags, 56 lbs; sandbags sold separately<"
   ]
  },
  "42RDAB - Anchor 4-Seat Table": {
