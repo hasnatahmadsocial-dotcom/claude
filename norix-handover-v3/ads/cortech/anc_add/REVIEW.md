@@ -23,7 +23,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-126484 | 126484 - Endurance Cube End Table | REMOVED: Specify with or without access door for adding ballast (sold separately): 126484 - Without access door 126484S - With access door<br>TEXT FIX: Underside ballast doors for adding sandbags,  ->  Underside ballast doors for adding sandbags (sold separately), | ✅ live Dec 8 |
 | CT-ANCHOR-4 | 42RDAB - Anchor 4-Seat Table | - | ✅ live Dec 8 |
 | CT-ANCHOR-6R | 48R6DAB - Anchor 6-Seat Round Table | - | ✅ live Dec 8 |
-| CT-ANCHOR-6RECT | 3072ADPB - Anchor 6-Seat Rectangle Table | - | |
+| CT-ANCHOR-6RECT | 3072ADPB - Anchor 6-Seat Rectangle Table | - | ✅ live Dec 8 |
 | CT-ANCHOR-8RECT | 3096ADPB - Anchor 8-Seat Rectangle Table | - | |
 | CT-100 | 100 - Solstice Bed | - | |
 | CT-7701 | 7701 - Endurance Wall Mount Bunk | REMOVED: Options and accessories: 7702 - Endurance Wall Bunk Safety Rail 7703 - Endurance Wall Bunk Small Safety Rail 7704 - Endurance Wall Bunk Ladder<br>ADDED BULLET: Lifetime warranty against manufacturing defects | |
