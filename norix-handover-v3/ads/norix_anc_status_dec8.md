@@ -1,0 +1,98 @@
+# Norix ADS products: ANC rewrite status (Dec 8, ANC live)
+
+Rewritten on ANC = ANC page has our new copy (About Norix paragraph). Source: ADS tab SKUs (91) matched to ANC by SKU.
+
+## NOT rewritten on ANC (32)
+- Norix B510 Ironman Welded Floor-Mounted Steel Bunk Bed, Single or Double Bunk | N700394 | ANC norix-b510-ironman-welded-floor-mounted-steel-bunk-bed
+- Norix B525-104 Ironman Welded Wall-Mounted Steel Bunk Bed | N700395 | ANC norix-ironman-wall-mounted-steel-welded-bunk
+- Norix C110 Integra Stacking Armless Chair | N700101 | ANC norix-integra-stacking-armless-chair
+- Norix Comfort Shield Remedy Sealed Seam Healthcare Pillow | N700393 | ANC norix-remedy-series-sealed-seam-pillow-for-healthcare
+- Norix IBF Ironman Steel Detention Bench with Cuff Rings | N700242 | ANC norix-ironman-bench-w-cuff-rings
+- Norix IGS Ironman L-Shaped Security Grab Bar | N700218 | ANC norix-isg-ironman-l-shaped-security-grab-bar-n700218
+- Norix IGS Ironman Straight Security Grab Bar | N700217 | ANC norix-isg-ironman-straight-security-grab-bar-n700217
+- Norix IPH-200 Ironman Pass Hopper | N700254 | ANC norix-ironman-pass-hopper
+- Norix IPL-600 Ironman Pistol Locker | N700258 | ANC norix-ironman-pistol-locker
+- Norix IPP Ironman Package Pass | N700252 | ANC norix-ironman-package-pass
+- Norix ISP-200 Ironman Stainless Steel Speaker Port | N700256 | ANC norix-ironman-speaker-port
+- Norix ISS-200 / ISS-220 Ironman Stainless Steel ADA Shower Seat | N700244 | ANC norix-iss-200-iss-220-ironman-stainless-steel-ada-shower-seat
+- Norix ITP-110 Ironman Recessed Toilet Paper Holder | N700220 | ANC norix-itp-110-ironman-recessed-toilet-paper-holder-n700220
+- Norix Ironman Stainless Steel Towel Hook | N700219 | ANC norix-ironman-tamper-resistant-towel-hook
+- Norix MCB4 Comfort Shield Custody Sealed Seam Mattress with Double Pillow - Norix Blue | N700377 | ANC norix-mcb4-comfort-shield-custody-norix-blue-sealed-seam-mattress
+- Norix MCC5 Comfort Shield Custody Sealed Seam Detention Mattress - Clear Cover | N700388 | ANC norix-mcc5-comfort-shield-custody-clear-sealed-seam-detention-mattress
+- Norix MCS4 Comfort Shield Custody Sealed Seam Mattress - Silver Secure | N700378 | ANC norix-mcs4-comfort-shield-custody-silver-secure-sealed-seam-mattress
+- Norix MCX4 Comfort Shield Custody Sealed Seam Mattress - Black Max | N700379 | ANC norix-mcx4-comfort-shield-custody-black-max-sealed-seam-mattress
+- Norix MM4-2575 Comfort Shield Custody Marathon Seamless Mattress with Double Pillow | N700382 | ANC norix-mm4-2575-comfort-shield-custody-marathon-seamless-mattress-with-double-pillow
+- Norix MNE7 Comfort Shield Sewn Seam Dorm Mattress - Encased Innerspring | N700390 | ANC norix-mne7-comfort-shield-dorm-sewn-seam-mattress-encased-innerspring
+- Norix MNF6 Comfort Shield Sewn Seam Dorm Mattress - Foam Core | N700381 | ANC norix-mnf6-comfort-shield-dorm-sewn-seam-mattress-foam
+- Norix MQB4 Comfort Shield Transitions Sealed Seam Mattress - Norix Blue | N700380 | ANC norix-mqb4-comfort-shield-rescue-norix-blue-sealed-seam-mattress
+- Norix MQS4 Comfort Shield Transitions Sealed Seam Mattress - Silver Secure Cover | N700389 | ANC norix-mqs4-comfort-shield-rescue-silver-secure-sealed-seam-mattress
+- Norix MRB6/MRBW Comfort Shield Remedy Sealed Seam Healthcare Mattress - Norix Blue Cover | N700376 | ANC norix-mrb6-comfort-shield-remedy-norix-blue-sealed-seam-mattress
+- Norix MRS6 Comfort Shield Remedy Sealed Seam Healthcare Mattress - Silver Secure Cover | N700375 | ANC norix-mrs6-comfort-shield-remedy-silver-secure-sealed-seam-mattress
+- Norix MRX6 Comfort Shield Remedy Sealed Seam Mattress - Black Max Cover | N700374 | ANC norix-mrx6-comfort-shield-remedy-black-max-sealed-seam-mattress
+- Norix R565 Ironman Inmate Cell Wall Mirror | N700179 | ANC norix-ironman-r565-inmate-cell-wall-safety-mirror
+- Norix S561 Ironman Floor Mount Stool | N700245 | ANC norix-s561-ironman-floor-mount-stool
+- Norix S565 Ironman Ball Clothes Hook | N700250 | ANC norix-ironman-s565-wall-mounted-ball-clothes-hook
+- Norix S565-550 Ironman Stainless Steel Recessed Shelf | N700399 | ANC norix-ironman-steel-recessed-shelf
+- Norix SD5836 SafeDoor Anti-Ligature Door | N700133 | ANC norix-safedoor-anti-ligature-door
+- Norix SafeStore Soft Storage Containers and Trash Cans | N700132 | ANC norix-safestore-soft-storage-containers-and-trash-cans
+
+## Rewritten on ANC (59)
+- Duravision Full Dome Mirror | N700169 | ANC norix-duravision-full-dome-mirror
+- Duravision Half Dome Mirror | N700170 | ANC duravision-half-dome-safety-mirror
+- Duravision Rectangle Wall Mirror | N700392 | ANC duravision-rectangle-wall-mirror
+- Duravision Round Wall Mirror | N700391 | ANC norix-duravision-round-mirror
+- Norix ATN101 / ATN103 Attenda Floor Mounted Platform Bed | N700186 | ANC norix-atn-attenda-platform-bed
+- Norix ATN120 / ATN130 / ATN150 Attenda Space-Saver Platform Bed | N700193 | ANC norix-atn-attenda-space-saver-bed
+- Norix ATN140 / ATN145 Attenda Sleigh Bed | N700215 | ANC norix-attenda-sleigh-bed
+- Norix ATN250/ATN255 Attenda Floor Mounted Nightstand | N700192 | ANC norix-attenda-floor-mounted-nightstand
+- Norix ATN301 Attenda Wall-Mounted Three Shelf Storage Unit | N700187 | ANC norix-attenda-three-shelf-storage-unit
+- Norix ATN310 Attenda Wall Mounted Book Shelf | N700189 | ANC norix-attenda-wall-mounted-book-shelf
+- Norix ATN401 Attenda Four Shelf Storage Unit | N700188 | ANC norix-attenda-four-shelf-storage-unit
+- Norix ATN500 Attenda Floor Mounted Stool | N700190 | ANC norix-attenda-floor-mounted-stool
+- Norix ATN601 Attenda Floor Mounted Desk | N700191 | ANC norix-attenda-floor-mounted-desk
+- Norix ATN620/ATN621/ATN625 Attenda Wall-Mounted Desk | N700212 | ANC norix-attenda-wall-mounted-desk
+- Norix ATN800-series Attenda Wardrobe | N700194 | ANC norix-attenda-wardrobe
+- Norix BE970/BE985 B-Side Table/Chair | N700387 | ANC norix-be970-be985-b-side-table-chair-n700387
+- Norix C212 Boulder Armless Beam Seats | N700139 | ANC norix-c212-boulder-beam-seating-with-end-and-divider-arms
+- Norix C213 Boulder Beam Seating with End Arms | N700140 | ANC norix-c213-boulder-beam-seating-with-end-arms
+- Norix C920 Progress Stackable Chair | N700115 | ANC norix-progress-chair
+- Norix HN800-series Hondo Nuevo 30" Arm Chair | N700400 | ANC norix-hn800-series-hondo-nuevo-arm-chair-n700400
+- Norix HN805L-series Hondo Nuevo Left Arm Sectional Seat | N700402 | ANC norix-hn805l-series-hondo-nuevo-left-arm-sectional-seat-n700402
+- Norix HN805R-series Hondo Nuevo Right Arm Sectional Seat | N700401 | ANC norix-hn805r-series-hondo-nuevo-right-arm-sectional-seat-n700401
+- Norix HN810-series Hondo Nuevo 30" Armless Chair | N700403 | ANC norix-hn810-series-hondo-nuevo-30-armless-chair-n700403
+- Norix HN815-series Hondo Nuevo Cube | N700405 | ANC norix-hn815-series-hondo-nuevo-cube-n700405
+- Norix HN820-series Hondo Nuevo 24" Armless Chair | N700404 | ANC norix-hn820-series-hondo-nuevo-24-armless-chair-n700404
+- Norix HN825-series Hondo Nuevo Seat Wedge | N700408 | ANC norix-hn825-series-hondo-nuevo-seat-wedge-n700408
+- Norix HN830-series Hondo Nuevo Bench Seat | N700406 | ANC norix-hn830-series-hondo-nuevo-bench-wedge-seat-n700406
+- Norix HN835-series Hondo Nuevo Bench Wedge | N700407 | ANC norix-hn835-series-hondo-nuevo-bench-wedge-seat-n700407
+- Norix HN840 Hondo Nuevo Stool | N700409 | ANC norix-hn840-hondo-nuevo-stool-n700409
+- Norix HN845-series Hondo Nuevo Round Ottoman | N700410 | ANC norix-hn845-series-hondo-nuevo-round-ottoman-n700410
+- Norix HN880-series Hondo Nuevo High Back Chair | N700411 | ANC norix-hn880-series-hondo-nuevo-high-back-chair-n700411
+- Norix HN885-series Hondo Nuevo Footstool | N700412 | ANC norix-hn885-series-hondo-nuevo-footstool-n700412
+- Norix Ironman Tank Box Property Storage Box | N700177 | ANC norix-tank-box-property-storage-boxes
+- Norix Jupiter Cylinder Base Table with Round Top | N700234 | ANC norix-jupiter-round-top-table-w-cylinder-base
+- Norix Jupiter Cylinder Base Table with Square Top | N700235 | ANC norix-jupiter-square-top-table-w-cylinder-base
+- Norix Leg Style Table with Rectangle Top | N700153 | ANC norix-leg-style-rectangle-table
+- Norix Leg Style Table with Round Top | N700151 | ANC norix-round-top-leg-style-table
+- Norix Leg Style Table with Square Top | N700149 | ANC norix-square-top-leg-style-table
+- Norix Lid for Ironman Tank Box Property Storage Box | N700178 | ANC norix-tank-box-property-storage-box-lids
+- Norix MQD Duravision Quarter Dome Mirror | N700171 | ANC duravision-mqd-quarter-dome-mirror-impact-resistant
+- Norix Max-Master 4 Seat Round Table | N700126 | ANC norix-max-master-4-seat-round-table
+- Norix Max-Master 6 Seat Rectangle Table | N700129 | ANC norix-max-master-6-seat-rectangle-table
+- Norix Max-Master 6 Seat Round Table | N700128 | ANC norix-max-master-6-seat-round-table
+- Norix Max-Master 8 Seat Rectangle Table | N700131 | ANC norix-max-master-8-seat-rectangle-table
+- Norix Max-Master 8 Seat Round Table | N700130 | ANC norix-max-master-8-seat-round-table
+- Norix Multi-Purpose Table with Rectangle Top | N700157 | ANC norix-rectangle-top-multi-purpose-table
+- Norix Multi-Purpose Table with Round Top | N700155 | ANC norix-round-top-multi-purpose-table
+- Norix Multi-Purpose Table with Square Top | N700156 | ANC norix-square-top-multi-purpose-table
+- Norix Oasis Cafeteria Table | N700233 | ANC norix-oasis-cafeteria-table
+- Norix PB301-607.1 Ironman Citadel Property Storage Box | N700214 | ANC norix-citadel-property-storage-boxes
+- Norix PBL201-607.1 Ironman Citadel Property Storage Box Lid | N700213 | ANC norix-citadel-property-storage-box-lids
+- Norix Rocksmart Rocking Chair | N700216 | ANC norix-rocksmart-rocking-chair
+- Norix Stack-a-Bunk Bed Platform | N700173 | ANC norix-stack-a-bunk-bed-platform
+- Norix VA600 Vesta Guest Arm Chair | N700383 | ANC norix-va600-vesta-guest-arm-chair-n700383
+- Norix VA610 Vesta Guest Armless Chair | N700384 | ANC norix-va610-vesta-guest-armless-chair-n700384
+- Norix VA620 Vesta Lounge Arm Chair | N700385 | ANC norix-va620-vesta-lounge-arm-chair-n700385
+- Norix VA630 Vesta Lounge Armless Chair | N700386 | ANC norix-va630-vesta-lounge-armless-chair-n700386
+- Norix X-Base Table with Round Top | N700147 | ANC norix-laminate-x-base-table-with-round-top
+- Norix X-Base Table with Square Top | N700145 | ANC norix-laminate-x-base-table-with-square-top
