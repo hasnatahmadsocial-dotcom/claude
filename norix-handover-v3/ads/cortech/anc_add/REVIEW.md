@@ -5,7 +5,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | Code | Page | Changes besides adding the 2 sections | Status |
 |---|---|---|---|
 | CT-86484 | 86484 - Razorback Stackable Chair | - | ✅ live Dec 8 15:19 |
-| CT-96484 | 96484 - Sabre Lounge Chair | REMOVED: Specify with or without ballast access door: 96484 - without ballast door 96484S - with access door | |
+| CT-96484 | 96484 - Sabre Lounge Chair | REMOVED: Specify with or without ballast access door: 96484 - without ballast door 96484S - with access door | ✅ live Dec 8 15:21 |
 | CT-106484 | 106484 - Sentinel Arm Chair | REMOVED: Specify with or without ballast access door: 106484 - without ballast door 106484S - with access door | |
 | CT-116484 | 116484 - Sentinel Armless Chair | REMOVED: Specify with or without ballast access door: 116484 - without ballast door 116484S - with access door | |
 | CT-146484 | 146484 - Radial Rocker | REMOVED: Specify with or without ballast access door: 146484 - without ballast door 146484S - with access door | |
