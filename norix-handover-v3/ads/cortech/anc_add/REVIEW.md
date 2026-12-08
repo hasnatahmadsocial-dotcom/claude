@@ -58,7 +58,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-710 | 710 - Cobra Mini Can | REMOVED: Two sizes: 710 - 10 quart 714 - 14 quart<br>ADDED BULLET: Lifetime warranty against manufacturing defects | ✅ live Dec 8 |
 | CT-KANGAROO | Kangaroo Cart | REMOVED: Cart part numbers: CC200 Blue Gray Flame Retardant, CC783 Green Flame Retardant, CC680 Blue Flame Retardant, CC280 Gray General Use, CC720 Green General Use, CC620 Blue General Use, CC2 White General Use, CC116 Repro Black Recycled | ✅ live Dec 8 |
 | CT-KANGAROO-LID | Kangaroo Cart Lid | REMOVED: Specify color and material type: CC200L - Blue Gray - Flame Retardant CC783L - Green - Flame Retardant CC680L - Blue - Flame Retardant CC280L - Gray - General Use CC720L - Green - General Use CC620L - Blue - General Use CC2L - White - General Use CC116L - Repro Black - 100% Recycled material | ✅ live Dec 8 |
-| CT-HM | HM / HMP - HookMax Wall Hooks (merge 2 pages) | REMOVED: Available in White, Gray, Black, Beige, or Magenta | |
+| CT-HM | HM / HMP - HookMax Wall Hooks (merge 2 pages) | REMOVED: Available in White, Gray, Black, Beige, or Magenta | ✅ live Dec 8 |
 | CT-VM | VM1115 - Ventura Acrylic Mirror | REMOVED: Available sizes: 11"x 15", 15"x 20", and 18"x 24"<br>ADDED BULLET: Lifetime warranty | |
 | CT-TP | TP - Tiger Plates Security Wall Plates | REMOVED: Types: TPSS Single Switch, TPDR Duplex Receptacle, TPBB Blank, TPGF Ground Fault Interrupter Receptacle, TPDBB Double Blank, TPDD Double Duplex Receptacle, TPDGF Double Ground Fault Interrupter Receptacles, TPDS Duplex Switch<br>ADDED BULLET: 10-year factory warranty | |
 | CT-CG | CG - Corner Guards | ADDED BULLET: 10-year factory warranty | |
