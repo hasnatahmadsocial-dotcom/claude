@@ -22,7 +22,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-484 | 484 - Endurance Wedge Table | REMOVED: Available options: Model 484KIT - bolt down kit for floor mounting Model 484S has access door to add ballast (not included)<br>TEXT FIX: with hardware of your choice, sold separately  ->  , sold separately. Hardware not included<br>TEXT FIX: with the optional bolt-down kit and hardware of your choice  ->  with the optional bolt-down kit. Hardware not included<br>TEXT FIX: Underside ballast doors for adding sandbags<  ->  Underside ballast doors for adding sandbags (not included)< | ✅ live Dec 8 |
 | CT-126484 | 126484 - Endurance Cube End Table | REMOVED: Specify with or without access door for adding ballast (sold separately): 126484 - Without access door 126484S - With access door<br>TEXT FIX: Underside ballast doors for adding sandbags,  ->  Underside ballast doors for adding sandbags (sold separately), | ✅ live Dec 8 |
 | CT-ANCHOR-4 | 42RDAB - Anchor 4-Seat Table | - | ✅ live Dec 8 |
-| CT-ANCHOR-6R | 48R6DAB - Anchor 6-Seat Round Table | - | |
+| CT-ANCHOR-6R | 48R6DAB - Anchor 6-Seat Round Table | - | ✅ live Dec 8 |
 | CT-ANCHOR-6RECT | 3072ADPB - Anchor 6-Seat Rectangle Table | - | |
 | CT-ANCHOR-8RECT | 3096ADPB - Anchor 8-Seat Rectangle Table | - | |
 | CT-100 | 100 - Solstice Bed | - | |
