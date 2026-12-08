@@ -53,7 +53,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-C1717 | C1717 - Chuckwagon Tray Cart | REMOVED: Optional tamper-proof locking door latch hasp system (C1717LH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
 | CT-C1720 | C1720 - Chuckwagon Max Tray Cart | REMOVED: Available options: locking hasp doors (C1720LH) tow & hitch (C1720TH) tow & hitch and locking doors (C1720LHTH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
 | CT-C1719 | C1719 - Tray Master Delivery Cart | ⚠️ ON HOLD: ADS has no feature list; warranty placement needs a decision. | |
-| CT-DRYING-RACK | Meal Tray Drying Rack | ADDED BULLET: 5-year warranty against workmanship and material defects | |
+| CT-DRYING-RACK | Meal Tray Drying Rack | ADDED BULLET: 5-year warranty against workmanship and material defects | ✅ live Dec 8 |
 | CT-COBRA | Cobra Can - Trash Receptacle (merge 3 pages) | ⚠️ ON HOLD: ANC lists Green/Red/White/Yellow/Black models; ADS sells only Blue (general use) and Gray (FR). Ask before adding. | |
 | CT-710 | 710 - Cobra Mini Can | REMOVED: Two sizes: 710 - 10 quart 714 - 14 quart<br>ADDED BULLET: Lifetime warranty against manufacturing defects | |
 | CT-KANGAROO | Kangaroo Cart | REMOVED: Cart part numbers: CC200 Blue Gray Flame Retardant, CC783 Green Flame Retardant, CC680 Blue Flame Retardant, CC280 Gray General Use, CC720 Green General Use, CC620 Blue General Use, CC2 White General Use, CC116 Repro Black Recycled | |
