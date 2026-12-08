@@ -28,7 +28,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-100 | 100 - Solstice Bed | - | ✅ live Dec 8 |
 | CT-7701 | 7701 - Endurance Wall Mount Bunk | REMOVED: Options and accessories: 7702 - Endurance Wall Bunk Safety Rail 7703 - Endurance Wall Bunk Small Safety Rail 7704 - Endurance Wall Bunk Ladder<br>ADDED BULLET: Lifetime warranty against manufacturing defects | ✅ live Dec 8 |
 | CT-7501 | 7501 - EZ Bunk Stackable Platform Bed | REMOVED: Colors: 7501 Blue Gray, 7502 Slate Blue | ✅ live Dec 8 |
-| CT-7602 | 7602 - Endurance Nightstand | REMOVED: Available in your choice of style: 7602 - Night Stand with Plain Top (shown) 7609 - Night Stand with Laminate Top | |
+| CT-7602 | 7602 - Endurance Nightstand | REMOVED: Available in your choice of style: 7602 - Night Stand with Plain Top (shown) 7609 - Night Stand with Laminate Top | ✅ live Dec 8 |
 | CT-7201 | 7201 - Endurance Open Storage Chest | ADDED BULLET: Ligature resistant design<br>TEXT FIX: through concealed pilot holes with hardware of your choice; drill floor holes at least 2” deep; see Cortech instructions  ->  through concealed pilot holes; drill floor holes at least 2” deep; see Cortech instructions. Hardware not included | |
 | CT-7111 | 7111 - Endurance 4-Shelf Wall Mount Unit | - | |
 | CT-7614 | 7614 - Endurance 2-Shelf Wall Mounted Shelf | - | |
