@@ -46,7 +46,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-2000F | 2000F - Rock Tray with Cor-Flex | REMOVED: Colors: 2000CF Brown, 2000DGF Dark Gray, 2000TCF Terracotta, and 2000OF Orange. | ✅ live Dec 8 |
 | CT-2000CL | 2000CL - Rock and Rock 2.0 Tray Lid | REMOVED: Available colors: 2000CL Brown, 2000DGL Dark Gray, 2000TCL Terracotta, and 2000OL Orange. | ✅ live Dec 8 |
 | CT-2000CLF | 2000CLF - Rock Tray Lid with Cor-Flex | REMOVED: Available colors: 2000CLF Brown, 2000DGLF Dark Gray, 2000TCLF Terra Cotta, and 2000OLF Orange. | ✅ live Dec 8 |
-| CT-3000 | 3000 - X-Tray Insulated Food Tray | REMOVED: Available colors: 3000C Chocolate Brown, 3000DG Dark Grey, 3000TC Terra Cotta, and 3000O Orange.<br>ADDED BULLET: 5-year factory warranty | |
+| CT-3000 | 3000 - X-Tray Insulated Food Tray | REMOVED: Available colors: 3000C Chocolate Brown, 3000DG Dark Grey, 3000TC Terra Cotta, and 3000O Orange.<br>ADDED BULLET: 5-year factory warranty | ✅ live Dec 8 |
 | CT-3000L | 3000L - X-Tray Food Tray Lid | REMOVED: Colors: 3000CL Brown, 3000DGL Dark Gray, 3000TCL Terracotta, 3000OL Orange | |
 | CT-BMX5 | BMX5 - BevMax Beverage Dispenser | ADDED BULLET: 3-year factory warranty | |
 | CT-C1716 | C1716 - Chuckwagon Jr. Tray Cart | REMOVED: Optional tamper-proof locking door latch system (order C1716LH)<br>ADDED BULLET: 3-year factory warranty | |
