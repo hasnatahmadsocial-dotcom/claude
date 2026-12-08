@@ -51,7 +51,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-BMX5 | BMX5 - BevMax Beverage Dispenser | REMOVED: Available colors: BMX5BN Brown, BMX5GY Gray, BMX5BK Black, BMX5GT Granite, and BMX5OR Orange.<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
 | CT-C1716 | C1716 - Chuckwagon Jr. Tray Cart | REMOVED: Optional tamper-proof locking door latch system (order C1716LH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
 | CT-C1717 | C1717 - Chuckwagon Tray Cart | REMOVED: Optional tamper-proof locking door latch hasp system (C1717LH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
-| CT-C1720 | C1720 - Chuckwagon Max Tray Cart | REMOVED: Available options: locking hasp doors (C1720LH) tow & hitch (C1720TH) tow & hitch and locking doors (C1720LHTH)<br>ADDED BULLET: 3-year factory warranty | |
+| CT-C1720 | C1720 - Chuckwagon Max Tray Cart | REMOVED: Available options: locking hasp doors (C1720LH) tow & hitch (C1720TH) tow & hitch and locking doors (C1720LHTH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
 | CT-C1719 | C1719 - Tray Master Delivery Cart | ⚠️ ON HOLD: ADS has no feature list; warranty placement needs a decision. | |
 | CT-DRYING-RACK | Meal Tray Drying Rack | ADDED BULLET: 5-year warranty against workmanship and material defects | |
 | CT-COBRA | Cobra Can - Trash Receptacle (merge 3 pages) | ⚠️ ON HOLD: ANC lists Green/Red/White/Yellow/Black models; ADS sells only Blue (general use) and Gray (FR). Ask before adding. | |
