@@ -1082,3 +1082,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Kept on purpose: 66749 Dimensions (has 29"H), 42RDAB Top bullets, 100 ballast-door bullet (3 doors, sandbags sold separately), Kangaroo Cart "Lid part numbers".
 - Steel Leg: 3096DPS / 3096VPS dropped from the ANC list (ADS does not sell 30x96). 484/7201/7901: hardware rule. 484S "(not included)", 126484S "(sold separately)" kept from ADS. 7300: door-hinge and Master Lock facts kept as bullets.
 - Live check: python3 -I ads/cortech/anc_add/chk.py <CODE>. Order: one page at a time from CT-86484.
+- Steel Leg (Dec 8): Zeemal "do with Anchortex rule" -> 3096DPS bullet + "3072VPS, and 3096VPS" KEPT as on Anchortex (gen.py tw removed). Regenerated: only CT-STEEL-LEG.html + log changed. Set to be given after 7901.

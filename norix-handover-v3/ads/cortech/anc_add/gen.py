@@ -13,7 +13,7 @@ S={
 '96484 ':dict(rm=[9]),'106484':dict(rm=[9]),'116484':dict(rm=[9]),'146484':dict(rm=[8]),
 '6484 -':dict(rm=[7]),'7484 -':dict(rm=[9]),'Structured':dict(rm=[5]),
 'X-Series':dict(rm=[3]),
-'Steel Leg':dict(rm=[6],tw=[('\n<li>\n<strong>3096DPS – 30”×96” Rectangle:</strong> Plain top, Dura-Edge</li>',''),('3072VPS, and 3096VPS','and 3072VPS')]),
+'Steel Leg':dict(rm=[6]),
 '484 -':dict(rm=[4],tw=[(' with hardware of your choice, sold separately',', sold separately. Hardware not included'),
     (' with the optional bolt-down kit and hardware of your choice',' with the optional bolt-down kit. Hardware not included'),
     ('Underside ballast doors for adding sandbags<','Underside ballast doors for adding sandbags; sandbags not included<')]),
