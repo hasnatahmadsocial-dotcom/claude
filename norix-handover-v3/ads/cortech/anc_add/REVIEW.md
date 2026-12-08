@@ -25,7 +25,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-ANCHOR-6R | 48R6DAB - Anchor 6-Seat Round Table | - | ✅ live Dec 8 |
 | CT-ANCHOR-6RECT | 3072ADPB - Anchor 6-Seat Rectangle Table | - | ✅ live Dec 8 |
 | CT-ANCHOR-8RECT | 3096ADPB - Anchor 8-Seat Rectangle Table | - | ✅ live Dec 8 |
-| CT-100 | 100 - Solstice Bed | - | |
+| CT-100 | 100 - Solstice Bed | - | ✅ live Dec 8 |
 | CT-7701 | 7701 - Endurance Wall Mount Bunk | REMOVED: Options and accessories: 7702 - Endurance Wall Bunk Safety Rail 7703 - Endurance Wall Bunk Small Safety Rail 7704 - Endurance Wall Bunk Ladder<br>ADDED BULLET: Lifetime warranty against manufacturing defects | |
 | CT-7501 | 7501 - EZ Bunk Stackable Platform Bed | REMOVED: Colors: 7501 Blue Gray, 7502 Slate Blue | |
 | CT-7602 | 7602 - Endurance Nightstand | REMOVED: Available in your choice of style: 7602 - Night Stand with Plain Top (shown) 7609 - Night Stand with Laminate Top | |
