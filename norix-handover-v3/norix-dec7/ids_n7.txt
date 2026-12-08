@@ -1,0 +1,12 @@
+t.t4dugb733r2g FEN08 - Flux Guest Arm Chair
+t.6pync33qpegf FEN09 - Flux Guest Armless Chair
+t.e42c6mgcmzn1 FEN10 - Flux Lounge Arm Chair
+t.goom6joc53at FEN11 - Flux Lounge Armless Chair
+t.6b0l1cixa3df FEN14 - Flux Rocker
+t.coc1wgics35u FEN20 - Flux Loveseat
+t.cj1wldoy2niw FEN40 - Flux Side Table
+t.shq26pda6r9h FEN151 - Flux Bench
+t.1veou6lwgs7p G10 - Goby Outdoor Lounge Chair
+t.550ak545i32v G20 - Goby Outdoor Love Seat
+t.p8a9a2645m1c G50 - Goby Outdoor Coffee Table
+t.bayavau4b0yx CP10 - Coupe Indoor / Outdoor Lounge Chair
