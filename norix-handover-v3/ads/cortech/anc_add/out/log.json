@@ -1,0 +1,443 @@
+{
+ "86484 - Razorback Stackable Chair": {
+  "code": "CT-86484",
+  "handle": "cortech-86484-razorback-stackable-chair",
+  "id": 6557835657390,
+  "log": []
+ },
+ "96484 - Sabre Lounge Chair": {
+  "code": "CT-96484",
+  "handle": "cortech-96484-sabre-sectional-lounge-chair",
+  "id": 6558196465838,
+  "log": [
+   "REMOVED: Specify with or without ballast access door: 96484 - without ballast door 96484S - with access door"
+  ]
+ },
+ "106484 - Sentinel Arm Chair": {
+  "code": "CT-106484",
+  "handle": "cortech-106484-sentinel-arm-chair",
+  "id": 6558196170926,
+  "log": [
+   "REMOVED: Specify with or without ballast access door: 106484 - without ballast door 106484S - with access door"
+  ]
+ },
+ "116484 - Sentinel Armless Chair": {
+  "code": "CT-116484",
+  "handle": "cortech-116484-sentinel-armless-chair",
+  "id": 6558056546478,
+  "log": [
+   "REMOVED: Specify with or without ballast access door: 116484 - without ballast door 116484S - with access door"
+  ]
+ },
+ "146484 - Radial Rocker": {
+  "code": "CT-146484",
+  "handle": "cortech-146484-radial-rocker-chair",
+  "id": 6558036099246,
+  "log": [
+   "REMOVED: Specify with or without ballast access door: 146484 - without ballast door 146484S - with access door"
+  ]
+ },
+ "6484 - Endurance Crew Armless Chair": {
+  "code": "CT-6484",
+  "handle": "cortech-6484-endurance-armless-crew-chair",
+  "id": 7936205455534,
+  "log": [
+   "REMOVED: Available with optional Bolt Down Kit 6484 - Armless Crew Chair without boltdown kit 6484S - Armless Crew Chair with Access Door 6484KT - Armless Crew Chair with boltdown kit to bolt to the floor"
+  ]
+ },
+ "7484 - Endurance Crew Arm Chair": {
+  "code": "CT-7484",
+  "handle": "cortech-7484-endurance-crew-chair-with-arms",
+  "id": 7936208175278,
+  "log": [
+   "REMOVED: Available models: 7484 - Crew Arm Chair without boltdown kit 7484S - Crew Arm Chair with Access Door 7484KT - Crew Arm Chair with boltdown kit"
+  ]
+ },
+ "136484 - Endurance Bench": {
+  "code": "CT-136484",
+  "handle": "cortech-136484-endurance-bench",
+  "id": 6557800267950,
+  "log": []
+ },
+ "Structured Seating - Beam Seating": {
+  "code": "CT-StructuredSeating",
+  "handle": "cortech-structured-seating-connected-beam-seating",
+  "id": 6558035443886,
+  "log": [
+   "REMOVED: Styles: 10 - 1 seat, no arms 20 - 2 seats, no arms 30 - 3 seats, no arms 40 - 4 seats, no arms 22 - 2 seats, with arms on sides 32 - 3 seats, with arms on sides 42 - 4 seats, with arms on sides 23 - 2 seats, with arms and dividers 34 - 3 seats, with arms and dividers 45 - 4 seats, with arms and dividers"
+  ]
+ },
+ "66750 - Endurance X-Base Square Table": {
+  "code": "CT-66750",
+  "handle": "cortech-66750-endurance-square-top-table-w-x-base",
+  "id": 6557800825006,
+  "log": []
+ },
+ "X-Series - Laminate Table with X-Base": {
+  "code": "CT-XSERIES-XBASE",
+  "handle": "cortech-endurance-x-series-laminate-table-w-xbase",
+  "id": 6558036492462,
+  "log": [
+   "REMOVED: Your choice of models: 36SVPX - 36\"x36\" Square, Vinyl Edge, Plain Top 36SDPX - 36\"x36\" Square, Dura-Edge, Plain Top 36SVGX - 36\"x36\" Square, Vinyl Edge, Game Top 36SDGX - 36\"x36\" Square, Dura-Edge, Game Top 42RVPX - 42\" Round, Vinyl Edge, Plain Top 42RDPX - 42\" Round, Dura-Edge, Plain Top 42SVPX - 42\"x42\" Square, Vinyl Edge, Plain Top 42SDPX - 42\"x42\" Square, Dura-Edge, Plain Top 42SVGX - 42\"x42\" Square, Vinyl Edge, Game Top 42SDGX - 42\"x42\" Square, Dura-Edge, Game Top 48RVPX - 48\" Round, Vinyl Edge, Plain Top 48RDPX - 48\" Round, Dura-Edge, Plain Top 48RVGX - 48\" Round, Vinyl Edge, Game Top 48RDGX - 48\" Round, Dura-Edge, Game Top"
+  ]
+ },
+ "Steel Leg - Endurance Laminate Table": {
+  "code": "CT-STEEL-LEG",
+  "handle": "cortech-endurance-x-series-laminate-table-w-steel-legs",
+  "id": 6558036263086,
+  "log": [
+   "REMOVED: Your choice of models: 36SDPS - 36\" X 36\" Square, Dura-Edge, Plain Top 36SVPS - 36\" X 36\" Square, Vinyl, Plain Top 36SDGS - 36\" X 36\" Square, Dura-Edge, Game Top 36SVGS - 36\" X 36\" Square, Vinyl, Game Top 42SDPS - 42\" x 42\" Square, Dura-Edge, Plain Top 42SVPS - 42\" X 42\" Square, Vinyl, Plain Top 42SDGS - 42\" X 42\" Square, Dura-Edge, Game Top 42SVGS - 42\" X 42\" Square, Vinyl, Game Top 42RDPS - 42\" Round, Dura-Edge, Plain Top 42RVPS - 42\" Round, Vinyl, Plain Top 48RDPS - 48\" Round, Dura-Edge, Plain Top 48RVPS - 48\" Round, Vinyl, Plain Top 48RDGS - 48\" Round, Dura-Edge, Game Top 48RVGS - 48\" Round, Vinyl, Game Top 3072DPS - 30\" x 72\" Rectangle, Dura-Edge, Plain Top 3072VPS - 30\" x 72\" Rectangle, Vinyl, Plain Top",
+   "TEXT FIX: 3096DPS – 30”×96” Rectangle: Plain top, Dura-Edge  ->  (removed)",
+   "TEXT FIX: 3072VPS, and 3096VPS  ->  and 3072VPS"
+  ]
+ },
+ "66749 - Endurance X-Base Round Table": {
+  "code": "CT-66749",
+  "handle": "cortech-66749-endurance-x-base-table-w-round-top",
+  "id": 6557807640750,
+  "log": []
+ },
+ "668S - Endurance Cylinder Base Table": {
+  "code": "CT-668",
+  "handle": "cortech-endurance-42-cylinder-base-table",
+  "id": 7936243761326,
+  "log": []
+ },
+ "670S - Endurance Cascade Base Table": {
+  "code": "CT-670S",
+  "handle": "cortech-670s-endurance-cascade-table-42-round-top",
+  "id": 8644267409582,
+  "log": []
+ },
+ "484 - Endurance Wedge Table": {
+  "code": "CT-484",
+  "handle": "cortech-484-endurance-wedge-table",
+  "id": 8192655425710,
+  "log": [
+   "REMOVED: Available options: Model 484KIT - bolt down kit for floor mounting Model 484S has access door to add ballast (not included)",
+   "TEXT FIX: with hardware of your choice, sold separately  ->  , sold separately. Hardware not included",
+   "TEXT FIX: with the optional bolt-down kit and hardware of your choice  ->  with the optional bolt-down kit. Hardware not included",
+   "TEXT FIX: Underside ballast doors for adding sandbags<  ->  Underside ballast doors for adding sandbags (not included)<"
+  ]
+ },
+ "126484 - Endurance Cube End Table": {
+  "code": "CT-126484",
+  "handle": "cortech-126484-endurance-cube-end-table",
+  "id": 6558035378350,
+  "log": [
+   "REMOVED: Specify with or without access door for adding ballast (sold separately): 126484 - Without access door 126484S - With access door",
+   "TEXT FIX: Underside ballast doors for adding sandbags,  ->  Underside ballast doors for adding sandbags (sold separately),"
+  ]
+ },
+ "42RDAB - Anchor 4-Seat Table": {
+  "code": "CT-ANCHOR-4",
+  "handle": "cortech-anchor-table-4-seat-round-top",
+  "id": 6557800726702,
+  "log": []
+ },
+ "48R6DAB - Anchor 6-Seat Round Table": {
+  "code": "CT-ANCHOR-6R",
+  "handle": "cortech-anchor-table-6-seat-round-top",
+  "id": 6557800661166,
+  "log": []
+ },
+ "3072ADPB - Anchor 6-Seat Rectangle Table": {
+  "code": "CT-ANCHOR-6RECT",
+  "handle": "cortech-anchor-table-6-seat-rectangle-top",
+  "id": 6557800562862,
+  "log": []
+ },
+ "3096ADPB - Anchor 8-Seat Rectangle Table": {
+  "code": "CT-ANCHOR-8RECT",
+  "handle": "cortech-anchor-table-8-seat-rectangle-top",
+  "id": 6557800431790,
+  "log": []
+ },
+ "100 - Solstice Bed": {
+  "code": "CT-100",
+  "handle": "cortech-100-100s3-solstice-behavioral-health-bed",
+  "id": 8644280025262,
+  "log": []
+ },
+ "7701 - Endurance Wall Mount Bunk": {
+  "code": "CT-7701",
+  "handle": "cortech-7701-endurance-wall-mount-bunk",
+  "id": 6557790994606,
+  "log": [
+   "REMOVED: Options and accessories: 7702 - Endurance Wall Bunk Safety Rail 7703 - Endurance Wall Bunk Small Safety Rail 7704 - Endurance Wall Bunk Ladder",
+   "ADDED BULLET: Lifetime warranty against manufacturing defects"
+  ]
+ },
+ "7501 - EZ Bunk Stackable Platform Bed": {
+  "code": "CT-7501",
+  "handle": "cortech-ez-bunk-stackable-platform-bed-sleep-surface",
+  "id": 6557822025902,
+  "log": [
+   "REMOVED: Colors: 7501 Blue Gray, 7502 Slate Blue"
+  ]
+ },
+ "7602 - Endurance Nightstand": {
+  "code": "CT-7602",
+  "handle": "cortech-7602-endurance-night-table",
+  "id": 6557808033966,
+  "log": [
+   "REMOVED: Available in your choice of style: 7602 - Night Stand with Plain Top (shown) 7609 - Night Stand with Laminate Top"
+  ]
+ },
+ "7201 - Endurance Open Storage Chest": {
+  "code": "CT-7201",
+  "handle": "cortech-7201-endurance-open-chest",
+  "id": 6557808296110,
+  "log": [
+   "ADDED BULLET: Ligature resistant design",
+   "TEXT FIX: through concealed pilot holes with hardware of your choice; drill floor holes at least 2” deep; see Cortech instructions  ->  through concealed pilot holes; drill floor holes at least 2” deep; see Cortech instructions. Hardware not included"
+  ]
+ },
+ "7111 - Endurance 4-Shelf Wall Mount Unit": {
+  "code": "CT-7111",
+  "handle": "cortech-7111-endurance-4-shelf-wall-mount",
+  "id": 6557807935662,
+  "log": []
+ },
+ "7614 - Endurance 2-Shelf Wall Mounted Shelf": {
+  "code": "CT-7614",
+  "handle": "cortech-7614-endurance-2-shelf-wall-mounted-shelf",
+  "id": 6557807771822,
+  "log": []
+ },
+ "7600 - Endurance Wall Mount Shelf / Step": {
+  "code": "CT-7600",
+  "handle": "cortech-7600-8600-endurance-all-purpose-wall-mount-shelf-step",
+  "id": 7934221746350,
+  "log": [
+   "REMOVED: Dimensions: 7600 Shelf - 5\"H x 15\"W x 6\"D (shown in pictures) 8600 Shelf 2.0 - 8\"H x 16\"W x 10\"D (not shown)",
+   "ADDED BULLET: Lifetime warranty against manufacturing defects"
+  ]
+ },
+ "7300 - Endurance Locker": {
+  "code": "CT-7300",
+  "handle": "cortech-7300-endurance-locker-lockable-property-storage-unit",
+  "id": 7934224728238,
+  "log": [
+   "REPLACED: Available models: 7300 - Locker with door Flush mounted combination lock with center key override Door hinges with molded plastic interior hinging system. NO METAL HINGES Integrated Master Lock grants predetermined combinations to each individual user for increased privacy; however, keys with the ability to override these combinations can be provided upon request 7200 - Locker without door and lock  ->  Door hinges with molded plastic interior hinging system. NO METAL HINGES | Integrated Master Lock grants predetermined combinations to each individual user for increased privacy; however, keys with the ability to override these combinations can be provided upon request",
+   "ADDED BULLET: Lifetime warranty against manufacturing defects"
+  ]
+ },
+ "7607 - Endurance Floor Mounted Desk": {
+  "code": "CT-7607",
+  "handle": "cortech-7607-endurance-floor-mounted-desk",
+  "id": 6557807870126,
+  "log": [
+   "REMOVED: Specify top surface: 7607 - All Plastic 7608 - Plastic with Laminate Top"
+  ]
+ },
+ "7610 - Endurance ADA Wall Mount Desk": {
+  "code": "CT-7610",
+  "handle": "cortech-7610-endurance-ada-compliant-wall-mounted-desk",
+  "id": 7936236486830,
+  "log": []
+ },
+ "7901 - Endurance Floor Mounted Stool": {
+  "code": "CT-7901",
+  "handle": "cortech-7901-endurance-floor-mounted-stool",
+  "id": 6557808361646,
+  "log": [
+   "TEXT FIX: see Cortech instructions Hardware: Not included; use hardware of your choice  ->  see Cortech instructions. Hardware not included"
+  ]
+ },
+ "Barracuda Box - Property Storage Box": {
+  "code": "CT-BARRACUDA",
+  "handle": "cortech-barracuda-box-inmate-property-storage",
+  "id": 6557806854318,
+  "log": [
+   "REMOVED: Available in 3 sizes: 3825P - Regular - 17.5\" x 23\" x 8.5\" 7268P - Large - 17.5\" x 23\" x 11.5\" 8568P - XLarge - 18\" x 28.25\" x 12.5\""
+  ]
+ },
+ "Barracuda Box Lid": {
+  "code": "CT-BARRACUDA-LID",
+  "handle": "cortech-barracuda-inmate-property-storage-box-lid",
+  "id": 6557835100334,
+  "log": [
+   "REMOVED: Lid available in 2 sizes: 9689P - Universal Lid fits both Regular and Large Barracuda Boxes (1.5 and 2.0 cu. ft.) 8289P - XLarge Lid fits Extra Large Barracuda Boxes (3.0 cu. ft.)"
+  ]
+ },
+ "Master Box - Lockable Property Storage Box": {
+  "code": "CT-MASTERBOX",
+  "handle": "cortech-master-box-lockable-inmate-property-storage",
+  "id": 6557835591854,
+  "log": [
+   "REMOVED: Available in 3 sizes: 3825M - Standard Masterbox,1.5 cu. ft. capacity, 17.5\"x23\"x8.5\" 7268M - Large Masterbox, 2.0 cu. ft. capacity, 17.5\"x23\"x11.5\" 8568M - X-Large Masterbox, 3.0 cu. ft. capacity, 18\"x28.25\"x12.5\""
+  ]
+ },
+ "Master Box Lid": {
+  "code": "CT-MASTERBOX-LID",
+  "handle": "cortech-master-box-lid-inmate-property-storage",
+  "id": 6557806821550,
+  "log": [
+   "REMOVED: Available in 2 sizes: Cortech 9689M lid fits both 3825M Standard size Master Box (1.5 cu. ft.) and 7268M Large Master Box (2.0 cu. ft. capacity). Cortech 8289M lid fits 8568M Extra Large size Master Box (3.0 cu. ft.) .",
+   "ADDED BULLET: 10-year warranty"
+  ]
+ },
+ "2000 - Rock Insulated Food Tray": {
+  "code": "CT-2000",
+  "handle": "cortech-2000-the-rock-insulated-food-tray",
+  "id": 6557825269934,
+  "log": [
+   "REMOVED: Available colors: 2000C Brown, 2000DG Dark Gray, 2000TC Terracotta, and 2000O Orange."
+  ]
+ },
+ "2500 - Rock 2.0 Insulated Food Tray": {
+  "code": "CT-2500",
+  "handle": "cortech-2500-the-rock-2-0-insulated-food-tray",
+  "id": 6557825007790,
+  "log": []
+ },
+ "2000F - Rock Tray with Cor-Flex": {
+  "code": "CT-2000F",
+  "handle": "cortech-the-rock-flexible-insulated-food-tray-with-cor-flex",
+  "id": 7213927071918,
+  "log": [
+   "REMOVED: Colors: 2000CF Brown, 2000DGF Dark Gray, 2000TCF Terracotta, and 2000OF Orange."
+  ]
+ },
+ "2000CL - Rock and Rock 2.0 Tray Lid": {
+  "code": "CT-2000CL",
+  "handle": "cortech-lid-for-rock-and-rock-2-0-food-trays",
+  "id": 6557806690478,
+  "log": [
+   "REMOVED: Available colors: 2000CL Brown, 2000DGL Dark Gray, 2000TCL Terracotta, and 2000OL Orange."
+  ]
+ },
+ "2000CLF - Rock Tray Lid with Cor-Flex": {
+  "code": "CT-2000CLF",
+  "handle": "cortech-flexible-lid-for-rock-trays-with-cor-flex",
+  "id": 7213930447022,
+  "log": [
+   "REMOVED: Available colors: 2000CLF Brown, 2000DGLF Dark Gray, 2000TCLF Terra Cotta, and 2000OLF Orange."
+  ]
+ },
+ "3000 - X-Tray Insulated Food Tray": {
+  "code": "CT-3000",
+  "handle": "cortech-3000-x-tray-insulated-food-tray",
+  "id": 6557825204398,
+  "log": [
+   "REMOVED: Available colors: 3000C Chocolate Brown, 3000DG Dark Grey, 3000TC Terra Cotta, and 3000O Orange.",
+   "ADDED BULLET: 5-year factory warranty"
+  ]
+ },
+ "3000L - X-Tray Food Tray Lid": {
+  "code": "CT-3000L",
+  "handle": "cortech-3000l-x-tray-food-tray-lid",
+  "id": 6557825138862,
+  "log": [
+   "REMOVED: Colors: 3000CL Brown, 3000DGL Dark Gray, 3000TCL Terracotta, 3000OL Orange"
+  ]
+ },
+ "BMX5 - BevMax Beverage Dispenser": {
+  "code": "CT-BMX5",
+  "handle": "cortech-bmx5-bevmax-beverage-dispenser",
+  "id": 6557806657710,
+  "log": [
+   "ADDED BULLET: 3-year factory warranty"
+  ]
+ },
+ "C1716 - Chuckwagon Jr. Tray Cart": {
+  "code": "CT-C1716",
+  "handle": "cortech-c1716-chuckwagon-jr-tray-transport-cart",
+  "id": 6557825368238,
+  "log": [
+   "REMOVED: Optional tamper-proof locking door latch system (order C1716LH)",
+   "ADDED BULLET: 3-year factory warranty"
+  ]
+ },
+ "C1717 - Chuckwagon Tray Cart": {
+  "code": "CT-C1717",
+  "handle": "cortech-c1717-chuckwagon-tray-transport-cart",
+  "id": 6557825466542,
+  "log": [
+   "REMOVED: Optional tamper-proof locking door latch hasp system (C1717LH)",
+   "ADDED BULLET: 3-year factory warranty"
+  ]
+ },
+ "C1720 - Chuckwagon Max Tray Cart": {
+  "code": "CT-C1720",
+  "handle": "cortech-c1720-chuckwagon-max-tray-transport-cart",
+  "id": 6557797843118,
+  "log": [
+   "REMOVED: Available options: locking hasp doors (C1720LH) tow & hitch (C1720TH) tow & hitch and locking doors (C1720LHTH)",
+   "ADDED BULLET: 3-year factory warranty"
+  ]
+ },
+ "C1719 - Tray Master Delivery Cart": {
+  "code": "CT-C1719",
+  "hold": "ADS has no feature list; warranty placement needs a decision."
+ },
+ "Meal Tray Drying Rack": {
+  "code": "CT-DRYING-RACK",
+  "handle": "cortech-meal-tray-drying-rack",
+  "id": 8660220870830,
+  "log": [
+   "ADDED BULLET: 5-year warranty against workmanship and material defects"
+  ]
+ },
+ "Cobra Can - Trash Receptacle (merge 3 pages)": {
+  "code": "CT-COBRA",
+  "hold": "ANC lists Green/Red/White/Yellow/Black models; ADS sells only Blue (general use) and Gray (FR). Ask before adding."
+ },
+ "710 - Cobra Mini Can": {
+  "code": "CT-710",
+  "handle": "cortech-cobra-mini-can-trash-receptacle",
+  "id": 6557797875886,
+  "log": [
+   "REMOVED: Two sizes: 710 - 10 quart 714 - 14 quart",
+   "ADDED BULLET: Lifetime warranty against manufacturing defects"
+  ]
+ },
+ "Kangaroo Cart": {
+  "code": "CT-KANGAROO",
+  "handle": "cortech-kangaroo-cart",
+  "id": 6557835493550,
+  "log": [
+   "REMOVED: Cart part numbers: CC200 Blue Gray Flame Retardant, CC783 Green Flame Retardant, CC680 Blue Flame Retardant, CC280 Gray General Use, CC720 Green General Use, CC620 Blue General Use, CC2 White General Use, CC116 Repro Black Recycled"
+  ]
+ },
+ "Kangaroo Cart Lid": {
+  "code": "CT-KANGAROO-LID",
+  "handle": "cortech-cc200l-lid-for-kangaroo-cart",
+  "id": 6557799481518,
+  "log": [
+   "REMOVED: Specify color and material type: CC200L - Blue Gray - Flame Retardant CC783L - Green - Flame Retardant CC680L - Blue - Flame Retardant CC280L - Gray - General Use CC720L - Green - General Use CC620L - Blue - General Use CC2L - White - General Use CC116L - Repro Black - 100% Recycled material"
+  ]
+ },
+ "HM / HMP - HookMax Wall Hooks (merge 2 pages)": {
+  "code": "CT-HM",
+  "handle": "cortech-hm-ligature-resistant-hookmax-wall-hook",
+  "id": 8644272324782,
+  "log": []
+ },
+ "VM1115 - Ventura Acrylic Mirror": {
+  "code": "CT-VM",
+  "handle": "cortech-ventura-mirror",
+  "id": 6557799645358,
+  "log": [
+   "ADDED BULLET: Lifetime warranty"
+  ]
+ },
+ "TP - Tiger Plates Security Wall Plates": {
+  "code": "CT-TP",
+  "handle": "cortech-tp-tiger-series-security-wall-plates",
+  "id": 6557799317678,
+  "log": [
+   "REMOVED: Types: TPSS Single Switch, TPDR Duplex Receptacle, TPBB Blank, TPGF Ground Fault Interrupter Receptacle, TPDBB Double Blank, TPDD Double Duplex Receptacle, TPDGF Double Ground Fault Interrupter Receptacles, TPDS Duplex Switch",
+   "ADDED BULLET: 10-year factory warranty"
+  ]
+ },
+ "CG - Corner Guards": {
+  "code": "CT-CG",
+  "handle": "cortech-cg-corner-guards",
+  "id": 6557799383214,
+  "log": [
+   "ADDED BULLET: 10-year factory warranty"
+  ]
+ }
+}

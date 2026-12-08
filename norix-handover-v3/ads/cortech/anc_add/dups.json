@@ -1,0 +1,436 @@
+{
+ "96484 - Sabre Lounge Chair": {
+  "codes": [
+   "96484",
+   "96484S"
+  ],
+  "remove": [
+   "Specify with or without ballast access door:\n\n96484 - without ballast door",
+   "96484S - with access door"
+  ]
+ },
+ "106484 - Sentinel Arm Chair": {
+  "codes": [
+   "106484",
+   "106484S"
+  ],
+  "remove": [
+   "Specify with or without ballast access door:\n\n106484 - without ballast door",
+   "106484S - with access door"
+  ]
+ },
+ "116484 - Sentinel Armless Chair": {
+  "codes": [
+   "116484",
+   "116484S"
+  ],
+  "remove": [
+   "Specify with or without ballast access door:\n\n116484 - without ballast door",
+   "116484S - with access door"
+  ]
+ },
+ "146484 - Radial Rocker": {
+  "codes": [
+   "146484",
+   "146484S"
+  ],
+  "remove": [
+   "Specify with or without ballast access door:\n\n146484 - without ballast door",
+   "146484S - with access door"
+  ]
+ },
+ "6484 - Endurance Crew Armless Chair": {
+  "codes": [
+   "6484",
+   "6484KT",
+   "6484S"
+  ],
+  "remove": [
+   "6484 - Armless Crew Chair without boltdown kit",
+   "6484S - Armless Crew Chair with Access Door",
+   "6484KT - Armless Crew Chair with boltdown kit to bolt to the floor"
+  ]
+ },
+ "7484 - Endurance Crew Arm Chair": {
+  "codes": [
+   "7484",
+   "7484KT",
+   "7484S"
+  ],
+  "remove": [
+   "Available models:",
+   "7484 - Crew Arm Chair without boltdown kit",
+   "7484S - Crew Arm Chair with Access Door",
+   "7484KT - Crew Arm Chair with boltdown kit"
+  ]
+ },
+ "Structured Seating - Beam Seating": {
+  "codes": [
+   "10",
+   "20",
+   "22",
+   "23",
+   "30",
+   "32",
+   "34",
+   "40",
+   "42",
+   "45"
+  ],
+  "remove": [
+   "Styles:",
+   "10 - 1 seat, no arms",
+   "20 - 2 seats, no arms",
+   "30 - 3 seats, no arms",
+   "40 - 4 seats, no arms",
+   "22 - 2 seats, with arms on sides",
+   "32 - 3 seats, with arms on sides",
+   "42 - 4 seats, with arms on sides",
+   "23 - 2 seats, with arms and dividers",
+   "34 - 3 seats, with arms and dividers",
+   "45 - 4 seats, with arms and dividers"
+  ]
+ },
+ "X-Series - Laminate Table with X-Base": {
+  "codes": [
+   "42RDPX"
+  ],
+  "remove": [
+   "42RDPX - 42\" Round, Dura-Edge, Plain Top"
+  ]
+ },
+ "Steel Leg - Endurance Laminate Table": {
+  "codes": [
+   "3072DPS",
+   "3096DPS",
+   "42RDPS"
+  ],
+  "remove": [
+   "42RDPS - 42\" Round, Dura-Edge, Plain Top",
+   "3072DPS - 30\" x 72\" Rectangle, Dura-Edge, Plain Top"
+  ]
+ },
+ "66749 - Endurance X-Base Round Table": {
+  "codes": [
+   "66749",
+   "66749GT",
+   "66751",
+   "66751GT"
+  ],
+  "remove": [
+   "Dimensions:",
+   "66749 - 29\"H x 42\"W x 42\"D",
+   "66751 - 29\"H x 48\"W x 48\"D"
+  ]
+ },
+ "484 - Endurance Wedge Table": {
+  "codes": [
+   "484",
+   "484KIT",
+   "484S"
+  ],
+  "remove": [
+   "Available options:",
+   "Model 484KIT - bolt down kit for floor mounting",
+   "Model 484S has access door to add ballast (not included)"
+  ]
+ },
+ "126484 - Endurance Cube End Table": {
+  "codes": [
+   "126484",
+   "126484S"
+  ],
+  "remove": [
+   "Specify with or without access door for adding ballast (sold separately):\n\n126484 - Without access door",
+   "126484S - With access door"
+  ]
+ },
+ "42RDAB - Anchor 4-Seat Table": {
+  "codes": [
+   "42RDAB",
+   "42SDAB"
+  ],
+  "remove": [
+   "Top:",
+   "Round top - 42\" diameter (also available in 42\" square top 42SDAB)"
+  ]
+ },
+ "100 - Solstice Bed": {
+  "codes": [
+   "100",
+   "100S3"
+  ],
+  "remove": [
+   "Optional underside ballast doors (3 doors) for adding weight with sandbags (sandbags sold separately; do not use loose sand) - order model 100S3"
+  ]
+ },
+ "7701 - Endurance Wall Mount Bunk": {
+  "codes": [
+   "7701",
+   "7702",
+   "7703",
+   "7704"
+  ],
+  "remove": [
+   "Options and accessories:\n\n7702 - Endurance Wall Bunk Safety Rail",
+   "7703 - Endurance Wall Bunk Small Safety Rail",
+   "7704 - Endurance Wall Bunk Ladder"
+  ]
+ },
+ "7501 - EZ Bunk Stackable Platform Bed": {
+  "codes": [
+   "7501",
+   "7502"
+  ],
+  "remove": [
+   "Colors: 7501 Blue Gray, 7502 Slate Blue"
+  ]
+ },
+ "7602 - Endurance Nightstand": {
+  "codes": [
+   "7602",
+   "7609"
+  ],
+  "remove": [
+   "Available in your choice of style:",
+   "7602 - Night Stand with Plain Top (shown)",
+   "7609 - Night Stand with Laminate Top"
+  ]
+ },
+ "7600 - Endurance Wall Mount Shelf / Step": {
+  "codes": [
+   "7600",
+   "8600"
+  ],
+  "remove": [
+   "Dimensions:",
+   "7600 Shelf - 5\"H x 15\"W x 6\"D (shown in pictures)",
+   "8600 Shelf 2.0 - 8\"H x 16\"W x 10\"D (not shown)"
+  ]
+ },
+ "7300 - Endurance Locker": {
+  "codes": [
+   "7200",
+   "7300"
+  ],
+  "remove": [
+   "Available models:\n\n7300 - Locker with door\n\nFlush mounted combination lock with center key override",
+   "7200 - Locker without door and lock"
+  ]
+ },
+ "7607 - Endurance Floor Mounted Desk": {
+  "codes": [
+   "7607",
+   "7608"
+  ],
+  "remove": [
+   "Specify top surface:",
+   "7607 - All Plastic",
+   "7608 - Plastic with Laminate Top"
+  ]
+ },
+ "Barracuda Box - Property Storage Box": {
+  "codes": [
+   "3825P",
+   "7268P",
+   "8568P"
+  ],
+  "remove": [
+   "Available in 3 sizes:\n\n3825P - Regular - 17.5\" x 23\" x 8.5\"",
+   "7268P - Large - 17.5\" x 23\" x 11.5\"",
+   "8568P -  XLarge - 18\" x 28.25\" x 12.5\""
+  ]
+ },
+ "Barracuda Box Lid": {
+  "codes": [
+   "8289P",
+   "9689P"
+  ],
+  "remove": [
+   "Lid available in 2 sizes:\n\n9689P - Universal Lid fits both Regular and Large Barracuda Boxes (1.5 and 2.0 cu. ft.)",
+   "8289P - XLarge Lid fits Extra Large Barracuda Boxes (3.0 cu. ft.)"
+  ]
+ },
+ "Master Box - Lockable Property Storage Box": {
+  "codes": [
+   "3825M",
+   "7268M",
+   "8568M"
+  ],
+  "remove": [
+   "Available in 3 sizes:",
+   "3825M - Standard Masterbox,1.5 cu. ft. capacity, 17.5\"x23\"x8.5\"",
+   "7268M - Large Masterbox, 2.0 cu. ft. capacity, 17.5\"x23\"x11.5\"",
+   "8568M - X-Large Masterbox, 3.0 cu. ft. capacity, 18\"x28.25\"x12.5\""
+  ]
+ },
+ "Master Box Lid": {
+  "codes": [
+   "8289M",
+   "9689M"
+  ],
+  "remove": [
+   "Available in 2 sizes:\n\nCortech 9689M lid fits both 3825M Standard size Master Box (1.5 cu. ft.) and 7268M Large Master Box (2.0 cu. ft. capacity).",
+   "Cortech 8289M lid fits 8568M Extra Large size Master Box (3.0 cu. ft.) ."
+  ]
+ },
+ "2000 - Rock Insulated Food Tray": {
+  "codes": [
+   "2000C",
+   "2000DG",
+   "2000O",
+   "2000TC"
+  ],
+  "remove": [
+   "Available colors: 2000C Brown, 2000DG Dark Gray, 2000TC Terracotta, and 2000O Orange."
+  ]
+ },
+ "2000F - Rock Tray with Cor-Flex": {
+  "codes": [
+   "2000CF",
+   "2000DGF",
+   "2000OF",
+   "2000TCF"
+  ],
+  "remove": [
+   "Colors: 2000CF Brown, 2000DGF Dark Gray, 2000TCF Terracotta, and 2000OF Orange."
+  ]
+ },
+ "2000CL - Rock and Rock 2.0 Tray Lid": {
+  "codes": [
+   "2000CL",
+   "2000DGL",
+   "2000OL",
+   "2000TCL"
+  ],
+  "remove": [
+   "Available colors: 2000CL Brown, 2000DGL Dark Gray, 2000TCL Terracotta, and 2000OL Orange."
+  ]
+ },
+ "2000CLF - Rock Tray Lid with Cor-Flex": {
+  "codes": [
+   "2000CLF",
+   "2000DGLF",
+   "2000OLF",
+   "2000TCLF"
+  ],
+  "remove": [
+   "Available colors: 2000CLF Brown, 2000DGLF Dark Gray, 2000TCLF Terra Cotta, and 2000OLF Orange."
+  ]
+ },
+ "3000 - X-Tray Insulated Food Tray": {
+  "codes": [
+   "3000C",
+   "3000DG",
+   "3000O",
+   "3000TC"
+  ],
+  "remove": [
+   "Available colors: 3000C Chocolate Brown, 3000DG Dark Grey, 3000TC Terra Cotta, and 3000O Orange."
+  ]
+ },
+ "3000L - X-Tray Food Tray Lid": {
+  "codes": [
+   "3000CL",
+   "3000DGL",
+   "3000OL",
+   "3000TCL"
+  ],
+  "remove": [
+   "Colors: 3000CL Brown, 3000DGL Dark Gray, 3000TCL Terracotta, 3000OL Orange"
+  ]
+ },
+ "C1716 - Chuckwagon Jr. Tray Cart": {
+  "codes": [
+   "C1716",
+   "C1716LH"
+  ],
+  "remove": [
+   "Optional tamper-proof locking door latch system (order C1716LH)"
+  ]
+ },
+ "C1717 - Chuckwagon Tray Cart": {
+  "codes": [
+   "C1717",
+   "C1717LH"
+  ],
+  "remove": [
+   "Optional tamper-proof locking door latch hasp system (C1717LH)"
+  ]
+ },
+ "C1720 - Chuckwagon Max Tray Cart": {
+  "codes": [
+   "C1720",
+   "C1720LH",
+   "C1720LHTH",
+   "C1720TH"
+  ],
+  "remove": [
+   "Available options:",
+   "locking hasp doors (C1720LH)",
+   "tow & hitch (C1720TH)",
+   "tow & hitch and locking doors (C1720LHTH)"
+  ]
+ },
+ "710 - Cobra Mini Can": {
+  "codes": [
+   "710",
+   "714"
+  ],
+  "remove": [
+   "Two sizes:",
+   "710 - 10 quart",
+   "714 - 14 quart"
+  ]
+ },
+ "Kangaroo Cart": {
+  "codes": [
+   "CC116",
+   "CC200",
+   "CC280",
+   "CC620",
+   "CC680",
+   "CC720",
+   "CC783"
+  ],
+  "remove": [
+   "Cart part numbers: CC200 Blue Gray Flame Retardant, CC783 Green Flame Retardant, CC680 Blue Flame Retardant, CC280 Gray General Use, CC720 Green General Use, CC620 Blue General Use, CC2 White General Use, CC116 Repro Black Recycled"
+  ]
+ },
+ "Kangaroo Cart Lid": {
+  "codes": [
+   "CC116L",
+   "CC200L",
+   "CC280L",
+   "CC620L",
+   "CC680L",
+   "CC720L",
+   "CC783L"
+  ],
+  "remove": [
+   "Specify color and material type:",
+   "CC200L - Blue Gray - Flame Retardant",
+   "CC783L - Green - Flame Retardant",
+   "CC680L - Blue - Flame Retardant",
+   "CC280L - Gray - General Use",
+   "CC720L - Green - General Use",
+   "CC620L - Blue - General Use",
+   "CC116L - Repro Black - 100% Recycled material"
+  ]
+ },
+ "TP - Tiger Plates Security Wall Plates": {
+  "codes": [
+   "TPBB",
+   "TPDBB",
+   "TPDD",
+   "TPDGF",
+   "TPDR",
+   "TPDS",
+   "TPGF",
+   "TPSS"
+  ],
+  "remove": [
+   "Types: TPSS Single Switch, TPDR Duplex Receptacle, TPBB Blank, TPGF Ground Fault Interrupter Receptacle, TPDBB Double Blank, TPDD Double Duplex Receptacle, TPDGF Double Ground Fault Interrupter Receptacles, TPDS Duplex Switch"
+  ]
+ }
+}
