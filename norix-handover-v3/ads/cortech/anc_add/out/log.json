@@ -336,6 +336,7 @@
   "handle": "cortech-bmx5-bevmax-beverage-dispenser",
   "id": 6557806657710,
   "log": [
+   "REMOVED: Available colors: BMX5BN Brown, BMX5GY Gray, BMX5BK Black, BMX5GT Granite, and BMX5OR Orange.",
    "ADDED BULLET: 3-year factory warranty"
   ]
  },
@@ -411,13 +412,16 @@
   "code": "CT-HM",
   "handle": "cortech-hm-ligature-resistant-hookmax-wall-hook",
   "id": 8644272324782,
-  "log": []
+  "log": [
+   "REMOVED: Available in White, Gray, Black, Beige, or Magenta"
+  ]
  },
  "VM1115 - Ventura Acrylic Mirror": {
   "code": "CT-VM",
   "handle": "cortech-ventura-mirror",
   "id": 6557799645358,
   "log": [
+   "REMOVED: Available sizes: 11\"x 15\", 15\"x 20\", and 18\"x 24\"",
    "ADDED BULLET: Lifetime warranty"
   ]
  },

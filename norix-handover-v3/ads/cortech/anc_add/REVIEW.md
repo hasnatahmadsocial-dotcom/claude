@@ -48,7 +48,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-2000CLF | 2000CLF - Rock Tray Lid with Cor-Flex | REMOVED: Available colors: 2000CLF Brown, 2000DGLF Dark Gray, 2000TCLF Terra Cotta, and 2000OLF Orange. | ✅ live Dec 8 |
 | CT-3000 | 3000 - X-Tray Insulated Food Tray | REMOVED: Available colors: 3000C Chocolate Brown, 3000DG Dark Grey, 3000TC Terra Cotta, and 3000O Orange.<br>ADDED BULLET: 5-year factory warranty | ✅ live Dec 8 |
 | CT-3000L | 3000L - X-Tray Food Tray Lid | REMOVED: Colors: 3000CL Brown, 3000DGL Dark Gray, 3000TCL Terracotta, 3000OL Orange | ✅ live Dec 8 |
-| CT-BMX5 | BMX5 - BevMax Beverage Dispenser | ADDED BULLET: 3-year factory warranty | |
+| CT-BMX5 | BMX5 - BevMax Beverage Dispenser | REMOVED: Available colors: BMX5BN Brown, BMX5GY Gray, BMX5BK Black, BMX5GT Granite, and BMX5OR Orange.<br>ADDED BULLET: 3-year factory warranty | |
 | CT-C1716 | C1716 - Chuckwagon Jr. Tray Cart | REMOVED: Optional tamper-proof locking door latch system (order C1716LH)<br>ADDED BULLET: 3-year factory warranty | |
 | CT-C1717 | C1717 - Chuckwagon Tray Cart | REMOVED: Optional tamper-proof locking door latch hasp system (C1717LH)<br>ADDED BULLET: 3-year factory warranty | |
 | CT-C1720 | C1720 - Chuckwagon Max Tray Cart | REMOVED: Available options: locking hasp doors (C1720LH) tow & hitch (C1720TH) tow & hitch and locking doors (C1720LHTH)<br>ADDED BULLET: 3-year factory warranty | |
@@ -58,7 +58,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-710 | 710 - Cobra Mini Can | REMOVED: Two sizes: 710 - 10 quart 714 - 14 quart<br>ADDED BULLET: Lifetime warranty against manufacturing defects | |
 | CT-KANGAROO | Kangaroo Cart | REMOVED: Cart part numbers: CC200 Blue Gray Flame Retardant, CC783 Green Flame Retardant, CC680 Blue Flame Retardant, CC280 Gray General Use, CC720 Green General Use, CC620 Blue General Use, CC2 White General Use, CC116 Repro Black Recycled | |
 | CT-KANGAROO-LID | Kangaroo Cart Lid | REMOVED: Specify color and material type: CC200L - Blue Gray - Flame Retardant CC783L - Green - Flame Retardant CC680L - Blue - Flame Retardant CC280L - Gray - General Use CC720L - Green - General Use CC620L - Blue - General Use CC2L - White - General Use CC116L - Repro Black - 100% Recycled material | |
-| CT-HM | HM / HMP - HookMax Wall Hooks (merge 2 pages) | - | |
-| CT-VM | VM1115 - Ventura Acrylic Mirror | ADDED BULLET: Lifetime warranty | |
+| CT-HM | HM / HMP - HookMax Wall Hooks (merge 2 pages) | REMOVED: Available in White, Gray, Black, Beige, or Magenta | |
+| CT-VM | VM1115 - Ventura Acrylic Mirror | REMOVED: Available sizes: 11"x 15", 15"x 20", and 18"x 24"<br>ADDED BULLET: Lifetime warranty | |
 | CT-TP | TP - Tiger Plates Security Wall Plates | REMOVED: Types: TPSS Single Switch, TPDR Duplex Receptacle, TPBB Blank, TPGF Ground Fault Interrupter Receptacle, TPDBB Double Blank, TPDD Double Duplex Receptacle, TPDGF Double Ground Fault Interrupter Receptacles, TPDS Duplex Switch<br>ADDED BULLET: 10-year factory warranty | |
 | CT-CG | CG - Corner Guards | ADDED BULLET: 10-year factory warranty | |
