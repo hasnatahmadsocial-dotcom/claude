@@ -55,7 +55,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-C1719 | C1719 - Tray Master Delivery Cart | ⚠️ ON HOLD: ADS has no feature list; warranty placement needs a decision. | |
 | CT-DRYING-RACK | Meal Tray Drying Rack | ADDED BULLET: 5-year warranty against workmanship and material defects | ✅ live Dec 8 |
 | CT-COBRA | Cobra Can - Trash Receptacle (merge 3 pages) | ⚠️ ON HOLD: ANC lists Green/Red/White/Yellow/Black models; ADS sells only Blue (general use) and Gray (FR). Ask before adding. | |
-| CT-710 | 710 - Cobra Mini Can | REMOVED: Two sizes: 710 - 10 quart 714 - 14 quart<br>ADDED BULLET: Lifetime warranty against manufacturing defects | |
+| CT-710 | 710 - Cobra Mini Can | REMOVED: Two sizes: 710 - 10 quart 714 - 14 quart<br>ADDED BULLET: Lifetime warranty against manufacturing defects | ✅ live Dec 8 |
 | CT-KANGAROO | Kangaroo Cart | REMOVED: Cart part numbers: CC200 Blue Gray Flame Retardant, CC783 Green Flame Retardant, CC680 Blue Flame Retardant, CC280 Gray General Use, CC720 Green General Use, CC620 Blue General Use, CC2 White General Use, CC116 Repro Black Recycled | |
 | CT-KANGAROO-LID | Kangaroo Cart Lid | REMOVED: Specify color and material type: CC200L - Blue Gray - Flame Retardant CC783L - Green - Flame Retardant CC680L - Blue - Flame Retardant CC280L - Gray - General Use CC720L - Green - General Use CC620L - Blue - General Use CC2L - White - General Use CC116L - Repro Black - 100% Recycled material | |
 | CT-HM | HM / HMP - HookMax Wall Hooks (merge 2 pages) | REMOVED: Available in White, Gray, Black, Beige, or Magenta | |
