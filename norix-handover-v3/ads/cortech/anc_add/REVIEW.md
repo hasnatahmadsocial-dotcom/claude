@@ -43,7 +43,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-MASTERBOX-LID | Master Box Lid | REMOVED: Available in 2 sizes: Cortech 9689M lid fits both 3825M Standard size Master Box (1.5 cu. ft.) and 7268M Large Master Box (2.0 cu. ft. capacity). Cortech 8289M lid fits 8568M Extra Large size Master Box (3.0 cu. ft.) .<br>ADDED BULLET: 10-year warranty | ✅ live Dec 8 |
 | CT-2000 | 2000 - Rock Insulated Food Tray | REMOVED: Available colors: 2000C Brown, 2000DG Dark Gray, 2000TC Terracotta, and 2000O Orange. | ✅ live Dec 8 |
 | CT-2500 | 2500 - Rock 2.0 Insulated Food Tray | - | ✅ live Dec 8 |
-| CT-2000F | 2000F - Rock Tray with Cor-Flex | REMOVED: Colors: 2000CF Brown, 2000DGF Dark Gray, 2000TCF Terracotta, and 2000OF Orange. | |
+| CT-2000F | 2000F - Rock Tray with Cor-Flex | REMOVED: Colors: 2000CF Brown, 2000DGF Dark Gray, 2000TCF Terracotta, and 2000OF Orange. | ✅ live Dec 8 |
 | CT-2000CL | 2000CL - Rock and Rock 2.0 Tray Lid | REMOVED: Available colors: 2000CL Brown, 2000DGL Dark Gray, 2000TCL Terracotta, and 2000OL Orange. | |
 | CT-2000CLF | 2000CLF - Rock Tray Lid with Cor-Flex | REMOVED: Available colors: 2000CLF Brown, 2000DGLF Dark Gray, 2000TCLF Terra Cotta, and 2000OLF Orange. | |
 | CT-3000 | 3000 - X-Tray Insulated Food Tray | REMOVED: Available colors: 3000C Chocolate Brown, 3000DG Dark Grey, 3000TC Terra Cotta, and 3000O Orange.<br>ADDED BULLET: 5-year factory warranty | |
