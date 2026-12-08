@@ -52,7 +52,7 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-C1716 | C1716 - Chuckwagon Jr. Tray Cart | REMOVED: Optional tamper-proof locking door latch system (order C1716LH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
 | CT-C1717 | C1717 - Chuckwagon Tray Cart | REMOVED: Optional tamper-proof locking door latch hasp system (C1717LH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
 | CT-C1720 | C1720 - Chuckwagon Max Tray Cart | REMOVED: Available options: locking hasp doors (C1720LH) tow & hitch (C1720TH) tow & hitch and locking doors (C1720LHTH)<br>ADDED BULLET: 3-year factory warranty | ✅ live Dec 8 |
-| CT-C1719 | C1719 - Tray Master Delivery Cart | NEW LIST (Zeemal Dec 8: as in ANC): 3-year factory warranty | |
+| CT-C1719 | C1719 - Tray Master Delivery Cart | NEW LIST (Zeemal Dec 8: as in ANC): 3-year factory warranty | ✅ live Dec 8 |
 | CT-DRYING-RACK | Meal Tray Drying Rack | ADDED BULLET: 5-year warranty against workmanship and material defects | ✅ live Dec 8 |
 | CT-COBRA | Cobra Can - Trash Receptacle (merge 3 pages) | Full ANC color list copied (Zeemal Dec 8: as in ANC)<br>REPLACED: Optional Cobra Can dolly, sold separately: DCC for 20-30 gallon cans, DCCL for 35-55 gallon cans -> Optional Cobra Can dolly, sold separately<br>ADDED BULLET: 10-year factory warranty | ✅ live Dec 8 |
 | CT-710 | 710 - Cobra Mini Can | REMOVED: Two sizes: 710 - 10 quart 714 - 14 quart<br>ADDED BULLET: Lifetime warranty against manufacturing defects | ✅ live Dec 8 |

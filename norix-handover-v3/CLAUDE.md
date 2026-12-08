@@ -1084,3 +1084,9 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Live check: python3 -I ads/cortech/anc_add/chk.py <CODE>. Order: one page at a time from CT-86484.
 - Steel Leg (Dec 8): Zeemal "do with Anchortex rule" -> 3096DPS bullet + "3072VPS, and 3096VPS" KEPT as on Anchortex (gen.py tw removed). Regenerated: only CT-STEEL-LEG.html + log changed. Set to be given after 7901.
 - Dec 8: found 3 missed duplicate bullets on pages not yet pushed -> gen.py now removes BMX5 "Available colors…" (rm 12), HM "Available in White…" (rm 4, new key 'HM / HMP'), VM "Available sizes…" (rm 7). Regenerated: only those 3 files changed. Kept on purpose: Kangaroo "Lid part numbers", C1720 "Available with locking hasp…", CG FR/General Use line, Endurance generic Colors lines.
+
+## ADS Cortech item 4 (option 2) DONE Dec 8, 2026
+- Every ADS Cortech page that lacked the ANC "Available Models and Options" / "Installation and Options" sections now has them (ads/cortech/anc_add/REVIEW.md, all rows ✅ live Dec 8; skipped on purpose: Sync 270/272/274/276, 101, 7603).
+- Last 5 Dec 8: VM, TP, CG, then the 2 holds, which Zeemal said to "copy as is as in ANC": Cobra Can (full ANC color list incl. Green/Red/White/Yellow/Black although ADS sells only Blue + Gray; dolly bullet shortened to ANC's "Optional Cobra Can dolly, sold separately"; + 10-year warranty) and C1719 (new 1-bullet list "3-year factory warranty" after the intro, as ANC has warranty in its list above Models).
+- ADS Cobra handle = cortech-cobra-can-trash-receptacle (saved file name used the old FG handle; gen.py now reads the real handle). ADS CG: all 92 variants share SKU ADS-C601647-01 (pre-existing, not changed; tell Andrew).
+- Still unanswered offers: Steel Leg size bullet add 30x96?; ANC hardware-rule fixes on 484, 7201, 7603, 7901.
