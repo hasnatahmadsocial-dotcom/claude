@@ -61,4 +61,4 @@ Each page gets the Anchortex "Available Models and Options" and "Installation an
 | CT-HM | HM / HMP - HookMax Wall Hooks (merge 2 pages) | REMOVED: Available in White, Gray, Black, Beige, or Magenta | ✅ live Dec 8 |
 | CT-VM | VM1115 - Ventura Acrylic Mirror | REMOVED: Available sizes: 11"x 15", 15"x 20", and 18"x 24"<br>ADDED BULLET: Lifetime warranty | ✅ live Dec 8 |
 | CT-TP | TP - Tiger Plates Security Wall Plates | REMOVED: Types: TPSS Single Switch, TPDR Duplex Receptacle, TPBB Blank, TPGF Ground Fault Interrupter Receptacle, TPDBB Double Blank, TPDD Double Duplex Receptacle, TPDGF Double Ground Fault Interrupter Receptacles, TPDS Duplex Switch<br>ADDED BULLET: 10-year factory warranty | ✅ live Dec 8 |
-| CT-CG | CG - Corner Guards | ADDED BULLET: 10-year factory warranty | |
+| CT-CG | CG - Corner Guards | ADDED BULLET: 10-year factory warranty | ✅ live Dec 8 |
