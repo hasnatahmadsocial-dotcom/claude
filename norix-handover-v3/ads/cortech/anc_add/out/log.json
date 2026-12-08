@@ -86,7 +86,8 @@
   "handle": "cortech-endurance-x-series-laminate-table-w-steel-legs",
   "id": 6558036263086,
   "log": [
-   "REMOVED: Your choice of models: 36SDPS - 36\" X 36\" Square, Dura-Edge, Plain Top 36SVPS - 36\" X 36\" Square, Vinyl, Plain Top 36SDGS - 36\" X 36\" Square, Dura-Edge, Game Top 36SVGS - 36\" X 36\" Square, Vinyl, Game Top 42SDPS - 42\" x 42\" Square, Dura-Edge, Plain Top 42SVPS - 42\" X 42\" Square, Vinyl, Plain Top 42SDGS - 42\" X 42\" Square, Dura-Edge, Game Top 42SVGS - 42\" X 42\" Square, Vinyl, Game Top 42RDPS - 42\" Round, Dura-Edge, Plain Top 42RVPS - 42\" Round, Vinyl, Plain Top 48RDPS - 48\" Round, Dura-Edge, Plain Top 48RVPS - 48\" Round, Vinyl, Plain Top 48RDGS - 48\" Round, Dura-Edge, Game Top 48RVGS - 48\" Round, Vinyl, Game Top 3072DPS - 30\" x 72\" Rectangle, Dura-Edge, Plain Top 3072VPS - 30\" x 72\" Rectangle, Vinyl, Plain Top"
+   "REMOVED: Your choice of models: 36SDPS - 36\" X 36\" Square, Dura-Edge, Plain Top 36SVPS - 36\" X 36\" Square, Vinyl, Plain Top 36SDGS - 36\" X 36\" Square, Dura-Edge, Game Top 36SVGS - 36\" X 36\" Square, Vinyl, Game Top 42SDPS - 42\" x 42\" Square, Dura-Edge, Plain Top 42SVPS - 42\" X 42\" Square, Vinyl, Plain Top 42SDGS - 42\" X 42\" Square, Dura-Edge, Game Top 42SVGS - 42\" X 42\" Square, Vinyl, Game Top 42RDPS - 42\" Round, Dura-Edge, Plain Top 42RVPS - 42\" Round, Vinyl, Plain Top 48RDPS - 48\" Round, Dura-Edge, Plain Top 48RVPS - 48\" Round, Vinyl, Plain Top 48RDGS - 48\" Round, Dura-Edge, Game Top 48RVGS - 48\" Round, Vinyl, Game Top 3072DPS - 30\" x 72\" Rectangle, Dura-Edge, Plain Top 3072VPS - 30\" x 72\" Rectangle, Vinyl, Plain Top",
+   "TEXT FIX: 30\" x 72\" rectangle  ->  30\" x 72\" or 30\" x 96\" rectangle"
   ]
  },
  "66749 - Endurance X-Base Round Table": {

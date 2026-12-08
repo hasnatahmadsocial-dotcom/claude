@@ -13,7 +13,7 @@ S={
 '96484 ':dict(rm=[9]),'106484':dict(rm=[9]),'116484':dict(rm=[9]),'146484':dict(rm=[8]),
 '6484 -':dict(rm=[7]),'7484 -':dict(rm=[9]),'Structured':dict(rm=[5]),
 'X-Series':dict(rm=[3]),
-'Steel Leg':dict(rm=[6]),
+'Steel Leg':dict(rm=[6],ftw=[('30" x 72" rectangle</li>','30" x 72" or 30" x 96" rectangle</li>')]),  # Dec 8 Zeemal: add 30x96 as ANC
 '484 -':dict(rm=[4],tw=[(' with hardware of your choice, sold separately',', sold separately. Hardware not included'),
     (' with the optional bolt-down kit and hardware of your choice',' with the optional bolt-down kit. Hardware not included'),
     ('Underside ballast doors for adding sandbags<','Underside ballast doors for adding sandbags; sandbags not included<')]),
@@ -75,6 +75,8 @@ def build(r):
             ul=ul[:-5].rstrip('\n')+'\n'+''.join('<li>%s</li>\n'%x for x in sp['add'])+'</ul>'
             log+=['ADDED BULLET: '+x for x in sp['add']]
         b=b[:f[0]]+ul+b[f[1]:]
+    for o,n in sp.get('ftw',[]):
+        assert b.count(o)==1,(r['tab'],o); b=b.replace(o,n); log.append('TEXT FIX: '+T(o)+'  ->  '+T(n))
     blk=anc_block(c)
     if sp.get('newul'):
         assert not f,r['tab']
