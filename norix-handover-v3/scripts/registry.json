@@ -1462,5 +1462,13 @@
   "seo_title": "Norix Flux Heavy Duty Rocking Chair - FEN14 at Anchortex",
   "seo_desc": "Norix Flux Rocker is a one-piece molded heavy duty rocking chair for behavioral health, with a gentle rocking motion and a ligature resistant design, tested to 750 lbs. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-flux-rocker-fen14.after-dec10.json"
+ },
+ {
+  "handle": "norix-flux-loveseat-fen20",
+  "html": "shopify-html/FEN20.html",
+  "subtitle": "Two-Seat One-Piece Molded Loveseat with a Ballast Port and a Ligature Resistant Design, for Indoor and Outdoor Use",
+  "seo_title": "Norix Flux Behavioral Health Loveseat - FEN20 at Anchortex",
+  "seo_desc": "Norix Flux Loveseat is a one-piece molded behavioral health loveseat for two, with a ligature resistant design and a ballast port, for indoor and outdoor lounges. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-flux-loveseat-fen20.after-dec10.json"
  }
 ]
