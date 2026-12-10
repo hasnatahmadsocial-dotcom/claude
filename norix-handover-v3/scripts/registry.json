@@ -1478,5 +1478,13 @@
   "seo_title": "Norix Flux Behavioral Health Side Table - FEN40 at Anchortex",
   "seo_desc": "Norix Flux Side Table is a one-piece molded behavioral health side table with a ligature resistant design and a ballast port, to pair with Flux seating indoors or out. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-flux-side-table-fen40.after-dec10.json"
+ },
+ {
+  "handle": "norix-flux-bench-fen151",
+  "html": "shopify-html/FEN151.html",
+  "subtitle": "48” Backless One-Piece Molded Bench with a Ballast Port and a Ligature Resistant Design, for Indoor and Outdoor Use",
+  "seo_title": "Norix Flux Behavioral Health Bench - FEN151 at Anchortex",
+  "seo_desc": "Norix Flux Bench is a 48” backless, one-piece molded behavioral health bench with a ligature resistant design and a ballast port, for indoor and outdoor use. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-flux-bench-fen151.after-dec10.json"
  }
 ]
