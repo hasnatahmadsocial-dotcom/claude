@@ -1454,5 +1454,13 @@
   "seo_title": "Norix Flux Armless Behavioral Health Seating - FEN11 at Anchortex",
   "seo_desc": "Norix Flux Lounge Armless Chair is one-piece molded behavioral health seating with a ligature resistant design and a ballast port, for indoor and outdoor lounges. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-flux-lounge-armless-chair-fen11.after-dec10.json"
+ },
+ {
+  "handle": "norix-flux-rocker-fen14",
+  "html": "shopify-html/FEN14.html",
+  "subtitle": "One-Piece Molded Rocker with a Gentle Fidget Rocker Motion, a Ballast Port, and a Ligature Resistant Design",
+  "seo_title": "Norix Flux Heavy Duty Rocking Chair - FEN14 at Anchortex",
+  "seo_desc": "Norix Flux Rocker is a one-piece molded heavy duty rocking chair for behavioral health, with a gentle rocking motion and a ligature resistant design, tested to 750 lbs. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-flux-rocker-fen14.after-dec10.json"
  }
 ]
