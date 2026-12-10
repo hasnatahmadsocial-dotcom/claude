@@ -1,6 +1,6 @@
 # Shopify description HTML from pfc.py (Andrew's marks applied). Usage: python3 -I gen_fc_html.py <0|1|2|3> <out.html>
 import re,html,sys,os
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
+OUT=os.path.abspath(sys.argv[2]); os.chdir(os.path.dirname(os.path.abspath(__file__)))
 g={'__file__':os.path.abspath('pfc.py')}; exec(open('pfc.py',encoding='utf-8').read().split("def norm(")[0],g)
 i=int(sys.argv[1]); d,c=g['PAGES'][i]
 def inl(s):
@@ -21,7 +21,7 @@ while j<len(body):
     else: out.append(f'<p>{inl(x)}</p>')
     j+=1
 h='\n'.join(out)+'\n'
-open(sys.argv[2],'w',encoding='utf-8').write(h)
+open(OUT,"w",encoding="utf-8").write(h)
 print(h)
 print('H1:',d['h1']); print('SUB:',d.get('sub','')); print('MT:',len(d['mt']),d['mt']); print('MD:',len(d['md']),d['md'])
 print('CHECK em dash:','—' in h,'| double space:','  ' in re.sub(r'\n  <li>','',h),'| links:',re.findall(r'href="([^"]+)"',h))
