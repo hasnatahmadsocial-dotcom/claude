@@ -1502,5 +1502,13 @@
   "seo_title": "Norix Goby Molded Outdoor Loveseat - G20 at Anchortex",
   "seo_desc": "Norix Goby Love Seat is a one-piece molded, commercial-grade outdoor loveseat for two, with UV stabilizers and adjustable glides, for facility courtyards. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-g20-goby-outdoor-love-seat.after-dec10.json"
+ },
+ {
+  "handle": "norix-g50-goby-outdoor-coffee-table",
+  "html": "shopify-html/G50.html",
+  "subtitle": "Low One-Piece Molded Table with UV Stabilizers and Adjustable Glides, to Pair with Goby Seating in Courtyards",
+  "seo_title": "Norix Goby Molded Outdoor Coffee Table - G50 at Anchortex",
+  "seo_desc": "Norix Goby Coffee Table is a one-piece molded, commercial-grade outdoor coffee table with UV stabilizers and adjustable glides, to pair with Goby seating. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-g50-goby-outdoor-coffee-table.after-dec10.json"
  }
 ]

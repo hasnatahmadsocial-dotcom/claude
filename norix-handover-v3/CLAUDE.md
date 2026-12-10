@@ -1155,3 +1155,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **G20 set GIVEN Dec 10**: shopify-html/G20.html (DOC DIFF none). Price unchanged 1449.60/1812. Only courtyard photo (same file). id 8837835030764. Sheet row 126.
 - **G20 PUBLISHED Dec 10** (1st save, ISSUES none): 1449.60/1812, 72 lb, 5 images (courtyard before chart). Registry (188). Sheet L126 = 12/10/2026.
 - **G50 set GIVEN Dec 10**: shopify-html/G50.html (DOC DIFF none). Price unchanged 856.80/1071. Only courtyard photo. Small Twilight (592x373) KEPT (Andrew not asked to replace). id 8837835948268. Sheet row 121.
+- **G50 PUBLISHED Dec 10** (1st save, ISSUES none): 856.80/1071, 35 lb, 5 images (courtyard before chart). Registry (189). Sheet L121 = 12/10/2026. ALL 3 GOBY DONE. Next: CP10 (Andrew marks to apply), then CP11 (new, SKU N700493).
