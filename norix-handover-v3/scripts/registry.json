@@ -1349,15 +1349,15 @@
   "subtitle": "Lightweight One-Size-Fits-All Evacuation Sled with a 440 lb Capacity, Head Pillow, and Long Pulling Straps",
   "seo_title": "Evac+Chair Evac+Sled Patient Evacuation Sled – 220-ME at Anchortex",
   "seo_desc": "Evac+Chair Evac+Sled is a lightweight evacuation sled with a 440 lb capacity, head pillow, and long pulling straps for moving a person across floors and down stairs. Shop Anchortex.",
-  "baseline": "baselines/evac/evac-chair-220-sled-evac-sled-evacuation-sled.after-dec2.json"
+  "baseline": "baselines/evac/evac-chair-220-sled-evac-sled-evacuation-sled.after-dec10.json"
  },
  {
   "handle": "evac-chair-311-transporter-patient-transport-seat",
   "html": "shopify-html/EVAC-1311.html",
   "subtitle": "Portable Wheelchair Transfer Seat for Lifting a Person into or out of an Evac+Chair When Self-Transfer Is Difficult",
-  "seo_title": "Evac+Chair Transporter Patient Transfer Device – 1-311 at Anchortex",
+  "seo_title": "Evac+Chair Transporter Patient Transfer Device – 311 at Anchortex",
   "seo_desc": "Evac+Chair Transporter is a portable patient transfer device that lets staff lift a person from a wheelchair into an Evac+Chair evacuation chair for stair evacuation. Shop Anchortex.",
-  "baseline": "baselines/evac/evac-chair-311-transporter-patient-transport-seat.after-dec2.json"
+  "baseline": "baselines/evac/evac-chair-311-transporter-patient-transport-seat.after-dec10.json"
  },
  {
   "handle": "evac-chair-rescue-sheet",
@@ -1365,7 +1365,7 @@
   "subtitle": "Bed Evacuation Sheet That Stays Under the Mattress, So Staff Can Pull a Non-Ambulatory Patient to Safety on Their Own Mattress",
   "seo_title": "Evac+Chair Evac+Sheet Rescue Sheet – 220-SHEET at Anchortex",
   "seo_desc": "Evac+Chair Evac+Sheet is a rescue sheet that stays under the mattress, so staff can pull a non-ambulatory patient to safety on their own mattress, even down stairs. Shop Anchortex.",
-  "baseline": "baselines/evac/evac-chair-rescue-sheet.after-dec2.json"
+  "baseline": "baselines/evac/evac-chair-rescue-sheet.after-dec10.json"
  },
  {
   "handle": "evac-chair-comfy-seat",
@@ -1379,9 +1379,9 @@
   "handle": "evac-chair-metal-storage-cabinet",
   "html": "shopify-html/EVAC-1313FP.html",
   "subtitle": "Aluminum Evacuation Chair Storage Cabinet with a Wide Door and Non-Locking Paddle Handle for Quick Access, for Wall or Floor Mounting",
-  "seo_title": "Evac+Chair Evacuation Chair Storage Cabinet – 1-313FP at Anchortex",
+  "seo_title": "Evac+Chair Evacuation Chair Storage Cabinet – 313FP at Anchortex",
   "seo_desc": "Evac+Chair Metal Storage Cabinet is an aluminum evacuation chair storage cabinet with a wide, non-locking door. It ships flat packed and mounts on a wall or floor. Shop Anchortex.",
-  "baseline": "baselines/evac/evac-chair-metal-storage-cabinet.after-dec2.json"
+  "baseline": "baselines/evac/evac-chair-metal-storage-cabinet.after-dec10.json"
  },
  {
   "handle": "evac-chair-evac-alarm",
