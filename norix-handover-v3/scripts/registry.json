@@ -1510,5 +1510,13 @@
   "seo_title": "Norix Goby Molded Outdoor Coffee Table - G50 at Anchortex",
   "seo_desc": "Norix Goby Coffee Table is a one-piece molded, commercial-grade outdoor coffee table with UV stabilizers and adjustable glides, to pair with Goby seating. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-g50-goby-outdoor-coffee-table.after-dec10.json"
+ },
+ {
+  "handle": "norix-cp10-coupe-outdoor-lounge-chair",
+  "html": "shopify-html/CP10.html",
+  "subtitle": "One-Piece Molded Lounge Chair with UV Stabilizers and an Optional Drain Hole, for Dayrooms and Courtyards",
+  "seo_title": "Norix Coupe Chair, Indoor Outdoor Furniture - CP10 at Anchortex",
+  "seo_desc": "Norix Coupe Lounge Chair is one-piece molded indoor outdoor furniture for facility dayrooms and courtyards, with UV stabilizers and an optional drain hole. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-cp10-coupe-outdoor-lounge-chair.after-dec10.json"
  }
 ]
