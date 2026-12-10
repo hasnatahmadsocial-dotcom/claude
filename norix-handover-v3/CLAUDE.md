@@ -1153,3 +1153,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **G10 set GIVEN Dec 10**: shopify-html/G10.html (DOC DIFF none; no Andrew text marks). Price unchanged 993.60/1242. Only Andrew mark = "yes" to courtyard photo OutDoorSpace_web.jpg (2000x1133) on all 3 Goby pages -> images/norix-goby/Norix-Goby-Outdoor-Seating-Courtyard-View.jpg (no color photos: not asked). id 8837830443244. Sheet row 123.
 - **G10 PUBLISHED Dec 10** (1st save, ISSUES none): 993.60/1242 unchanged, 38 lb, 5 images (Dove, Clay, Sage, courtyard, chart LAST). Registry (187). Sheet L123 = 12/10/2026.
 - **G20 set GIVEN Dec 10**: shopify-html/G20.html (DOC DIFF none). Price unchanged 1449.60/1812. Only courtyard photo (same file). id 8837835030764. Sheet row 126.
+- **G20 PUBLISHED Dec 10** (1st save, ISSUES none): 1449.60/1812, 72 lb, 5 images (courtyard before chart). Registry (188). Sheet L126 = 12/10/2026.

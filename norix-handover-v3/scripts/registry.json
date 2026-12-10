@@ -1494,5 +1494,13 @@
   "seo_title": "Norix Goby Molded Outdoor Lounge Chair - G10 at Anchortex",
   "seo_desc": "Norix Goby Lounge Chair is a one-piece molded, commercial-grade outdoor lounge chair with UV stabilizers and adjustable glides, for facility courtyards. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-g10-goby-outdoor-lounge-chair.after-dec10.json"
+ },
+ {
+  "handle": "norix-g20-goby-outdoor-love-seat",
+  "html": "shopify-html/G20.html",
+  "subtitle": "Two-Seat One-Piece Molded Love Seat with UV Stabilizers and Adjustable Glides, for Courtyards and Outdoor Recreation Areas",
+  "seo_title": "Norix Goby Molded Outdoor Loveseat - G20 at Anchortex",
+  "seo_desc": "Norix Goby Love Seat is a one-piece molded, commercial-grade outdoor loveseat for two, with UV stabilizers and adjustable glides, for facility courtyards. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-g20-goby-outdoor-love-seat.after-dec10.json"
  }
 ]
