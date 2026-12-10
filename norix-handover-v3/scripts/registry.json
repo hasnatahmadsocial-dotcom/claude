@@ -1430,5 +1430,13 @@
   "seo_title": "Norix Flux Guest Chair with Arms - FEN08 at Anchortex",
   "seo_desc": "Norix Flux Guest Arm Chair is a one-piece molded guest chair with a ligature resistant design, a ballast port, and a lifetime warranty, for indoor and outdoor use. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-flux-guest-arm-chair-fen08.after-dec10.json"
+ },
+ {
+  "handle": "norix-flux-guest-armless-chair-fen09",
+  "html": "shopify-html/FEN09.html",
+  "subtitle": "Slim One-Piece Molded Armless Chair with a Ballast Port and a Ligature Resistant Design, for Indoor and Outdoor Use",
+  "seo_title": "Norix Flux Armless Behavioral Health Chair - FEN09 at Anchortex",
+  "seo_desc": "Norix Flux Guest Armless Chair is a slim, one-piece molded behavioral health chair with a ligature resistant design and a ballast port, for indoor and outdoor use. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-flux-guest-armless-chair-fen09.after-dec10.json"
  }
 ]
