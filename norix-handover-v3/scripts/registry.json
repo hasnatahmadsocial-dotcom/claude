@@ -1486,5 +1486,13 @@
   "seo_title": "Norix Flux Behavioral Health Bench - FEN151 at Anchortex",
   "seo_desc": "Norix Flux Bench is a 48” backless, one-piece molded behavioral health bench with a ligature resistant design and a ballast port, for indoor and outdoor use. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-flux-bench-fen151.after-dec10.json"
+ },
+ {
+  "handle": "norix-g10-goby-outdoor-lounge-chair",
+  "html": "shopify-html/G10.html",
+  "subtitle": "Wide One-Piece Molded Lounge Chair with UV Stabilizers and Adjustable Glides, for Courtyards and Outdoor Recreation Areas",
+  "seo_title": "Norix Goby Molded Outdoor Lounge Chair - G10 at Anchortex",
+  "seo_desc": "Norix Goby Lounge Chair is a one-piece molded, commercial-grade outdoor lounge chair with UV stabilizers and adjustable glides, for facility courtyards. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-g10-goby-outdoor-lounge-chair.after-dec10.json"
  }
 ]
