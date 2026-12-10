@@ -27,6 +27,8 @@ for h in H:
             if h not in NO_CA: iss.append(f'compare-at $0 {v["sku"]} {t}')
         elif h.startswith(PCT75_PREFIX):
             if abs(pr-ca*0.75)>1: iss.append(f'price not 75% of compare-at {v["sku"]} {pr} vs {ca}')
+        elif h.startswith('french-creek-'):
+            if abs(pr-ca*0.95)>0.01: iss.append(f'price not 95% of compare-at {v["sku"]} {pr} vs {ca}')
         elif h in MSRP:
             if abs(pr-ca)>0.01: iss.append(f'price not MSRP (= compare-at) {v["sku"]} {pr} vs {ca}')
         elif pr and abs(pr-ca*0.8)>0.01: iss.append(f'price not 80% of compare-at {v["sku"]} {pr} vs {ca}')
