@@ -1470,5 +1470,13 @@
   "seo_title": "Norix Flux Behavioral Health Loveseat - FEN20 at Anchortex",
   "seo_desc": "Norix Flux Loveseat is a one-piece molded behavioral health loveseat for two, with a ligature resistant design and a ballast port, for indoor and outdoor lounges. Shop Anchortex.",
   "baseline": "baselines/norix-dec7/norix-flux-loveseat-fen20.after-dec10.json"
+ },
+ {
+  "handle": "norix-flux-side-table-fen40",
+  "html": "shopify-html/FEN40.html",
+  "subtitle": "One-Piece Molded Side Table with a Ballast Port and a Ligature Resistant Design, to Pair with Flux Seating Indoors or Outdoors",
+  "seo_title": "Norix Flux Behavioral Health Side Table - FEN40 at Anchortex",
+  "seo_desc": "Norix Flux Side Table is a one-piece molded behavioral health side table with a ligature resistant design and a ballast port, to pair with Flux seating indoors or out. Shop Anchortex.",
+  "baseline": "baselines/norix-dec7/norix-flux-side-table-fen40.after-dec10.json"
  }
 ]
