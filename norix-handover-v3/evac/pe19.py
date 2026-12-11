@@ -70,7 +70,7 @@ add(brand='EVAC', tab='500H - Evac+Chair Bariatric Evacuation Chair',
  md='Evac+Chair 500H is a bariatric evacuation chair with a 500 lb capacity, a dual-position seat, and a front grip handle for one- or two-person evacuation down the stairs. Shop Anchortex.',
  cur_md='(new product)',
  notes=[
-  'New product: Andrew asked to add the 500H with SKU E601258. Proposed URL: evac-chair-500h-bariatric-evacuation-chair. Collections: Evacuation Chairs and Stretchers and Evac+Chair, like the other chairs.',
+  'New product: you asked to add the 500H (SKU E601258). Proposed URL: evac-chair-500h-bariatric-evacuation-chair. Collections: Evacuation Chairs and Stretchers and Evac+Chair, like the other chairs.',
   'Price: I do not have the Evac+Chair price list. What price should the 500H have? The other Evac+Chair pages use price = 75% of compare-at.',
   'Shipping weight: the chair weighs 29 lbs. I suggest 29 lbs, as on the other chairs.',
   'Stairs: the Evac+Chair web page says steep stairs "between 28°- 45"; the brochure says "steep stairs (45°)". The data sheet gives no angle. I used 28° to 45°.',
