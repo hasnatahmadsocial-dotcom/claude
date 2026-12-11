@@ -1550,5 +1550,13 @@
   "seo_title": "Cortech Sync Heavy Duty Chair - 270 / 270S at Anchortex",
   "seo_desc": "Cortech Sync Chair is a heavy duty chair molded in one piece for behavioral health and correctional dayrooms, with an optional ballast door. Shop Anchortex.",
   "baseline": "baselines/cortech/cortech-270-endurance-sync-chair.after-dec11.json"
+ },
+ {
+  "handle": "cortech-272-endurance-sync-slim-chair",
+  "html": "shopify-html/CT-SYNC272.html",
+  "subtitle": "Narrow One-Piece Molded Chair That Bolts to Other Sync Pieces, with an Optional Ballast Door",
+  "seo_title": "Cortech Sync Slim Chair - 272 / 272S at Anchortex",
+  "seo_desc": "Cortech Endurance Sync 272 is the Sync Slim Chair, a 25” wide molded chair that bolts to other Sync pieces, with an optional ballast door. Shop Anchortex.",
+  "baseline": "baselines/cortech/cortech-272-endurance-sync-slim-chair.after-dec11.json"
  }
 ]
