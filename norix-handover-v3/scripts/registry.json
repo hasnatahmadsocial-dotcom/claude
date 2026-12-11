@@ -1542,5 +1542,13 @@
   "seo_title": "French Creek 3-Way Confined Space Lifeline - R50G at Anchortex",
   "seo_desc": "French Creek R50G is a 3-way confined space lifeline with 50 ft of galvanized steel rope that arrests a fall, then raises or lowers the worker for rescue. Shop Anchortex.",
   "baseline": "baselines/frenchcreek/french-creek-r50g-r50-series-lifeline-w-50-feet-galvanized-steel-rope.after-dec10.json"
+ },
+ {
+  "handle": "cortech-270-endurance-sync-chair",
+  "html": "shopify-html/CT-SYNC270.html",
+  "subtitle": "One-Piece Molded Durable Chair for Dayrooms and Lounges, with an Optional Ballast Door",
+  "seo_title": "Cortech Sync Heavy Duty Chair - 270 / 270S at Anchortex",
+  "seo_desc": "Cortech Sync Chair is a heavy duty chair molded in one piece for behavioral health and correctional dayrooms, with an optional ballast door. Shop Anchortex.",
+  "baseline": "baselines/cortech/cortech-270-endurance-sync-chair.after-dec11.json"
  }
 ]
