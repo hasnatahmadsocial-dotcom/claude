@@ -1558,5 +1558,13 @@
   "seo_title": "Cortech Sync Slim Chair - 272 / 272S at Anchortex",
   "seo_desc": "Cortech Endurance Sync 272 is the Sync Slim Chair, a 25” wide molded chair that bolts to other Sync pieces, with an optional ballast door. Shop Anchortex.",
   "baseline": "baselines/cortech/cortech-272-endurance-sync-slim-chair.after-dec11.json"
+ },
+ {
+  "handle": "cortech-274-endurance-sync-wedge-chair",
+  "html": "shopify-html/CT-SYNC274.html",
+  "subtitle": "Angled One-Piece Molded Chair That Joins Sync Pieces into Curved or Corner Layouts, with an Optional Ballast Door",
+  "seo_title": "Cortech Sync Wedge Modular Angle Chair - 274 / 274S at Anchortex",
+  "seo_desc": "Cortech Endurance Sync 274 is the Sync Wedge, an angled one-piece molded chair that joins Sync pieces into curved or corner layouts. Shop Anchortex.",
+  "baseline": "baselines/cortech/cortech-274-endurance-sync-wedge-chair.after-dec11.json"
  }
 ]
