@@ -1566,5 +1566,13 @@
   "seo_title": "Cortech Sync Wedge Modular Angle Chair - 274 / 274S at Anchortex",
   "seo_desc": "Cortech Endurance Sync 274 is the Sync Wedge, an angled one-piece molded chair that joins Sync pieces into curved or corner layouts. Shop Anchortex.",
   "baseline": "baselines/cortech/cortech-274-endurance-sync-wedge-chair.after-dec11.json"
+ },
+ {
+  "handle": "cortech-276-endurance-sync-cube-table",
+  "html": "shopify-html/CT-SYNC276.html",
+  "subtitle": "Low One-Piece Molded Behavioral Health Table, Ottoman, or Connecting Piece for the Sync Series",
+  "seo_title": "Cortech Sync Cube Table and Ottoman - 276 / 276S at Anchortex",
+  "seo_desc": "Cortech Sync Cube is a one-piece molded cube table and ottoman, 31” square and 15” high, that links Sync chairs in behavioral health dayrooms. Shop Anchortex.",
+  "baseline": "baselines/cortech/cortech-276-endurance-sync-cube-table.after-dec11.json"
  }
 ]
