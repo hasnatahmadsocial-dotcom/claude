@@ -121,7 +121,7 @@ add(tab='272 - Cortech Sync Slim Chair',short='272 / 272S: Cortech Sync Slim Cha
   faq_w('Sync Slim Chair','272'),faq_out('Sync Slim Chair')],
  series=SYNC_SERIES,
  mt='Cortech Sync Slim Chair - 272 / 272S at Anchortex',
- md='Cortech Endurance Sync 272 is the Sync Slim Chair, a 25” wide one-piece molded chair that bolts to other Sync pieces, with an optional ballast door. Shop Anchortex.',
+ md='Cortech Endurance Sync 272 is the Sync Slim Chair, a 25” wide molded chair that bolts to other Sync pieces, with an optional ballast door. Shop Anchortex.',
  notes=[kwnote('cortech endurance sync 272','the first sentence, an FAQ, the meta title, and the meta description',
    'It is a model name that people search, so I kept Cortech\'s "Endurance" in those places, but not in the H1 or the heading ("Where to Use the Sync 272 Slim Chair"), because you said Sync is no longer Endurance. Is that okay? As Ricky suggested, "heavy duty chair" is used once in the body as support only; it is the primary keyword of the 270 page.'),
   ENDUR,SER_REF,W(38),
