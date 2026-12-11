@@ -30,7 +30,7 @@ SEAT_APPS=['Dayrooms, lounges, and waiting areas in behavioral healthcare facili
  'Residential treatment centers, shelters, and other group spaces']
 SYNC_SERIES=[
 ('h3','[H2] About the Cortech Sync Series'),
-('p','The Cortech Sync Series is a set of one-piece molded pieces for dayrooms, lounges, and common areas in behavioral health and correctional facilities. Each piece can stand alone or be bolted to the others to build straight, curved, or corner layouts that can be changed over time. Every Sync piece is high impact polyethylene with no steel or wood components, is rated for outdoor use, and comes in 18 colors.'),
+('p','Cortech Sync is an extension of the Endurance line, and Cortech sometimes refers to it as its Endurance ‘In Sync’ Modular Series. The Sync Series is a set of one-piece molded pieces for dayrooms, lounges, and common areas in behavioral health and correctional facilities. Each piece can stand alone or be bolted to the others to build straight, curved, or corner layouts that can be changed over time. Every Sync piece is high impact polyethylene with no steel or wood components, is rated for outdoor use, and comes in 18 colors.'),
 ('p','The Sync Series includes:'),
 ('b1','**Sync Chair (270 / 270S):** A 29” wide lounge and group seating chair'),
 ('b1','**Sync Slim Chair (272 / 272S):** A 25” wide chair for tighter spaces'),
@@ -51,7 +51,7 @@ OUTN=('Outdoor: the FAQ on the Cortech product page says it is rated for outdoor
 OLD='Removed: the old "About Cortech Endurance Furniture" and "About Cortech USA" paragraphs; replaced with the Sync Series section and the standard About Cortech paragraph used on all Cortech pages.'
 def W(n): return f'Weight: both variants are set to 255 lbs, which looks like a placeholder. The Cortech spec sheet says {n} lbs, the same as the worksheet, so I used {n} lbs.'
 def kwnote(prim,where,extra=''): return f'Keywords: the primary keyword "{prim}" is in {where}.'+(' '+extra if extra else '')
-def apps(head,first): return [('h3','[H2] '+head),('p',first),('p','Typical applications include:')]+[('b1',x) for x in SEAT_APPS]+[('p',END_COLL)]
+def apps(head,first): return [('h3','[H2] Applications'),('p',first),('p','Typical applications include:')]+[('b1',x) for x in SEAT_APPS]+[('p',END_COLL)]
 def chair_b(m,dims,load):
     return [NOSTEEL,PLINTH,f'**Dimensions:** {dims}, 19” seat height','**Weight:** 38 lbs',load,
       f'**Weighting:** Factory weighting optional; the {m}S has a ballast door for adding sandbags on site that closes with tamper-resistant screws. Do not use loose sand',
@@ -82,7 +82,7 @@ add(tab='270 - Cortech Sync Heavy Duty Chair',short='270 / 270S: Cortech Sync Ch
  src=CP+'sync-chair/',specs=[('270 / 270S',CU+'Sync-Chair-Spec-Sheet.pdf')],
  kw='Primary: heavy duty chair (400/mo, KD1). Secondary: durable chair (60, KD4). Ricky\'s note: parent topic is big and tall office chairs; lead with the product use case in the copy.',
  primary='heavy duty chair',kwlist=['heavy duty chair','durable chair','behavioral health','ballast'],
- h1='Cortech Sync Heavy Duty Chair for Lounge and Group Seating – 270 / 270S',
+ h1='Cortech Sync Heavy Duty Chair – 270 / 270S',
  sub='One-Piece Molded Durable Chair for Dayrooms and Lounges, with an Optional Ballast Door',
  intro=['The **Cortech Sync Chair** is a heavy duty chair for lounge and group seating in dayrooms, lounges, and patient areas of behavioral health and correctional facilities. It can stand alone or be bolted to the Sync Slim Chair, Sync Wedge, and Sync Cube to build layouts that can change over time.',
   'The chair is rotationally molded in one piece from high impact “no break” polyethylene, with no steel or wood components and no gaps to tamper with. It can be weighted at the factory, or the 270S can be ballasted with sandbags on site.'],
@@ -109,9 +109,9 @@ add(tab='272 - Cortech Sync Slim Chair',short='272 / 272S: Cortech Sync Slim Cha
  src=CP+'sync-slim-chair/',specs=[('272 / 272S',CU+'Sync-Slim-Chair-Spec-Sheet.pdf')],
  kw='Primary: cortech endurance sync 272 (model name, not indexed in Ahrefs). Support: heavy duty chair (400, KD1) as support only. Ricky\'s note: slim version of the 270.',
  primary='cortech endurance sync 272',kwlist=['cortech endurance sync 272','heavy duty chair','slim','behavioral health'],
- h1='Cortech Sync Slim Chair for Dayrooms and Lounges – 272 / 272S',
+ h1='Cortech Sync Slim Chair – 272 / 272S',
  sub='Narrow One-Piece Molded Chair That Bolts to Other Sync Pieces, with an Optional Ballast Door',
- intro=['The **Cortech Sync Slim Chair** (Cortech Endurance Sync 272) is the narrow chair in the Sync Series: 25” wide, 4” narrower than the Sync Chair, for dayrooms, lounges, and common areas where space is tight. It can stand alone or be bolted to the Sync Chair, Sync Wedge, and Sync Cube.',
+ intro=['The **Cortech Sync Slim Chair** (Cortech Endurance Sync 272) is the narrow chair in the Sync Series: 25” wide, 4” narrower than the standard Sync Chair, for dayrooms, lounges, and common areas where space is tight. It can stand alone or be bolted to the Sync Chair, Sync Wedge, and Sync Cube.',
   'Like the Sync Chair, it is a heavy duty chair rotationally molded in one piece from high impact “no break” polyethylene, with no steel or wood components and no gaps to tamper with. It can be weighted at the factory, or the 272S can be ballasted with sandbags on site.'],
  bullets=chair_b('272','25”W×32”D×33”H','**Static Load Testing:** 1,500 lbs (ANSI/BIFMA X5.1-2011)'),
  models=chair_models('272','Sync Slim Chair'),install=inst('272'),
@@ -120,7 +120,7 @@ add(tab='272 - Cortech Sync Slim Chair',short='272 / 272S: Cortech Sync Slim Cha
   ('How is the Sync Slim Chair different from the Sync Chair?','It has the same strength, height, depth, and 19” seat height, but it is 25” wide instead of 29”, so more chairs fit along a wall or in a smaller room.'),
   faq_w('Sync Slim Chair','272'),faq_out('Sync Slim Chair')],
  series=SYNC_SERIES,
- mt='Cortech Endurance Sync 272 Slim Chair at Anchortex',
+ mt='Cortech Sync Slim Chair - 272 / 272S at Anchortex',
  md='Cortech Endurance Sync 272 is the Sync Slim Chair, a 25” wide one-piece molded chair for dayrooms and lounges that bolts to other Sync pieces, with an optional ballast door. Shop Anchortex.',
  notes=[kwnote('cortech endurance sync 272','the first sentence, an FAQ, the meta title, and the meta description',
    'It is a model name that people search, so I kept Cortech\'s "Endurance" in those places, but not in the H1 or the heading ("Where to Use the Sync 272 Slim Chair"), because you said Sync is no longer Endurance. Is that okay? As Ricky suggested, "heavy duty chair" is used once in the body as support only; it is the primary keyword of the 270 page.'),
@@ -147,7 +147,7 @@ add(tab='274 - Cortech Sync Wedge Modular Chair',short='274 / 274S: Cortech Sync
   ('What is the Sync Wedge used for?','It connects Sync Series pieces, such as the Sync Chair, Sync Slim Chair, and Sync Cube, to form curved or corner layouts.'),
   faq_w('Sync Wedge','274'),faq_out('Sync Wedge')],
  series=SYNC_SERIES,
- mt='Cortech Endurance Sync 274 Wedge Modular Chair at Anchortex',
+ mt='Cortech Sync Wedge Modular Angle Chair - 274 / 274S at Anchortex',
  md='Cortech Endurance Sync 274 is the Sync Wedge, an angled one-piece molded chair that joins Sync pieces into curved or corner dayroom layouts, with an optional ballast door. Shop Anchortex.',
  notes=[kwnote('cortech endurance sync 274','the first sentence, an FAQ, the meta title, and the meta description',
    'It is a model name that people search, so I kept Cortech\'s "Endurance" in those places, but not in the H1 or the heading ("Where to Use the Sync 274 Wedge"), because you said Sync is no longer Endurance. Is that okay? As Ricky noted, "wedge chair" is the primary keyword of the Pax wedge chair page, so it is used only once in the body here, and the H1 says "Sync Wedge Modular Angle Chair" (Cortech\'s web page calls it the Sync Wedge).'),
@@ -164,7 +164,7 @@ add(tab='276 - Cortech Sync Cube Table and Ottoman',short='276 / 276S: Cortech S
  src=CP+'sync-cube/',specs=[('276 / 276S',CU+'Sync-Cube-Spec-Sheet.pdf')],
  kw='Primary: cube table (250/mo, KD0). Secondary: behavioral health table (0-10). Ricky\'s note: parent topic is small cube table (home intent).',
  primary='cube table',kwlist=['cube table','behavioral health table','ottoman','sync'],
- h1='Cortech Sync Cube Table and Ottoman for Behavioral Health – 276 / 276S',
+ h1='Cortech Sync Cube Table and Ottoman – 276 / 276S',
  sub='Low One-Piece Molded Behavioral Health Table, Ottoman, or Connecting Piece for the Sync Series',
  intro=['The **Cortech Sync Cube** is a one-piece molded cube table that also works as an ottoman or as a connecting piece between Sync chairs, for dayrooms, lounges, and group areas in behavioral health and correctional facilities. At 31” square and 15” high, it sits low and wide next to Sync seating.',
   'The cube is rotationally molded in one piece from high impact “no break” polyethylene, with no steel or wood components and no seams to tamper with. It can be weighted at the factory, or the 276S can be ballasted with sandbags on site.'],
@@ -201,9 +201,9 @@ def content(d):
     p+=[('p',x) for x in d['intro']]+[('b1',x) for x in d['bullets']]
     p.append(('p','**Available Models and Options**')); p+=[('b1',x) for x in d['models']]
     p.append(('p','**Installation and Options**')); p+=[('b1',x) for x in d['install']]
-    p+=d['apps']+[('h3','[H2] Frequently Asked Questions')]
+    p+=d['apps']+d['series']+[('h3','[H2] Frequently Asked Questions')]
     for q,a in d['faq']: p+=[('p',f'**{q}**'),('p',a)]
-    p+=d['series']+[('h3','[H2] About Cortech'),('p',CTF)]
+    p+=[('h3','[H2] About Cortech'),('p',CTF)]
     p+=[('h2','Meta Title and Description'),('p',f"**Meta title ({len(d['mt'])} characters):** {d['mt']}"),('p',f"**Current meta title:** {d['cur_mt']}"),
         ('p',f"**Meta description ({len(d['md'])} characters):** {d['md']}"),('p',f"**Current meta description:** {d['cur_md']}")]
     p.append(('h2','Notes and Questions')); p+=[('n1',x) for x in d['notes']]
