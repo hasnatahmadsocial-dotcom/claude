@@ -262,7 +262,7 @@ add(code='REX DCS/CF',tab='ADS - REX DCS/CF Correctional Stretcher',handle='rex-
   ('p','REX stretchers are made in the USA by REX EMS, LLC (Rapid Extraction). Every REX folds in three and rolls on airless all-terrain wheels; the REX DCS adds the Descent Control System brake, and the REX DCS/CF adds restraints for corrections.')],
  mt='Rapid Extraction REX DCS/CF Correctional Restraint Stretcher',
  cur_mt='REX DCS/CF Multi-Purpose Extraction Stretcher for Corrections Facilities | American Detention Supplies',
- md=f'Rapid Extraction REX DCS/CF is a folding restraint stretcher with Humane Restraint cuffs and a stair descent brake that lets one officer move an inmate safely. {SHOP}',
+ md=f'Rapid Extraction REX DCS/CF is a folding restraint stretcher with a stair descent brake that lets one officer move an inmate safely. {SHOP}',  # Dec 14: shortened (doc tab has the 193 version)
  cur_md='REX DCS/CF Multi-Purpose Extraction Stretcher for Corrections Facilities.',
  notes=['Weight: ADS is 50 lbs; ANC is 58 lbs (your answer: shipping weight 58). Change ADS to 58?',
   'Price: ADS $3,285 vs ANC $3,275 (no compare-at on either). Should they match?',
@@ -274,7 +274,7 @@ add(code='REX DCS/CF',tab='ADS - REX DCS/CF Correctional Stretcher',handle='rex-
 # Andrew (doc HL, seen Dec 14): every ADS meta title ends ' at American Detention Supplies'; the theme's duplicate site name is an error his developer will remove.
 for _d in P: _d['mt']+=' at American Detention Supplies'
 # Shopify keeps 70 chars of the SEO title, so the part before ' at American Detention Supplies' is max 39 (Dec 14).
-MT70={'300H':'Evac+Chair 300H Evacuation Stair Chair','750H':'Evac+Chair 750H Emergency Stair Chair','Power 800':'Evac+Chair Power 800 Stair Chair','Power 900':'Evac+Chair Power 900 Stair Climber'}
+MT70={'300H':'Evac+Chair 300H Evacuation Stair Chair','750H':'Evac+Chair 750H Emergency Stair Chair','Power 800':'Evac+Chair Power 800 Stair Chair','Power 900':'Evac+Chair Power 900 Stair Climber','REX DCS/CF':'Rapid Extraction REX DCS/CF Stretcher'}
 for _d in P:
     if _d['code'] in MT70: _d['mt']=MT70[_d['code']]+' at American Detention Supplies'
 
