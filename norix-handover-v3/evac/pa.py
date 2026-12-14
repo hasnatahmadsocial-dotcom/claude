@@ -262,7 +262,7 @@ add(code='REX DCS/CF',tab='ADS - REX DCS/CF Correctional Stretcher',handle='rex-
   ('p','REX stretchers are made in the USA by REX EMS, LLC (Rapid Extraction). Every REX folds in three and rolls on airless all-terrain wheels; the REX DCS adds the Descent Control System brake, and the REX DCS/CF adds restraints for corrections.')],
  mt='Rapid Extraction REX DCS/CF Correctional Restraint Stretcher',
  cur_mt='REX DCS/CF Multi-Purpose Extraction Stretcher for Corrections Facilities | American Detention Supplies',
- md=f'Rapid Extraction REX DCS/CF is a folding restraint stretcher with a stair descent brake that lets one officer move an inmate safely. {SHOP}',  # Dec 14: shortened (doc tab has the 193 version)
+ md=f'Rapid Extraction REX DCS/CF is a folding restraint stretcher with a stair descent brake that lets one officer move an inmate. {SHOP}',  # Dec 14: shortened (doc tab has the 193 version)
  cur_md='REX DCS/CF Multi-Purpose Extraction Stretcher for Corrections Facilities.',
  notes=['Weight: ADS is 50 lbs; ANC is 58 lbs (your answer: shipping weight 58). Change ADS to 58?',
   'Price: ADS $3,285 vs ANC $3,275 (no compare-at on either). Should they match?',
