@@ -1217,3 +1217,17 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Facts (spec): 21.7W x 27.3D x 30H, seat 17.2, 22 lbs N / 27 lbs D, 750 lb static, BIFMA drop, TB133 + TB117 + ASTM E1537 (no UL 1056), GG Gold, 5-yr, USA. PL $800 both -> $640 / compare-at $800; bolt-down C011-031 $87, factory ballast $84.
 - Keyword: no CP11 row in Ricky's KW tab -> model term "norix coupe cp11" as primary (his PX11 pattern), "indoor outdoor furniture" (CP10 primary) once as support. Use-case heading "[H2] Norix Coupe CP11 Applications" (Andrew's new "Applications" standard + keyword in one H2).
 - CP10 Andrew marks carried over (no ligature claim, glides vague, no glides in FAQ). Questions in tab: N700493-01/-02 split + names "CP11-D - Drainage" / "CP11-N - No Drainage"; images (6 colors + patio + patient room). New product: suggested title "Norix Coupe Indoor / Outdoor Armless Lounge Chair - CP11", handle norix-cp11-coupe-indoor-outdoor-armless-lounge-chair. Sheet NOT changed.
+
+## FRENCH CREEK MERGE RESEARCH TAB (Dec 14, 2026; recommendations only, NOTHING merged or published)
+- Zeemal: "do competitor research for merging french creek and add in copy of it". Tab "Merge Research" t.57c4zw3kr4v1 in the FC COPY doc 1rpiuWlRP7MJxzDmoaxe7POyh5edsXuf8a1cm3gr2vO8 (index 2, after Competitor Research). Source frenchcreek/merge.py (req_merge.json). Verified: 54/54 paragraphs OK (doc/copy_fc_dec14_merge.json); the other 21 tabs are unchanged.
+- Evidence (frenchcreek/merge/*.json = retailer products.json Dec 14):
+  - PK Safety and Colorado list one SKU per page (MW50G, R50G, TP7, TP9, MW50T).
+  - Fall Protection Pros has "MW Series" and "R50 Series" URLs, but each sells 1 model.
+  - Danse USA has one 50 ft MW page covering 3 rope types.
+  - Western Safety combines TP9+TP7 (search result only).
+  - GME series pages are from search only (the site blocks reading).
+  - Our own Gemtor MW / MRW / RS3 / CSRS3 pages are already merged (length x rope in one "Model" option); Gemtor T7/T9 are separate.
+  - fcsafety.com has separate product pages, but the R50 and MW50-MW100 tech sheets are combined.
+- Recommendation: MW 6 pages -> 1 (Length + Rope options); R50 3 -> 1; TP7/TP9 keep separate (500/mo + 150/mo primaries); kits G/SS pairs 6 -> 3; WL unchanged. 18 pages -> 8. Alternative: MW split by length (2 pages).
+- Open for Andrew (in the tab): redirects/URL to keep (R50G and S50G-M7 handles say galvanized), Google Shopping variant titles (Ricky), variant spec table.
+- Waiting for Zeemal/Andrew. Do not merge, unpublish or redirect anything.
