@@ -1252,3 +1252,23 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
   - MW50G, MW50SS, MW50T and S50G-7 photos: "yes".
   - He is probably still going. None of these marks has been applied yet.
 - Dec 14: Zeemal pasted CP11 into the ORIGINAL Norix doc as tab t.pc9uduyy2zkb. Checked: 84/84 paragraphs identical to the copy doc (text, style and bullets). Snapshot norix-dec14/doc/norix_orig_dec14_cp11.json.
+
+## EVAC 500H ON ANC (Dec 14; Andrew: "add Evac 500H to ANC, publish the Evacs to ADS, and make the ADS version of 500H")
+- Andrew's marks on the 500H tab:
+  - Struck the "Jails, prisons, and detention centers" Applications bullet ("Let's use these keywords only on the ADS version").
+  - Compare-at $2,695, so price = 2021.25 (75%).
+  - Keywords: don't ask Ricky.
+  - Photo: yes.
+  - Add the 500H to the other Evac pages' series line: yes.
+- Applied in evac/pe19.py (old copy = pe19_before_andrew.py). HTML = shopify-html/EVAC-P500.html.
+- Created Dec 14 as product id 15714542256364, handle evac-chair-500h-bariatric-evacuation-chair. Baseline baselines/evac/<handle>.json (first live copy).
+- 1st check passed except two things, which Zeemal was asked to fix:
+  - The SEO description was cut at 160 characters (" stairs. Shop Anchortex." missing).
+  - Vendor is "Anchortex Corporation"; it should be "Evac+Chair".
+- The "Evac+Chair" collection redirects (301) to the evacuation collection, so the 500H only needs the Evacuation Chairs and Stretchers collection.
+- Next:
+  - Add "500H" to the "Emergency evacuation chairs" line on the other Evac+Chair ANC pages.
+  - Fix the 750H "highest capacity" phrase.
+  - Then the 5 ADS sets.
+  - Then the ADS 500H tab.
+- Unanswered: 300H and Power 800 ADS weights, DCS/CF price (3285 vs 3275), DCS/CF brochure.
