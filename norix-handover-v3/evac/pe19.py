@@ -66,7 +66,7 @@ add(brand='EVAC', tab='500H - Evac+Chair Bariatric Evacuation Chair',
  series=EVAC_SERIES_500, about=('p',f"Evac+Chair has made stairway evacuation chairs since 1982, and its chairs were designed in the United States. Explore the full line of [Evac+Chair evacuation chairs]({C}evac-chair) at Anchortex."),
  mt='Evac+Chair 500H Bariatric Evacuation Stair Chair at Anchortex',
  cur_mt='(new product)',
- md='Evac+Chair 500H is a bariatric evacuation chair with a 500 lb capacity, a dual-position seat, and a front grip handle for one- or two-person evacuation down the stairs. Shop Anchortex.',
+ md='Evac+Chair 500H is a bariatric evacuation chair with a 500 lb capacity and a front grip handle for two-person evacuation down the stairs. Shop Anchortex.',
  cur_md='(new product)',
  notes=[
   'New product: you asked to add the 500H (SKU E601258). Proposed URL: evac-chair-500h-bariatric-evacuation-chair. Collections: Evacuation Chairs and Stretchers and Evac+Chair, like the other chairs.',

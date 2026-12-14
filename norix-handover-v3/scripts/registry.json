@@ -1574,5 +1574,13 @@
   "seo_title": "Cortech Sync Cube Table and Ottoman - 276 / 276S at Anchortex",
   "seo_desc": "Cortech Sync Cube is a one-piece molded cube table and ottoman, 31” square and 15” high, that links Sync chairs in behavioral health dayrooms. Shop Anchortex.",
   "baseline": "baselines/cortech/cortech-276-endurance-sync-cube-table.after-dec11.json"
+ },
+ {
+  "handle": "evac-chair-500h-bariatric-evacuation-chair",
+  "html": "shopify-html/EVAC-P500.html",
+  "subtitle": "500 lb Capacity Evacuation Stair Chair with a Dual-Position Seat and a Front Grip Handle for One- or Two-Person Evacuation Down Steep Stairs",
+  "seo_title": "Evac+Chair 500H Bariatric Evacuation Stair Chair at Anchortex",
+  "seo_desc": "Evac+Chair 500H is a bariatric evacuation chair with a 500 lb capacity and a front grip handle for two-person evacuation down the stairs. Shop Anchortex.",
+  "baseline": "baselines/evac/evac-chair-500h-bariatric-evacuation-chair.after-dec14.json"
  }
 ]

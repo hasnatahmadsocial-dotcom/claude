@@ -1272,3 +1272,11 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
   - Then the 5 ADS sets.
   - Then the ADS 500H tab.
 - Unanswered: 300H and Power 800 ADS weights, DCS/CF price (3285 vs 3275), DCS/CF brochure.
+- **500H PUBLISHED Dec 14 (17:57)**: review + sweep pass.
+  - Vendor is now Evac+Chair. SEO description is the shorter 153-character version (Shopify cut the 184 one at 160); pe19.py was updated to match, but the doc tab still has the 184 one.
+  - E601258 2021.25/2695.00, 29 lb, 1 image with no alt.
+  - Added to the registry (198) with the after-dec14 baseline.
+- SERIES LINE STEP prepared: 12 live Evac pages still list "The 300H, 400H, 600H, and 750H". New HTML adds "500H, "; old files are in shopify-html/pre-500h/, live copies in baselines/evac/pre-500h/.
+  - Pages: P300, P400, P600, P750, P700, P800, P900, ULTIMAT, SLED, SHEET, 1311, 1313FP.
+  - Not included: 1310, 1312 and IEVAC (deleted, they redirect).
+  - Ask Zeemal: the collection's "(manual)" line, and the 750H "highest of Evac+Chair's manual evacuation chairs" phrase.
