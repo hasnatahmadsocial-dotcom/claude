@@ -210,7 +210,7 @@ add(code='Power 900',tab='ADS - Power 900 Evac+Chair Electric Stair Chair',handl
  series=EVAC_ADS_SERIES,
  mt='Evac+Chair Power 900 500 lb Electric Stair Climber Chair',
  cur_mt='Evac+Chair Power 900 Battery Stair Chair - Emergency Evacuation or Daily Care | American Detention Supplies',
- md=f'Evac+Chair Power 900 is a 500 lb capacity electric stair climber chair with 4 speeds that moves a person up or down the stairs. {SHOP}',  # Dec 14: shortened (doc tab has the 189 version)
+ md=f'Evac+Chair Power 900 is a 500 lb capacity electric stair climber chair with 4 speeds that moves people up or down the stairs. {SHOP}',  # Dec 14: shortened (doc tab has the 189 version)
  cur_md='Government GSA pricing on Evac-Chair evacuation chairs and accessories and other top workplace safety brands.',
  notes=['Weight: ADS is 200 lbs (placeholder); ANC is 66 lbs. Change ADS to 66 to match ANC?',
   'Price: ADS $3,795 / compare-at $5,060 = same as ANC. No change.',
