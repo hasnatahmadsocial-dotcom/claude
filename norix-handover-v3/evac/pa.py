@@ -113,7 +113,7 @@ add(code='750H',tab='ADS - 750H Evac+Chair Emergency Stair Chair',handle='evac-c
  series=EVAC_ADS_SERIES,
  mt='Evac+Chair 750H Emergency Stair Chair with Carry Handles',
  cur_mt='Evac+Chair 750H Evacuation Stair Chair | American Detention Supplies',
- md=f'Evac+Chair 750H is a 500 lb capacity emergency stair chair with self-braking tracks for one-officer descent and carry handles for taking a passenger upstairs. {SHOP}',
+ md=f'Evac+Chair 750H is a 500 lb capacity emergency stair chair with self-braking tracks and carry handles for going up the stairs. {SHOP}',  # Dec 14: shortened to 160 (doc tab has the 192 version)
  cur_md='Government GSA pricing on Evac-Chair evacuation chairs and accessories and other top workplace safety brands.',
  notes=['Weight: ADS is 200 lbs (placeholder); ANC is 41 lbs. Change ADS to 41 to match ANC?',
   'Price: ADS $2,350 with NO compare-at. ANC now has compare-at $3,133.00 (your "same discount" answer, Dec 10). Add $3,133.00 on ADS too?',
@@ -273,6 +273,10 @@ add(code='REX DCS/CF',tab='ADS - REX DCS/CF Correctional Stretcher',handle='rex-
 
 # Andrew (doc HL, seen Dec 14): every ADS meta title ends ' at American Detention Supplies'; the theme's duplicate site name is an error his developer will remove.
 for _d in P: _d['mt']+=' at American Detention Supplies'
+# Shopify keeps 70 chars of the SEO title, so the part before ' at American Detention Supplies' is max 39 (Dec 14).
+MT70={'300H':'Evac+Chair 300H Evacuation Stair Chair','750H':'Evac+Chair 750H Emergency Stair Chair'}
+for _d in P:
+    if _d['code'] in MT70: _d['mt']=MT70[_d['code']]+' at American Detention Supplies'
 
 def content(d):
     url=DA+d['handle']; anc=AA+d['handle']
