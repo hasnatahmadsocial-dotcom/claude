@@ -1230,4 +1230,5 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
   - fcsafety.com has separate product pages, but the R50 and MW50-MW100 tech sheets are combined.
 - Recommendation: MW 6 pages -> 1 (Length + Rope options); R50 3 -> 1; TP7/TP9 keep separate (500/mo + 150/mo primaries); kits G/SS pairs 6 -> 3; WL unchanged. 18 pages -> 8. Alternative: MW split by length (2 pages).
 - Open for Andrew (in the tab): redirects/URL to keep (R50G and S50G-M7 handles say galvanized), Google Shopping variant titles (Ricky), variant spec table.
+- Dec 14: tab rewritten in Zeemal's voice to Andrew ("your question", "if you agree"; 7 replaceAllText, no "Andrew" left in the tab). Verified 54/54 OK.
 - Waiting for Zeemal/Andrew. Do not merge, unpublish or redirect anything.

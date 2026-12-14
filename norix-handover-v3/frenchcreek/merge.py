@@ -1,7 +1,7 @@
 # French Creek merge research tab (FC copy doc). Facts checked Dec 14, 2026. Recommendations only: nothing merged or published.
 ANC='https://www.anchortex.com/products/'
 C=[('h1','French Creek Merge Research'),
- ('p','Checked December 14, 2026, for Andrew\'s question: should we merge the 50 ft and 100 ft models, the G / SS / T rope versions, and the TP7 and TP9? Sources: the manufacturer website (fcsafety.com), retailer product pages (read directly where the site allowed it), web search results, and our own Gemtor pages. Nothing has been merged or published. These are suggestions for Andrew and Ricky to decide.'),
+ ('p','Checked December 14, 2026, for your question: should we merge the 50 ft and 100 ft models, the G / SS / T rope versions, and the TP7 and TP9? Sources: the manufacturer website (fcsafety.com), retailer product pages (read directly where the site allowed it), web search results, and our own Gemtor pages. Nothing has been merged or published. These are suggestions for you and Ricky to decide.'),
 
  ('h2','1. Short answer'),
  ('b1','**MW winches (6 pages):** merge into 1 page with 2 options, Length (50 ft, 100 ft) and Rope (Galvanized, Stainless Steel, Technora). 6 variants is not too unwieldy with 2 dropdowns.'),
@@ -42,14 +42,14 @@ C=[('h1','French Creek Merge Research'),
  ('b1','**Duplicate content:** the separate pages are very similar (same winch, different rope or length). One stronger page avoids near-duplicate copy across 6 winch pages.'),
 
  ('h2','5. Things to check before any merge'),
- ('n1','**Live pages:** the TP7, S50G-M7 and R50G samples are already published with the new copy. The other 15 products are still published with the old copy. Merging means hiding the merged-away products and adding 301 redirects from their URLs to the main page. URL changes need Andrew.'),
- ('n1','**Which URL to keep:** for R50 and S50-M7, keeping the live R50G and S50G-M7 URLs means no redirect for the sample pages. But those handles say "galvanized", so the page title would no longer match the handle. Andrew to decide: keep the handle, or change it and redirect.'),
+ ('n1','**Live pages:** the TP7, S50G-M7 and R50G samples are already published with the new copy. The other 15 products are still published with the old copy. Merging means hiding the merged-away products and adding 301 redirects from their URLs to the main page. URL changes need your OK.'),
+ ('n1','**Which URL to keep:** for R50 and S50-M7, keeping the live R50G and S50G-M7 URLs means no redirect for the sample pages. But those handles say "galvanized", so the page title would no longer match the handle. Please decide: keep the handle, or change it and redirect.'),
  ('n1','**Google Shopping:** Ricky noted R50G as the top Shopping product and S50G-M7 as the second. Each variant should still be sent to Google as its own item, so each SKU keeps a Shopping listing. Ricky should confirm the variant titles in the feed (model and rope type in each).'),
  ('n1','**Specs that change by variant:** price, weight (MW: 20 lb for 50 ft, 30 lb for 100 ft) and rope tensile strength (G 4,200 lb, SS 3,600 lb, T 5,600 lb from the R50 tech sheet). A merged page needs a small table for these.'),
  ('n1','**SKUs:** keep the current SKUs as the variant SKUs (F600744 to F600761). No new SKUs.'),
  ('n1','**S50G-7 and R50G-TP7:** both are a TP7 with an R50G. The R50G-TP7 adds the #204 carry bag. They could also be merged, but they are separate products on the French Creek site and have different keywords, so we suggest keeping them apart.'),
 
- ('h2','6. Suggested page list (if Andrew agrees)'),
+ ('h2','6. Suggested page list (if you agree)'),
  ('n1','**French Creek MW Series Winch:** MW50G, MW50SS, MW50T, MW100G, MW100SS, MW100T (6 variants). Primary: confined space winch.'),
  ('n1','**French Creek R50 Series 3-Way Rescue Lifeline:** R50G, R50SS, R50T (3 variants). Primary: confined space lifeline.'),
  ('n1','**French Creek TP7 7-Foot Tripod:** no change (live). Primary: confined space tripod.'),
@@ -58,6 +58,6 @@ C=[('h1','French Creek Merge Research'),
  ('n1','**French Creek R50-TP7 7-Foot Tripod Set with Carry Bag:** R50G-TP7, R50SS-TP7 (2 variants). Primary: 7 foot tripod.'),
  ('n1','**French Creek S50-M7 Confined Space Rescue System:** S50G-M7, S50SS-M7 (2 variants). Primary: confined space rescue kit.'),
  ('n1','**French Creek WL-10 Web Access Ladder:** no change. Primary: web access ladder.'),
- ('p','**Other option:** if Andrew finds 6 winch variants too many, split the winches by length (Andrew\'s first idea): MW 50 ft (3 variants) and MW 100 ft (3 variants). "Confined space winch" would then go on one of the two pages only, and the other page would need its own keyword.'),
+ ('p','**Other option:** if you find 6 winch variants too many, split the winches by length (your first idea): MW 50 ft (3 variants) and MW 100 ft (3 variants). "Confined space winch" would then go on one of the two pages only, and the other page would need its own keyword.'),
  ('p','**Documentation:** the 15 tabs in this doc are written as separate pages. If merges are agreed, the merged pages will need new tabs (built from these), and the R50G and S50G-M7 samples will need updates. No change has been made yet.'),
 ]
