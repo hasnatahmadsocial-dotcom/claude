@@ -1251,3 +1251,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
   - R50T Tripod Systems bullet: reads "French Creek tripod systems combine the R50T with a tripod and work winch [this does not have a SKU but is easy to do]". The plain text differs from our source ("use the R50G or the R50SS; the R50T is sold on its own").
   - MW50G, MW50SS, MW50T and S50G-7 photos: "yes".
   - He is probably still going. None of these marks has been applied yet.
+- Dec 14: Zeemal pasted CP11 into the ORIGINAL Norix doc as tab t.pc9uduyy2zkb. Checked: 84/84 paragraphs identical to the copy doc (text, style and bullets). Snapshot norix-dec14/doc/norix_orig_dec14_cp11.json.
