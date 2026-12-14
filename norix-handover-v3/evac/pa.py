@@ -271,6 +271,63 @@ add(code='REX DCS/CF',tab='ADS - REX DCS/CF Correctional Stretcher',handle='rex-
   'Images: 7 images, same as ANC. No change.',
   'Collections: links go to the ADS Evacuation Chairs & Stretchers and Restraints collections.'])
 
+
+# ADS 500H (Dec 14, step 3 of Andrew's message "make the ADS version of 500H"): new product on ADS. Facts = ANC EVAC-P500.html (pe19.py, Andrew's marks).
+EVAC_ADS_SERIES_500=EVAC_ADS_SERIES[:4]+[('b1','**500H:** Bariatric chair with a 500 lb capacity and a front grip handle for a second officer')]+EVAC_ADS_SERIES[4:]
+add(code='500H',tab='ADS - 500H Evac+Chair Bariatric Evacuation Chair',handle='evac-chair-500h-bariatric-evacuation-chair',anc='EVAC-P500',
+ ads_id='(new)',brand='EVAC',no_mt_note=True,url_label=' (suggested, page not created yet)',anc_date='Dec 14',
+ h1='Evac+Chair 500H Bariatric Evacuation Stair Chair',cur_h1='(new product on ADS, no page yet)',
+ sub='500 lb Capacity Stair Chair for Jails, Prisons, and Detention Centers, with a Front Grip Handle So Two Officers Can Bring a Heavier Person Down the Stairs',
+ cur_sub='(new product on ADS)',
+ intro=['The **Evac+Chair 500H** is the bariatric chair in the Evac+Chair line, rated for passengers up to 500 lbs. In jails, prisons, and detention centers, it gives staff a safe way to bring a heavy, injured, or elderly inmate down the stairs when the elevators are out of service, without anyone carrying the person.',
+  'One officer guides the chair down on its self-braking tracks. For a bariatric passenger, Evac+Chair recommends a second officer, who steadies the chair from the front with the fold-away grip handle and footrest. The 500H handles steep stairwells from 28° to 45°, folds flat, and hangs on the wall next to the stairs.'],
+ bullets=['**Staffing:** One officer going down; a second officer can help from the front, as Evac+Chair recommends for bariatric passengers',
+  '**Braking Tracks:** Reinforced, self-braking Evac+Track friction tracks slow the chair on every step',
+  '**Stairs:** Steep stairwells from 28° to 45°; for going down only',
+  '**Seat:** Flat seat (side panels zipped) or hammock seat (panels released and fastened underneath), set each time',
+  '**Front Grip and Footrest:** Fold away when they are not needed',
+  '**Passenger Straps:** 4 quick-release belts for the head, chest, thighs, and feet, plus an over-thigh strap that works with either seat',
+  '**Head Restraint:** Adjustable, to keep the passenger’s head still',
+  '**Handle:** Adjustable, for opening the chair and folding it away',
+  '**Wheels:** Heavy duty wheels for rough ground, with rear wheel locks',
+  '**Reflective Decals:** Help staff spot the chair in smoke or low light',
+  '**Capacity:** 500 lbs',
+  '**Chair Weight:** 29 lbs',
+  '**Folded:** 20”W×9”D×45”H',
+  '**Mounting:** Folds flat and hangs on the wall with the brackets supplied',
+  '**Registration:** FDA registered',
+  '**ADA:** Goes beyond the fire safety requirements and emergency response guidelines set to support the Americans with Disabilities Act',
+  '**In the Box:** 4 passenger belts; photoluminescent sign; wall brackets; dust cover; user guide',
+  '**Warranty:** Lifetime manufacturer’s warranty',
+  '**Origin:** Designed in the United States'],
+ models=['**500H – Bariatric Evacuation Chair:** 29 lbs, 500 lb capacity, flat or hammock seat, one or two staff members',
+  '**310 – Comfy Seat (option):** Cushion that clips onto the seat, with leg straps, to make the ride more comfortable']+OPTS,
+ apps=evac_apps('The 500H is for correctional buildings with stairs, where a heavier person may need to be brought down during a fire, a power failure, or another emergency.',
+  ['Jails, prisons, and detention centers with multi-level housing units',
+   'Infirmaries, medical units, and long-term care wings above the ground floor',
+   'Housing for older inmates or inmates with limited mobility',
+   'Courthouses, sheriff’s offices, and administration buildings, for staff and visitors']),
+ faq=[('h3','[H2] Frequently Asked Questions'),
+  ('p','**Is the 500H a bariatric evacuation chair?**'),
+  ('p','Yes. It is rated for passengers up to 500 lbs, 100 lbs more than the 300H.'),
+  ('p','**How many officers does the 500H need?**'),
+  ('p','One can guide it down the stairs. With a bariatric passenger, Evac+Chair recommends a second officer at the front grip handle.'),
+  ('p','**Can the 500H take someone up the stairs?**'),
+  ('p','No, it is made for going down. For moving people up the stairs, look at the 750H, which can be carried, or the battery powered Power 800 and Power 900.')],
+ series=EVAC_ADS_SERIES_500,
+ mt='Evac+Chair 500H Bariatric Stair Chair',
+ cur_mt='(new product on ADS)',
+ md=f'Evac+Chair 500H is a 500 lb capacity bariatric evacuation chair with a front grip handle for a second officer on the stairs. {SHOP}',
+ cur_md='(new product on ADS)',
+ notes=['New product on ADS (no page yet). Suggested URL handle, same as ANC: evac-chair-500h-bariatric-evacuation-chair.',
+  'SKU: the other ADS Evac+Chair pages use "ADS-" plus the ANC SKU (ADS-E601401 for the 300H, ADS-E601106 for the 750H). Use ADS-E601258 for the 500H?',
+  'Price: ANC is $2,021.25 / compare-at $2,695. Use the same on ADS, like the other 4 ADS chairs?',
+  'Weight: 29 lbs (same as ANC).',
+  'Image: the same 1920×1080 stairwell photo as ANC, no alt text. Vendor Evac+Chair; collection Evacuation Chairs & Stretchers.',
+  '"Jails, prisons, and detention centers" is used here (subtitle, intro, Applications), as you asked on the 500H tab ("Let’s use these keywords only on the ADS version").',
+  'Meta title: Shopify keeps only 70 characters of the SEO title, so the part before " at American Detention Supplies" is kept short (same on the other 4 ADS chair pages).',
+  'Once the 500H is live on ADS, add a "500H" line to the "Evac+Chair models at American Detention Supplies" list on the 300H, 750H, Power 800, and Power 900 ADS pages?'])
+
 # Andrew (doc HL, seen Dec 14): every ADS meta title ends ' at American Detention Supplies'; the theme's duplicate site name is an error his developer will remove.
 for _d in P: _d['mt']+=' at American Detention Supplies'
 # Shopify keeps 70 chars of the SEO title, so the part before ' at American Detention Supplies' is max 39 (Dec 14).
@@ -281,9 +338,9 @@ for _d in P:
 def content(d):
     url=DA+d['handle']; anc=AA+d['handle']
     p=[('h1',f"{d['h1']} (American Detention Supplies)"),
-       ('p',f"**Product URL:** [{url}]({url})"),
+       ('p',f"**Product URL{d.get('url_label','')}:** [{url}]({url})"),
        ('p',f"**Same product on ANC:** [{anc}]({anc})"),
-       ('p','**Facts:** taken from the ANC page as published on Dec 10 (your answers applied). The wording is new, written for jails, prisons, and detention centers, so the two sites do not repeat each other.'),
+       ('p',f"**Facts:** taken from the ANC page as published on {d.get('anc_date','Dec 10')} (your answers applied). The wording is new, written for jails, prisons, and detention centers, so the two sites do not repeat each other."),
        ('h2','Recommended H1 and Subtitle'),('p',f"**H1:** {d['h1']}"),('p',f"**Current H1:** {d['cur_h1']}"),
        ('p',f"**Subtitle:** {d['sub']}"),('p',f"**Current subtitle:** {d['cur_sub']}"),
        ('h2','Revised Product Description'),('p','Headings marked [H2] should be set as H2 on the page.')]
@@ -292,7 +349,7 @@ def content(d):
     p+=d['apps']+d['faq']+d['series']
     p+=[('h2','Meta Title and Description'),('p',f"**Meta title ({len(d['mt'])} characters):** {d['mt']}"),('p',f"**Current meta title:** {d['cur_mt']}"),
         ('p',f"**Meta description ({len(d['md'])} characters):** {d['md']}"),('p',f"**Current meta description ({len(d['cur_md'])} characters):** {d['cur_md']}")]
-    notes=['ADS meta title has no site name, because the ADS theme adds "AmericanDetentionSupplies" to every page title (the current ADS meta titles also type "| American Detention Supplies", so the name shows twice).']+d['notes']
+    notes=([] if d.get('no_mt_note') else ['ADS meta title has no site name, because the ADS theme adds "AmericanDetentionSupplies" to every page title (the current ADS meta titles also type "| American Detention Supplies", so the name shows twice).'])+d['notes']
     p.append(('h2','Notes and Questions')); p+=[('n1',x) for x in notes]
     return p
 
