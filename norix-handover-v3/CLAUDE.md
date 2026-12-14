@@ -1232,3 +1232,22 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Open for Andrew (in the tab): redirects/URL to keep (R50G and S50G-M7 handles say galvanized), Google Shopping variant titles (Ricky), variant spec table.
 - Dec 14: tab rewritten in Zeemal's voice to Andrew ("your question", "if you agree"; 7 replaceAllText, no "Andrew" left in the tab). Verified 54/54 OK.
 - Waiting for Zeemal/Andrew. Do not merge, unpublish or redirect anything.
+
+## FC "APPLICATIONS" HEADING CHANGED IN THE MAIN FC DOC (Dec 14, Zeemal: "Please change in main doc")
+- Zeemal sent the main FC doc 12K06XAl0rT5KooOTYXkghXy3wMJdZ1W0jyPA6L9A660 and asked for the change there. This is the ONLY edit allowed so far; otherwise it is still read only (use the HTML export).
+- Andrew's rule (Dec 14): "Applications" is the standard heading. In all 18 product tabs the use-case H2 became "[H2] <keyword> Applications". Examples: "Confined Space Tripod Applications", "French Creek MW50G Applications", "7 Foot Tripod Rescue Set Applications".
+  - Done with 18 replaceAllText calls, each changing exactly 1 occurrence.
+  - Export diff: only those 18 lines changed, and they are still h3.
+  - Before/after exports are saved in frenchcreek/doc/main_fc_dec14_*_apps.html.
+  - pfc.py and pfc2.py were updated to match.
+  - The copy doc was NOT changed (it still says "Where … Is Used" / "… Uses").
+- The live TP7, S50G-M7 and R50G pages still show the old heading. A Shopify update is needed later.
+- Paste check: Zeemal has pasted all 15 new tabs plus Competitor Research and Merge Research into the main doc.
+  - The text matches the copy doc, except where Andrew made marks.
+  - The 3 samples and the Collection tab differ from the copy doc because of Andrew's Dec 10 edits.
+- ANDREW IS ALREADY MARKING THE NEW TABS in the main doc (seen Dec 14):
+  - WL-10: struck "polyester webbing, fiberglass rungs, and" in the MD; "FC Safety" brand-name note: "no"; weight note: "10"; WL-20..50 lengths note: "yes".
+  - R50SS and R50T photos: "Add or replace if the new photo is better".
+  - R50T Tripod Systems bullet: reads "French Creek tripod systems combine the R50T with a tripod and work winch [this does not have a SKU but is easy to do]". The plain text differs from our source ("use the R50G or the R50SS; the R50T is sold on its own").
+  - MW50G, MW50SS, MW50T and S50G-7 photos: "yes".
+  - He is probably still going. None of these marks has been applied yet.
