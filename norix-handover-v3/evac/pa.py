@@ -271,6 +271,9 @@ add(code='REX DCS/CF',tab='ADS - REX DCS/CF Correctional Stretcher',handle='rex-
   'Images: 7 images, same as ANC. No change.',
   'Collections: links go to the ADS Evacuation Chairs & Stretchers and Restraints collections.'])
 
+# Andrew (doc HL, seen Dec 14): every ADS meta title ends ' at American Detention Supplies'; the theme's duplicate site name is an error his developer will remove.
+for _d in P: _d['mt']+=' at American Detention Supplies'
+
 def content(d):
     url=DA+d['handle']; anc=AA+d['handle']
     p=[('h1',f"{d['h1']} (American Detention Supplies)"),
