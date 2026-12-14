@@ -160,7 +160,7 @@ add(code='Power 800',tab='ADS - Power 800 Evac+Chair Battery Stair Chair',handle
  series=EVAC_ADS_SERIES,
  mt='Evac+Chair Power 800 Battery-Powered Stair Climbing Chair',
  cur_mt='Evac+Chair Power 1-800 Battery Stair Chair - Emergency Evacuation or Daily Care | American Detention Supplies',
- md=f'Evac+Chair Power 800 is a battery-powered stair chair that takes a seated passenger up or down the stairs with one staff member, for evacuations and daily moves. {SHOP}',
+ md=f'Evac+Chair Power 800 is a battery-powered stair chair that lets one staff member move a seated person up or down the stairs. {SHOP}',  # Dec 14: shortened to 158 (doc tab has the 195 version)
  cur_md='Government GSA pricing on Evac-Chair evacuation chairs and accessories and other top workplace safety brands.',
  notes=['Title: you asked to remove "1-" from all part numbers. The current ADS title, subtitle, and meta title say "Power 1-800"; the new H1 is "Power 800" (same as ANC). The URL already says power-800 (no change).',
   'Weight: ADS is 200 lbs (placeholder); ANC is 66 lbs. Change ADS to 66 to match ANC?',
@@ -274,7 +274,7 @@ add(code='REX DCS/CF',tab='ADS - REX DCS/CF Correctional Stretcher',handle='rex-
 # Andrew (doc HL, seen Dec 14): every ADS meta title ends ' at American Detention Supplies'; the theme's duplicate site name is an error his developer will remove.
 for _d in P: _d['mt']+=' at American Detention Supplies'
 # Shopify keeps 70 chars of the SEO title, so the part before ' at American Detention Supplies' is max 39 (Dec 14).
-MT70={'300H':'Evac+Chair 300H Evacuation Stair Chair','750H':'Evac+Chair 750H Emergency Stair Chair'}
+MT70={'300H':'Evac+Chair 300H Evacuation Stair Chair','750H':'Evac+Chair 750H Emergency Stair Chair','Power 800':'Evac+Chair Power 800 Stair Chair'}
 for _d in P:
     if _d['code'] in MT70: _d['mt']=MT70[_d['code']]+' at American Detention Supplies'
 
