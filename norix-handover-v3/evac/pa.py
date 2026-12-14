@@ -66,7 +66,7 @@ add(code='300H',tab='ADS - 300H Evac+Chair Evacuation Stair Chair',handle='evac-
  series=EVAC_ADS_SERIES,
  mt='Evac+Chair 300H Lightweight Evacuation Stair Chair',
  cur_mt='Evac+Chair 300H Evacuation Stair Chair | American Detention Supplies',
- md=f'Evac+Chair 300H is a 19 lb evacuation stair chair with a 400 lb capacity that lets one officer bring a person with limited mobility down the stairs. {SHOP}',
+ md=f'Evac+Chair 300H is a 19 lb, 400 lb capacity evacuation stair chair that lets one officer move a person down the stairs. {SHOP}',  # Dec 14: shortened to 153 (Zeemal: too long; doc tab has the 182 version)
  cur_md='Government GSA pricing on Evac-Chair evacuation chairs and accessories and other top workplace safety brands.',
  notes=['Weight: ADS is 200 lbs (placeholder); ANC is 19 lbs. Change ADS to 19 to match ANC?',
   'Price: ADS $1,595 / compare-at $2,127 = same as ANC. No change.',
