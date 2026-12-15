@@ -1,0 +1,54 @@
+20PFR
+20PFR
+
+
+Product Description
+Schaefer OSHA compliant circulation fans meet all OSHA safety regulation while
+delivering maximum airflow. These 2-speed fans have the versatility to be mounted
+on a ceiling, wall, pedestal or cart, which makes them the ideal cooling solution for
+any commercial, industrial or agricultural facility.
+Features
+Matched direct drive motors and blades for highest achievable levels of airflow,
+rated up to 12,000 cfm
+
+Powder coated steel guards for corrosion resistant and durability
+
+Energy efficient designed for additional cost savings, draws as little as 1.6 amps
+
+Thermally protected, heavy-duty, maintenance free, 2-speed motors for long life
+
+Two year warranty
+
+Made in the USA
+
+
+Specifications
+
+
+  Blade Color               Metallic            Frequency (hz)              60          Speed Control         No
+                                                                                        Compatible?
+  Brand                    Schaefer             Guard Color                White
+                                                                                        Cfm (low)            3000
+  Cfm (free Air)             4050               Mount Type               Pedestal
+                                                Included                                Cfm Range (free   2501 - 5000
+  Rpm 60 Hz               1000-1200                                                     Air)
+  Motor                                         Nameplate                 2.9/1.6
+                                                Amps                                    Cord Length           10
+  Drive                     Direct                                                      (feet)
+                                                Number Of                    3
+  Enclosure                  TEAO               Wings                                   Fixed Or           Portable
+  Phase                        1                                                        Portable
+                                                Power (hp)                  1/4
+  Speeds                       2                                                        Guard Material      Powder
+                                                Switch                  On product                        Coated Steel
+  Vfd Compatible              No                Voltage                     115         Oscillating           No
+  Cord                    Included -            Blade Material          Aluminum
+                            Wired                                                       Thermal               Yes
+                                                Cfm (high)                 4050         Protection
+  Diameter                    20
+  (inches)                                      Cfm Calculation         ANSI/AMCA       Country Of            US
+                                                Standard                 Standard       Origin
+  Fan Diameter                20                                          230-99
+  Range (inches)                                                                        Guard Spacing      1/2 OSHA
+                                                Product Color              White        (inches)
+

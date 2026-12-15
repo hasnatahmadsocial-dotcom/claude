@@ -1,0 +1,66 @@
+24CFO-HL
+24CFO-HL
+
+
+Product Description
+For spot cooling in atmospheres containing flammable or explosive vapors, gases,
+or dusts. Fans have a spark proof design to minimize the potential for the fan being
+the ignition source of a fire or an explosion in a hazardous location. Motors are UL
+Listed for Class I, Division I, Groups C & D, and Class 2, Division 1, Groups E, F, & G
+for flammable vapors and combustible dust environments. The fans meet OSHA
+safety regulations while delivering maximum air flow in a wide range of hazardous
+location applications.
+Features
+Non-sparking aluminum blades for increased safety
+
+Powder coated steel guards for corrosion resistance and durability
+
+Thermally protected, heavy-duty, maintenance free, 1 speed motor for performance
+
+Matched high quality motors and blades for maximum airflow
+
+Must be hardwired; cord not included
+
+Two year warranty
+
+
+Specifications
+
+
+  Air Velocity (@             TBD               Guard Color                 Black         Cfm Calculation   ANSI/AMCA
+  10')                                                                                    Standard           Standard
+                                                Insulation Class              B                               230-99
+  Blade Color               Metallic
+                                                Nameplate                  9.8/4.9        Product Color        Black
+  Brand                    Schaefer             Amps
+                                                                                          Speed Control         No
+  Cfm (free Air)             7980               Number Of                     3           Compatible?
+                                                Wings
+  Drive                      Direct                                                       Blade Pitch           14
+                                                Power (hp)                   1/2          (degrees)
+  Enclosure                  TEFC
+                                                Product                     TBD           Cfm Range (free   5001 - 10000
+  Phase                        1                Dimensions (l X                           Air)
+  Speeds                       1                W X H Inches)
+                                                                                          Distinguishing    Hazardous
+  Vfd Compatible              No                Product Net                  50           Feature            Location
+                                                Weight (lbs)                                                  Rated
+  Cfm/watt (free              7.24
+  Air)                                          Performance                 0762          Fixed Or             Fixed
+                                                Test #                                    Portable
+  Cord                   Not included
+                                                Switch                  Not included      Guard Material      Powder
+  Diameter                     24                                                                           Coated Steel
+  (inches)                                      Voltage                 115/208-230
+                                                Maximum Rpm                 1725          Mount Type        WMTA24-B,
+  Frequency (hz)               60                                                         Recommended       VS24FMT,
+                                                Air Velocity (@ 5           TBD                             VS2430FP
+                                                Times Diameter)
+                                                                                          Oscillating           No
+Blade Material   Aluminum   Thermal           Yes
+                            Protection
+                            Country Of        US
+                            Origin
+                            Guard Spacing   1/2 OSHA
+                            (inches)
+

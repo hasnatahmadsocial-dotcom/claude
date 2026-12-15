@@ -1,0 +1,61 @@
+30CFO-HL
+30CFO-HL
+
+
+Product Description
+For spot cooling in atmospheres containing flammable or explosive vapors, gases,
+or dusts. Fans have a spark proof design to minimize the potential for the fan being
+the ignition source of a fire or an explosion in a hazardous location. Motors are UL
+Listed for Class I, Division I, Groups C & D, and Class 2, Division 1, Groups E, F, & G
+for flammable vapors and combustible dust environments. The fans meet OSHA
+safety regulations while delivering maximum air flow in a wide range of hazardous
+location applications.
+Features
+Non-sparking aluminum blades for increased safety
+
+Powder coated steel guards for corrosion resistance and durability
+
+Thermally protected, heavy-duty, maintenance free, 1 speed motor for performance
+
+Matched high quality motors and blades for maximum airflow
+
+Must be hardwired; cord not included
+
+Two year warranty
+
+Made in the USA
+
+
+Specifications
+
+
+  Air Velocity (@             TBD               Guard Color                 Black         Product Color        Black
+  10')
+                                                Nameplate                  9.8/4.9        Speed Control         No
+  Blade Color               Metallic            Amps                                      Compatible?
+  Brand                    Schaefer             Number Of                     3           Blade Pitch            9
+                                                Wings                                     (degrees)
+  Cfm (free Air)             10670
+                                                Power (hp)                   1/2          Cfm Range (free     10001 -
+  Drive                      Direct                                                       Air)                 15000
+                                                Product                     TBD
+  Enclosure                  TEFC               Dimensions (l X                           Distinguishing    Hazardous
+  Phase                        1                W X H Inches)                             Feature            Location
+                                                                                                              Rated
+  Speeds                       1                Product Net                  68
+                                                Weight (lbs)                              Fixed Or             Fixed
+  Vfd Compatible              No                                                          Portable
+                                                Switch                  Not included
+  Cord                   Not included                                                     Guard Material      Powder
+                                                Voltage                 115/208-230                         Coated Steel
+  Diameter                     30
+  (inches)                                      Maximum Rpm                 1725          Mount Type        WMTA30-B,
+                                                Air Velocity (@ 5           TBD           Recommended       VS30FMT,
+  Frequency (hz)               60                                                                           VS2430FP
+                                                Times Diameter)
+                                                Blade Material           Aluminum         Oscillating           No
+                                                                                          Country Of            US
+Cfm Calculation   ANSI/AMCA   Origin
+Standard           Standard   Guard Spacing   1/2 OSHA
+                    230-99    (inches)
+
