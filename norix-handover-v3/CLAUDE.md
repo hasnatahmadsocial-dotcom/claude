@@ -1296,3 +1296,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Zeemal Dec 15: she set the ADS 500H to DRAFT herself (explains the 404). Storefront checks can't see drafts; check again once it's Active.
 - Zeemal Dec 15: ADS 500H stays DRAFT until Andrew approves. Model-list update on the 4 ADS chair pages waits too. Message for Andrew given (approve 500H draft + DCS/CF price 3285 vs 3275).
 - Dec 15: ANC 500H re-checked live = pass (review + sweep; E601258 2021.25/2695 29 lb, 1 image, vendor Evac+Chair, tag Evacuation Chairs, in collection; H1 en dash 0 expected). Zeemal: ADS DCS/CF price must MATCH ANC -> set 4 variants 3285 -> 3275 (her decision; tell Andrew).
+- Dec 15: ADS DCS/CF price 3285 -> 3275 on all 4 variants LIVE (2nd save), matches ANC; check.py pass. After copy ads/evac/live/<h>.after-dec15-price.json. Tell Andrew (message given).
