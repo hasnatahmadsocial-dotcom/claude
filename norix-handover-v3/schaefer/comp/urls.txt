@@ -1,0 +1,17 @@
+pt_vk36 https://penntoolco.com/versa-kool-36-deep-guard-circulation-fan-vk36
+nz_vk36 https://netzerotools.com/products/schaefer-vk36-versa-kool-circulation-air-fan-yoke-mount-36-inch
+gi_vkm36 https://www.globalindustrial.com/p/36-mobile-drum-fan-vkm36-115-230v-11700-cfm
+ul_vkm36 https://www.uline.com/Product/Detail/H-7125/Warehouse-Fans/Versa-Kool-Drum-Fan-36
+pt_vkm36o https://penntoolco.com/versa-kool-36-mobile-spot-cooler-fan-vkm36-o
+nz_vkm36o https://www.netzerotools.com/Schaefer-VKM36-O-Versa-Kool-Mobile-Drum-Fan
+ct_vkm36o https://www.contractortool.com/products/schaefer-vkm36-o-36-versa-kool-mobile-spot-cooler-portable-drum-fan-with-osha-guard-made-in-usa-high-airflow-1-2-hp-11020cfm-white
+jjs_vkm36 https://www.jjstech.com/sch-vkm36.html
+pt_m12 https://www.penntoolco.com/master-12-confined-space-ventilator-mb-p1210-dc25/
+lt_m12 https://www.lighttoolsupply.com/master-12-confined-space-ventilator-mb-p1210-dc25
+tu_m12 https://toolup.com/products/master-mb-p1210-dc25-12-in-confined-space-ventilator-with-attachable-duct-canister-and-25-ft-ducting-1-kit
+nz_m12 https://netzerotools.com/products/schaefer-mb-p1210-dc25-blower-12-1-hp-115v-w-attachable-duct-canister-and-25-duct
+ul_m12 https://www.uline.com/Product/Detail/H-11023/Warehouse-Fans/Master-Confined-Space-Fan-12
+mo_m12 https://morelectricheating.com/fans-ventilation/confined-space-ventilators/master-8-and-12-confined-space-ventilator-with-attached-ducting-canister-all-in-one-unit
+sel_m12 https://selectumllc.com/i/schaefer-mb-p1210-dc25
+gi_vk243 https://www.globalindustrial.com/p/24-circulation-fan-vk24-3-w-guard-mount-1-2-hp-7750-cfm-230-460v
+pt_vk363 https://penntoolco.com/versa-kool-36-deep-guard-circulation-fan-vk36-3
