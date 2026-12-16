@@ -1606,5 +1606,13 @@
   "seo_title": "French Creek S50-M7 Confined Space Rescue Kit at Anchortex",
   "seo_desc": "French Creek S50-M7 is a confined space rescue kit with a TP7 aluminum tripod, an R50 3-way rescue lifeline, and an MW50 winch, with galvanized or stainless steel rope. Shop Anchortex.",
   "baseline": "baselines/frenchcreek/french-creek-s50-m7-confined-space-rescue-kit.after-merge.json"
+ },
+ {
+  "handle": "french-creek-tp9-9-foot-confined-space-rescue-tripod",
+  "html": "shopify-html/FC-TP9.html",
+  "subtitle": "Taller Portable Tripod with Telescoping Aluminum Legs and a 2-Point Steel Head for Entry and Rescue",
+  "seo_title": "French Creek 9-Foot Confined Space Rescue Tripod at Anchortex",
+  "seo_desc": "French Creek TP9 is a 9 ft aluminum confined space rescue tripod with telescoping legs, a 2-point steel head, and a 350 lb weight capacity for entry and rescue. Shop Anchortex.",
+  "baseline": "baselines/frenchcreek/french-creek-tp9-9-foot-confined-space-rescue-tripod.before-merge.json"
  }
 ]

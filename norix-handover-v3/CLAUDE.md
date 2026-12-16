@@ -19,6 +19,7 @@ Read this whole file before doing anything. It replaces handover v2. Everything 
 - **FC S50-7 PUBLISHED Dec 16 (14:15)**: review + sweep pass; F600756-01/-02, prices unchanged, 37 lb, 2 images (old + S50G-7 photo), old S50G-7 URL 301 -> new, in hub. Registry (200). Old S50SS-7 6236074672316 NOT deleted yet.
 - **FC R50-TP7 PUBLISHED Dec 16 (14:19)**: review + sweep pass; F600758-01/-02, prices unchanged, 37 lb, 2 images (old + tripod-with-bag photo), old URL 301 -> new, in hub. Registry (201). Old R50SS-TP7 6236074836156 NOT deleted yet.
 - **FC S50-M7 PUBLISHED Dec 16 (14:23)**: review + sweep pass; F600760-01/-02, prices unchanged, 37 lb, 3 images kept, old S50G-M7 URL 301 -> new, in hub. Registry: old S50G-M7 entry replaced (201). Old S50SS-M7 6236074967228 NOT deleted yet. ALL 5 MERGED PAGES LIVE. Old pages to delete after stock copy (10): MW50SS 6236073689276, MW50T 6236073722044, MW100G 6236073820348, MW100SS 6236074016956, MW100T 6236074115260, R50SS 6236074475708, R50T 6236074541244, S50SS-7 6236074672316, R50SS-TP7 6236074836156, S50SS-M7 6236074967228.
+- **FC TP9 PUBLISHED Dec 16 (14:25)**: review ISSUES none, sweep OK (F600755 660.38/695.14 37 lb, 1 image kept). Registry (202).
 - See the sections "FC MERGED TABS WRITTEN", "MAIN FC DOC CHECK Dec 16", "SCHAEFER / MASTER PROJECT" near the end.
 
 ## >>> START HERE (handover Nov 19, 2026) <<<
