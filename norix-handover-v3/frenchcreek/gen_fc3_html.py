@@ -1,10 +1,11 @@
 # Shopify description HTML for the 5 MERGED French Creek pages (pfc3.py = main FC doc text, verified Dec 16).
-# Usage: python3 -I gen_fc3_html.py <0 MW|1 R50|2 S50-7|3 R50-TP7|4 S50-M7> <out.html>
+# Usage: python3 -I gen_fc3_html.py <0 MW|1 R50|2 S50-7|3 R50-TP7|4 S50-M7|tp9|wl> <out.html>  (tp9/wl = single pages from pfc2.py)
 # b1 followed by b2 -> nested <ul> inside the b1 <li>.
 import re,html,sys,os
 OUT=os.path.abspath(sys.argv[2]); os.chdir(os.path.dirname(os.path.abspath(__file__)))
 g={'__file__':os.path.abspath('pfc3.py'),'__name__':'gen'}; exec(open('pfc3.py',encoding='utf-8').read(),g)
-d,c=g['PAGES3'][int(sys.argv[1])]
+a=sys.argv[1]
+d,c=g['PAGES3'][int(a)] if a.isdigit() else [x for x in g['PAGES2'] if x[0]['key']==a][0]
 def inl(s):
     s=html.escape(s,quote=False)
     s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'<a href="\2">\1</a>',s)

@@ -152,7 +152,7 @@ add2(key='wl',tab='WL-10 - French Creek Flexible Web Access Ladder',
   ('Can I make the ladder longer?','Yes. Several WL-10 ladders can be joined together with carabiners, or you can order a longer or custom length from French Creek through Anchortex.')),
  mt='French Creek Flexible Web Access Ladder - WL-10 at Anchortex',
  cur_mt='French Creek WL Flexible Web Access Ladder | Anchortex',
- md='French Creek WL-10 is a 10 ft flexible web access ladder with polyester webbing, fiberglass rungs, and a 310 lb working capacity for confined space access and rescue. Shop Anchortex.',
+ md='French Creek WL-10 is a 10 ft flexible web access ladder with a 310 lb working capacity for confined space access and rescue. Shop Anchortex.',  # Andrew Dec 14: struck 'polyester webbing, fiberglass rungs, and'
  cur_md=CUR_MD,
  notes=[KWN('Ricky\'s primary "web access ladder" is in the H1, the first sentence, a heading, an FAQ, the meta title, and the meta description. The secondary "flexible access ladder" (French Creek\'s own product name) is in the second paragraph. Ricky\'s note says to write for the product, so the copy follows the French Creek WL-10 page and tech sheet.'),
   'Research: search results for this term are mostly OSHA shipyard pages about access to confined spaces. Our current page is the only product page that comes up.',
