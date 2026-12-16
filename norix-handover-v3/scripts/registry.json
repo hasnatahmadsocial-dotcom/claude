@@ -1582,5 +1582,13 @@
   "seo_title": "Evac+Chair 500H Bariatric Evacuation Stair Chair at Anchortex",
   "seo_desc": "Evac+Chair 500H is a bariatric evacuation chair with a 500 lb capacity and a front grip handle for two-person evacuation down the stairs. Shop Anchortex.",
   "baseline": "baselines/evac/evac-chair-500h-bariatric-evacuation-chair.after-dec14.json"
+ },
+ {
+  "handle": "french-creek-mw-series-confined-space-winch",
+  "html": "shopify-html/FC-MW.html",
+  "subtitle": "MW Series Work Winch with a Friction Brake, in 50 Ft or 100 Ft Lengths with Galvanized Steel, Stainless Steel, or Technora® Rope",
+  "seo_title": "French Creek MW Series Confined Space Winch at Anchortex",
+  "seo_desc": "French Creek MW Series is a confined space winch with a friction brake, in 50 or 100 ft lengths with galvanized steel, stainless steel, or Technora rope. Shop Anchortex.",
+  "baseline": "baselines/frenchcreek/french-creek-mw-series-confined-space-winch.after-merge.json"
  }
 ]
