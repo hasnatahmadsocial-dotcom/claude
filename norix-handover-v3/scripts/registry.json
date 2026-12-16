@@ -1536,14 +1536,6 @@
   "baseline": "baselines/frenchcreek/french-creek-s50g-m7-confined-space-rescue-system-w-tripod-rescue-lifeline-winch.after-dec10.json"
  },
  {
-  "handle": "french-creek-r50g-r50-series-lifeline-w-50-feet-galvanized-steel-rope",
-  "html": "shopify-html/FC-R50G.html",
-  "subtitle": "R50 Series Self-Retracting Rescue Lifeline That Arrests a Fall, Then Raises or Lowers the Worker",
-  "seo_title": "French Creek 3-Way Confined Space Lifeline - R50G at Anchortex",
-  "seo_desc": "French Creek R50G is a 3-way confined space lifeline with 50 ft of galvanized steel rope that arrests a fall, then raises or lowers the worker for rescue. Shop Anchortex.",
-  "baseline": "baselines/frenchcreek/french-creek-r50g-r50-series-lifeline-w-50-feet-galvanized-steel-rope.after-dec10.json"
- },
- {
   "handle": "cortech-270-endurance-sync-chair",
   "html": "shopify-html/CT-SYNC270.html",
   "subtitle": "One-Piece Molded Durable Chair for Dayrooms and Lounges, with an Optional Ballast Door",
@@ -1590,5 +1582,13 @@
   "seo_title": "French Creek MW Series Confined Space Winch at Anchortex",
   "seo_desc": "French Creek MW Series is a confined space winch with a friction brake, in 50 or 100 ft lengths with galvanized steel, stainless steel, or Technora rope. Shop Anchortex.",
   "baseline": "baselines/frenchcreek/french-creek-mw-series-confined-space-winch.after-merge.json"
+ },
+ {
+  "handle": "french-creek-r50-series-3-way-rescue-lifeline",
+  "html": "shopify-html/FC-R50.html",
+  "subtitle": "Self-Retracting Rescue Lifeline with 50 Ft of Galvanized Steel, Stainless Steel, or Technora® Rope That Arrests a Fall, Then Raises or Lowers the Worker",
+  "seo_title": "French Creek R50 3-Way Confined Space Lifeline at Anchortex",
+  "seo_desc": "French Creek R50 Series is a 3-way confined space lifeline with 50 ft of galvanized steel, stainless steel, or Technora rope. It arrests a fall, then raises or lowers the worker. Shop Anchortex.",
+  "baseline": "baselines/frenchcreek/french-creek-r50-series-3-way-rescue-lifeline.after-merge.json"
  }
 ]
