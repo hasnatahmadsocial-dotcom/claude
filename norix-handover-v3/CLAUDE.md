@@ -6,6 +6,7 @@ Read this whole file before doing anything. It replaces handover v2. Everything 
 - ADS Evac: DONE. ADS 500H live; "Applications in Correctional Facilities" heading live on all 6 ADS Evac/REX pages.
 - French Creek MERGE: 5 merged tabs are in the MAIN FC doc (verified = frenchcreek/pfc3.py). Andrew answered (MW100 +$60 price AND compare-at; R50-TP7 photo yes; he made redirects, deletes not done). NOTHING merged on the store yet (live4/). NEXT = Shopify sets for the 5 kept pages, one at a time (new handle + "Create URL redirect", variants option "Model" with -01.. SKUs, new copy/SEO, R50-TP7 photo), then Andrew deletes the 13 merged pages. Message to Andrew given Dec 16 (Zeemal sends it).
 - Schaefer batch 1: in the copy doc, waiting for Zeemal to paste into the main Schaefer doc + Andrew review.
+- Dec 16 (new container, export frenchcreek/doc/main_fc_dec16b.html; docs.google.com export works): Andrew ADDED on the MW tab: "I left the deletes for you to do. Also, please keep the current inventory levels." -> WE (Zeemal) delete the merged pages after the kept pages are live, and each new variant gets the old page's inventory quantity (copy in admin BEFORE deleting). Pages to delete = 10 (MW 5, R50 2, S50-7 1, R50-TP7 1, S50-M7 1), NOT 13. Redirect notes: MW 5, R50 2, S50-7 1, R50-TP7 1 done; S50-M7 tab has no note (S50SS-M7 redirect not confirmed). 5 new handles still 404; no other new marks.
 - See the sections "FC MERGED TABS WRITTEN", "MAIN FC DOC CHECK Dec 16", "SCHAEFER / MASTER PROJECT" near the end.
 
 ## >>> START HERE (handover Nov 19, 2026) <<<
