@@ -1590,5 +1590,13 @@
   "seo_title": "French Creek R50 3-Way Confined Space Lifeline at Anchortex",
   "seo_desc": "French Creek R50 Series is a 3-way confined space lifeline with 50 ft of galvanized steel, stainless steel, or Technora rope. It arrests a fall, then raises or lowers the worker. Shop Anchortex.",
   "baseline": "baselines/frenchcreek/french-creek-r50-series-3-way-rescue-lifeline.after-merge.json"
+ },
+ {
+  "handle": "french-creek-s50-7-tripod-rescue-system",
+  "html": "shopify-html/FC-S50-7.html",
+  "subtitle": "TP7 7-Foot Aluminum Tripod and R50 3-Way Rescue Lifeline with 50 Ft of Galvanized or Stainless Steel Wire Rope",
+  "seo_title": "French Creek S50-7 Tripod Rescue System at Anchortex",
+  "seo_desc": "French Creek S50-7 is a tripod rescue system with a TP7 7-foot aluminum tripod and an R50 3-way rescue lifeline with 50 ft of galvanized or stainless steel wire rope. Shop Anchortex.",
+  "baseline": "baselines/frenchcreek/french-creek-s50-7-tripod-rescue-system.after-merge.json"
  }
 ]
