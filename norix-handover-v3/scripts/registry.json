@@ -1528,14 +1528,6 @@
   "baseline": "baselines/frenchcreek/french-creek-tp7-7-foot-confined-space-rescue-tripod.after-dec10.json"
  },
  {
-  "handle": "french-creek-s50g-m7-confined-space-rescue-system-w-tripod-rescue-lifeline-winch",
-  "html": "shopify-html/FC-S50G-M7.html",
-  "subtitle": "Complete Confined Space Rescue System: TP7 7-Foot Aluminum Tripod, R50G 3-Way Rescue Lifeline, and MW50G Work Winch with Galvanized Steel Rope",
-  "seo_title": "French Creek Confined Space Rescue Kit - S50G-M7 at Anchortex",
-  "seo_desc": "French Creek S50G-M7 is a confined space rescue kit with a TP7 aluminum tripod, an R50G 3-way rescue lifeline, and an MW50G winch, both with 50 ft galvanized rope. Shop Anchortex.",
-  "baseline": "baselines/frenchcreek/french-creek-s50g-m7-confined-space-rescue-system-w-tripod-rescue-lifeline-winch.after-dec10.json"
- },
- {
   "handle": "cortech-270-endurance-sync-chair",
   "html": "shopify-html/CT-SYNC270.html",
   "subtitle": "One-Piece Molded Durable Chair for Dayrooms and Lounges, with an Optional Ballast Door",
@@ -1606,5 +1598,13 @@
   "seo_title": "French Creek R50-TP7 7-Foot Tripod Rescue Set at Anchortex",
   "seo_desc": "French Creek R50-TP7 is a 7-foot tripod rescue set with an R50 3-way lifeline, 50 ft of galvanized or stainless steel rope, and a #204 carry bag for confined space entry. Shop Anchortex.",
   "baseline": "baselines/frenchcreek/french-creek-r50-tp7-tripod-set-with-rescue-lifeline-and-bag.after-merge.json"
+ },
+ {
+  "handle": "french-creek-s50-m7-confined-space-rescue-kit",
+  "html": "shopify-html/FC-S50-M7.html",
+  "subtitle": "Complete Confined Space Rescue System: TP7 7-Foot Aluminum Tripod, R50 3-Way Rescue Lifeline, and MW50 Work Winch with Galvanized or Stainless Steel Rope",
+  "seo_title": "French Creek S50-M7 Confined Space Rescue Kit at Anchortex",
+  "seo_desc": "French Creek S50-M7 is a confined space rescue kit with a TP7 aluminum tripod, an R50 3-way rescue lifeline, and an MW50 winch, with galvanized or stainless steel rope. Shop Anchortex.",
+  "baseline": "baselines/frenchcreek/french-creek-s50-m7-confined-space-rescue-kit.after-merge.json"
  }
 ]
