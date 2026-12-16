@@ -17,8 +17,8 @@ cur = None; shown = set()
 for m in re.finditer(r'<(h1|h2|h3|p|li)\b[^>]*>(.*?)</\1>', body, re.S):
     tag, inner = m.group(1), m.group(2)
     out = ''; marked = False
-    for s in re.finditer(r'<span class="([^"]*)"[^>]*>(.*?)</span>', inner, re.S):
-        cls = set(s.group(1).split()); t = H.unescape(re.sub(r'<[^>]+>', '', s.group(2))).replace('\xa0', ' ')
+    for s in re.finditer(r'<span(?: class="([^"]*)")?[^>]*>(.*?)</span>', inner, re.S):
+        cls = set((s.group(1) or '').split()); t = H.unescape(re.sub(r'<[^>]+>', '', s.group(2))).replace('\xa0', ' ')
         if cls & ST: out += f'[STRIKE {t}]'; marked = True
         elif cls & HL: out += f'[HL {t}]'; marked = True
         else: out += t
