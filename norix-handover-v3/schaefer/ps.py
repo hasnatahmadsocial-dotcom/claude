@@ -35,7 +35,7 @@ PRIMARY={
  's50g7':'tripod rescue system','s50gm7':'confined space rescue kit','tp7':'confined space tripod','tp9':'confined space rescue tripod'}
 
 SCH_ABOUT=[('h3','[H2] About Schaefer Ventilation'),
- ('p',f'Schaefer Ventilation, a division of Pinnacle Climate Technologies, makes fans and ventilation equipment for commercial, industrial, and agricultural buildings, including the Versa-Kool, Twister, and VersaMist lines. Explore the full range of [Schaefer fans]({HUB}) at Anchortex.')]
+ ('p',f'Schaefer Ventilation, a division of Pinnacle Climate Technologies, makes fans and ventilation equipment for commercial, industrial, and agricultural buildings, including the Versa-Kool, Twister, and VersaMist lines.')]
 MASTER_ABOUT=[('h3','[H2] About Master'),
  ('p','Master, like Schaefer a division of Pinnacle Climate Technologies, makes portable heaters, fans, and ventilators for construction sites, warehouses, and other commercial and industrial work.')]
 OSHA_RULE='OSHA requires fan blades less than 7 feet above the floor or working level to be guarded with openings no larger than ½ inch (29 CFR 1910.212(a)(5)).'
