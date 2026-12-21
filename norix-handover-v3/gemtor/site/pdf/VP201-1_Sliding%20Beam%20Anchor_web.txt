@@ -1,0 +1,188 @@
+                  OWNER'S MANUAL
+  Installation, Operating, Inspection and Maintenance Instructions
+                    Gemtor Sliding Beam Anchors
+
+
+      Applicable Models:
+      VP201-1 - Fits 3”-14” wide x up to 1.25” Thick
+
+
+
+
+                                               Warning
+   You must read and fully understand all instructions, or have all instructions
+   explained to you, before attempting to use this device. Equipment must not be
+   installed, operated or inspected by anyone who does not understand these
+   instructions. Failure to observe these instructions could result in serious injury
+   or death. Careless or improper use of this equipment can result in serious injury
+   or death. Training and instruction review should be repeated at regular intervals.
+   If you have any questions regarding these instructions or need additional
+   copies, call Gemtor, Inc. toll free at 1-800-405-9048
+
+                       This user instruction manual is not a substitute
+                           for a Comprehensive training program
+
+GENERAL DESCRIPTION
+The Sliding Beam Anchor Series is designed for use where a temporary or permanent, moveable
+anchorage connector is required. The Model VP201-1 attaches quickly to the top or bottom flange of
+horizontal beams to form a rigid anchorage connector to connect a safety lanyard, retractable lifeline
+or vertical lifeline for personal fall protection and fall restraint.
+
+MATERIALS
+Cross Bar: Aluminum                                   D-Ring Bracket: Stainless Steel
+Clamps: Bronze                                        D-Ring: Zinc Plated Steel
+WARNINGS AND LIMITATIONS
+• Always follow all requirements of the Occupational Safety and Health Act (OSHA) and all state
+  and local regulations.
+• If using a snaphook for connection to the Connection Point on the beam anchor, always make
+  sure that the snaphook gate cannot contact the beam in a way that could put pressure on the
+  gate and cause it to open.
+• Always calculate the fall distance and ensure that a clear, unobstructed distance is provided
+  under the beam to which the worker is attached (Remember to allow for system elongation and a
+  safety margin).
+• Inspect before and after each use (see inspection criteria below)
+• Develop a rescue plan establishing what to do if a fall occurs.
+• Equipment must be used by properly trained personnel only.
+• The employer shall provide a training program for each employee who might be exposed to fall
+  hazards. The program shall enable each employee to recognize the hazards of falling and shall
+  train each employee in the procedures to be followed in order to minimize these hazards.[OSHA
+  1926.503(a)(1)]. In addition, training shall include; fall protection basics, proper use of all
+  applicable fall protection equipment and proper handling, maintenance and storage of the
+  equipment.
+• Never use the Beam Anchor for anything other than its intended use.
+• The suitability of this device for the intended use must be determined prior to use and is the sole
+  responsibility of the employer.
+• A qualified person shall inspect the beam anchor at regular intervals. Units that do not pass
+  inspection shall be returned to Gemtor immediately for repair, satisfactory inspections should be
+  marked on the provided inspection log.
+• Units subjected to fall arrest forces shall be immediately removed from service and not used
+  again until the anchor is inspected by a qualified person.
+• Make sure that all system components are compatible and that potential impact forces, freefall
+  distances, and deceleration distances are within the allowances of applicable regulations.
+• A full-body harness with attachment in the center of the wearer’s back at or above shoulder level
+  must be used for fall arrest.
+• Always make sure that the beam surface on which the beam anchor will be used is free of any
+  obstructions or debris to ensure attachment of the device.
+• Ensure that the structural member to which the worker is attached is capable of sustaining the fall
+  arrest forces (5000 lbs. or twice the potential impact when designed, installed, and used under
+  the supervision of a qualified person).
+• One worker only! Never attach more than one worker to beam anchor.
+• Free fall distance shall not exceed 6 ft.
+• Do not try to adjust, repair or modify any Gemtor product. For prompt service, please contact:
+  Gemtor, Inc., One Johnson Ave Matawan, NJ 07747, Tel. 800-405-9048.
+• Attach this device at or above the connection point on your harness whenever possible. If this
+  device is connected below the attachment point, you must ensure that the system is designed for
+  this type of attachment, can withstand the potential impact forces and can absorb a sufficient
+  amount of fall arrest force.
+• The Beam Anchor is designed for attachment to an I-beam only. Do not use on open web steel
+  joists.
+• For use on horizontal beams only, not for use on
+  vertical beams or columns
+• Not for use with horizontal lifelines
+
+
+
+Swing Fall Hazard - Work directly under your
+anchorage whenever possible. If a swing fall can
+occur, ensure that there are no hazards in the swing
+fall path. Total fall distance is greater in a swing fall
+than in a vertical fall. Ensure that you account for the
+added distance when calculating Minimum Required
+Fall Space.
+TRAINING
+The employer shall provide a training program for each employee who might be exposed to fall
+hazards. The program shall enable each employee to recognize the hazards of falling and shall train
+each employee in the procedures to be followed in order to minimize these hazards.[OSHA
+1926.503(a)(1)]
+The employer shall assure that each employee has been trained, as necessary, by a competent
+person qualified in the following areas:
+(I) The nature of fall hazards in the work area;
+(ii) The correct procedures for erecting, maintaining, disassembling, and inspecting the fall protection
+systems to be used;
+(iii) The use and operation of guardrail systems, personal fall arrest systems, safety net systems,
+warning line systems, safety monitoring systems, controlled access zones, and other protection to be
+used;
+(iv) The role of each employee in the safety monitoring system when this system is used;
+(v) The limitations on the use of mechanical equipment during the performance of roofing work on
+low-sloped roofs;
+(vi) The correct procedures for the handling and storage of equipment and materials and the erection
+of overhead protection; and
+(vii) The role of employees in fall protection plans;
+(viii) The standards contained in this subpart.[OSHA1926.503(a)(2)]
+The employer shall verify compliance with paragraph (a) of this section by preparing a written
+certification record. The written certification record shall contain the name or other identity of the
+employee trained, the date(s) of the training, and the signature of the person who conducted the
+training or the signature of the employer. If the employer relies on training conducted by another
+employer or completed prior to the effective date of this section, the certification record shall indicate
+the date the employer determined the prior training was adequate rather than the date of actual
+training.[OSHA 1926.503(b)(1)]
+
+                                                       Free fall considerations
+                                                       Free fall distance should be kept to a minimum,
+                                                       and as required by OSHA, in no case shall
+                                                       exceed 6 feet. The tie-off attachment point to the
+                                                       lifeline or anchor should be located at or above
+                                                       the connection point of the fall arrest equipment
+                                                       on harness.
+
+                                                       Use the diagram to calculate required clearance.
+                                                       The numbers are examples, substitute the actual
+                                                       distances associated with your jobsite and the
+                                                       equipment being used. In the example, Minimum
+                                                       Required Fall Space is 11 ft.
+
+                                                       Minimum Required Fall Space = Free Fall +
+                                                       Deceleration Distance + Length of Body +
+                                                       Elongation
+
+
+
+
+INSPECTION
+Before each use, visually inspect for physical damages, wear and corrosion. Check the beam
+anchor for damage, cracks, wear, corrosion, or malfunctioning parts. Inspect each system
+component in accordance with its associated operation and instructions manual. If the inspection
+reveals a problem or an ineffective condition, remove the unit from the service.
+
+MAINTENANCE, CLEANING AND STORAGE
+Cleaning periodically will prolong the life and proper functioning of the product. The frequency of
+cleaning should be determined by inspection and by severity of the environment. Clean with
+compressed air and/or a stiff brush using plain water or a mild soap and water solution. Do not use
+any corrosive chemicals that could damage the product. Wipe all surfaces with a clean dry cloth and
+hang to dry, or use compressed air. When not in use, store anchorage connectors in a cool, dry,
+clean environment, out of direct sunlight and free of corrosive or other degrading elements.
+INSTALLATION ON I-BEAM
+
+
+
+
+1. Locate a structural steel beam flange capable of withstanding a 5,000 lb. static load or
+   meeting OSHA 1926.502 requirements for a safety factor of two.
+2. Push in on the latch handle to allow the adjustable hook to move. (See fig. above)
+3. Keeping the unit perpendicular to the beam, fit the hooks over the edges of the beam flange.
+4. Slide the adjustable hook so that both hooks are snug against the beam flange.
+5. Pull back the adjustable hook to ensure the ratchet teeth are fully seated in the nearest
+   ratchet notches.
+6. Tug, rock, and twist the anchor in all directions to ensure that it cannot come off of the flange.
+Always re-adjust according to steps 1-6, above when moving to a new or different size
+beam.
+
+INSPECTION LOG
+  Model #                                           Date of Manufacture
+
+  Serial#                                           Date of first use
+
+    Inspection       Condition & Comments                        Action                  Inspector’s
+       Date                                                      Taken                     Initials
+
+
+
+
+                                         Gemtor, Inc
+                              One Johnson Ave
+                              Matawan, NJ 07747
+               732-583-6200 • 800-405-9048 • 732-290-9391 (fax)
+                    sales.info@gemtor.com • gemtor.com
+                                                                                  VP201-1-INS rev 6-20
+                                                Page 4
+

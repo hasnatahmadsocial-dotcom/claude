@@ -1,0 +1,417 @@
+               INSPECTION AND MAINTENANCE LOG                                                                                                                                                 Read This Instruction Manual Carefully Before Using This Equipment.
+                                                                                                                                                                             User Instructions must always be available to the user and are not to be removed except by the user of this equipment. For proper use,
+MODEL NUMBER:                                                                                                                                                                see supervisor, User Instructions, or contact the manufacturer.
+DATE OF MANUFACTURE:
+
+      Date      Part Number                 Comments                     Inspector Name
+
+                                                                                                                                                                             Compliant fall arrest and emergency rescue systems help prevent serious injury during fall arrest. Users and purchasers of this equipment must read
+                                                                                                                                                                             and understand the User Instructions provided for correct use and care of this product. All users of this equipment must understand the instructions,
+                                                                                            Reusable Concrete Anchor                                                         operation, limitations and consequences of improper use of this equipment and be properly trained prior to use per OSHA 29 CFR 1910.30 and
+                                                                                                                                                                             1926.503 or applicable local standards. The local competent person must keep these instructions, make them available to users, and require their use.
+                                                                                            5,000-lbf / 22kN                                                                 Misuse or failure to follow warnings and instructions may result in serious personal injury or death.
+                                                                                                                                                                             PURPOSE
+                                                                                                                                                                             The CHA-34 is an anchorage connector designed to function as an interface between the anchorage and a fall arrest, work positioning, rope access,
+                                                                                                                                                                             or rescue system for the purpose of coupling the system to the anchorage. Any references to “anchorage connector” in this manual include, and
+                                                                                                                                                                             apply to, the CHA-34.
+                                                                                            Model: CHA-34                                                                    USE INSTRUCTIONS
+                                                                                                                                                                                       1. A user must be of sound mind and body to properly and safely use this equipment in normal and emergency situations.
+                                                                                                                                                                                       2. Before using a personal fall arrest system, user must be trained in accordance with the requirements of OSHA 29 CFR 1910.30 and
+                                                                                            Assembled in the USA                                                                           1926.503 in the safe use of the system and its components.
+                                                                                                                                                                                       3. Use only with ANSI/OSHA compliant personal fall arrest or restraint systems. The anchorage must have the strength capable
+Inspection:                                                                                                                                                                                 of supporting a static load, applied in the directions permitted by the system, of at least 5,000-lbf (22kN) in the absence of
+
+                                                                                                                                                                                      4.  The user shall be equipped with a means of limiting the maximum dynamic forces exerted on the user during the arrest of a fall
+conditions exist, then inspections must be carried out more frequently. All inspection                                                                                                    to a maximum of 8 kN (1800-lbf).
+results must be logged in the space provided above.
+                                                                                                                                                                                      5. Use of this produc
+ 1.                                                                                                                                                                                        & operational characteristics of the selected installation location and system to be connected to this anchorage connector.
+    example: kinked or frayed cables.                                                                                                                                                 6. The anchorage connector must be inspected prior to each use for wear, damage, and other deterioration. If defective
+ 2.                                                                                                                                                                                       components are found, the anchorage connector must be immediately removed from service in accordance with the
+ 3. Check that spoons and end termination operate smoothly with no metal burrs.                                                                                                           requirements of OSHA 29 CFR 1910.140 and 1926.502.
+ 4. When reusing a previously drilled hole, inspect for debris or wallowing.
+ 5. Record inspection results in the space provided above.
+                                                                                                                                                                                      7. The anchorage connector should be positioned in such a way that minimizes the potential for falls and the potential fall distance
+                                                                                                                                                                                           during use. The complete fall arrest system must be planned (including all components, calculating fall clearance, and
+* If insp
+of the device, inadequate maintenance, or an unsafe condition, proper disposal                                                                                                             swing fall) before using.
+is required. The anchorage connector must be rendered unusable and then                                                                                                               8. A rescue plan, and the means at hand to implement it, must be in place that provides the prompt rescue of users in the event of
+properly discarded.                                                                                                                                                                        a fall, or assures that users are able to rescue themselves.
+                                                                                                                                                                                      9. After a fall occurs, the anchorage connector must be removed from service and destroyed immediately.
+                                                                                                                                                                             USE LIMITATIONS: This anchorage connector has been tested in compliance with the requirements of ANSI/ASSE Z359.7. Compliance testing covers
+                                                                                                                                                                             only the hardware and does not extend to the anchorage and substrate to which the anchorage connector is attached. The anchorage connector
+
+                                                                                                                                                                             from these instructions, it must be designed, installed, and used under the supervision of an engineer according to ANSI Z359.6 and local building
+                                                                                                                                                                             codes as applicable.
+                                                                                                                                                                                      1. The anchorage connector is designed for single user.
+                                                                                                                                                                                      2. The anchorage connector may be pulled in any direction shown in the PROPER LOADING diagram.
+                                                                                                                                                                                      3. The anchorage connector is designed to be used in temperatures ranging from -40°F to +130°F (-40°C to +54°C).
+                                                                                                                                                                                      4. Do not expose the anchor
+                                                                                                                                                                                      5. Do not alter or modify this product in any way.
+                                                                                                                                                                                      6. Caution must be taken when using any component of a fall arrest, work positioning, rope access, or rescue system near
+                                                                                                                                                                                           moving machinery, electrical hazards, sharp edges, or abrasive surfaces, as contact may cause equipment failure, personal
+                                                                                                                                                                                           injury, or death.
+                                                                                                                                                                                      7. Do not use/install equipment without proper training by a “competent person” as defined by OSHA 29 CFR 1926.32(f ).
+                                                                                                                                                                                      8. Do not remove the labeling from this product.
+                                                                                                                                                                                      9. Additional requirements and limitations may apply depending on anchorage type and fastening option utilized for installation.
+                                                                                                                                                                                           All placemen
+                                                                                                                                                                                      10. This anchorage connector should not be used as part of a horizontal lifeline system that has not been designed and/or
+                                                                                                                                                                                           approved to be used with 5,000-lbf anchorage connectors.
+                                                                                                                                                                                      11. The anchorage connector should only be used for personal fall arrest and not for lifting equipment.
+                                                                                                                                                                             COMPATIBILITY LIMITATIONS
+                                                                                                                                                                             Anchorage connector must only be coupled to compatible connectors. OSHA 29 CFR 1926.502 and 1910.140 prohibits snaphooks from being
+                                                                                                                                                                             engaged to certain objects unless two requirements are met: it must be a locking type snaphook, and it must be “designed for” making such
+
+                                                                                                                                                                             equipment listed. The following connections must be avoided, because they can result in rollout* when a nonlocking snaphook is used:
+                                                                                                                                                                                     • Direct connection of a snaphook to horizontal lifeline.
+                                                                                                                                                                                     • Two (or more) snaphooks connected to one D-ring.
+                         Gemtor, Inc.                                                                                                                                                • Two snaphooks connected to each other.
+                      One Johnson Ave                                                                                                                                                • A snaphook connected back on its integral lanyard.
+                                                                                                                                                                                     • A snaphook connected to a webbing loop or webbing lanyard.
+                     Matawan, NJ 07747
+                                                                                              Operations and Instruction Manual                                                      • Improper dimensions of the D-ring, rebar, or other connection point in relation to the snaphook dimensions that would allow the
+                        732-583-6200                                                      ANSI Z359.18 Type A & Z359.7-2019 / OSHA 1926.502 & 1910.140
+                                                                                                                                                                                       snaphook keeper to be depressed by a turning motion of the snaphook.
+                                                                                                                                                                                     *Rollout: A process by which a snaphook or carabiner unintentionally disengages from another connector or object to which it is
+                   800-405-9048 (toll-free)                                                                                                                                            coupled. (ANSI Z359.0-2007)
+                     732-290-9391 (fax)                                                                            WARNING: ALL USERS OF THIS EQUIPMENT MUST READ AND
+                                                                                                                   UNDERSTAND ALL INSTRUCTIONS. FAILURE TO DO SO MAY
+                                                                                                                                                                             MAINTENANCE, CLEANING AND STORAGE
+                                                                                                                                                                             Cleaning periodically will prolong the life and proper functioning of the product. The frequency of cleaning should be determined by inspection and
+                   sales.info@gemtor.com                                                                           RESULT IN SERIOUS INJURY OR DEATH. USERS SHOULD BE
+                                                                                                                   FAMILIAR WITH PERTINENT REGULATIONS GOVERNING THIS
+
+                      www.gemtor.com
+                                                                                                                   EQUIPMENT. ALL USERS OF THIS PRODUCT MUST BE PROPERLY
+                                                                                                                   INSTRUCTED ON HOW TO USE THE DEVICE. AVOID CONTACT        corrosive chemicals that could damage the product. Wipe all surfaces with a clean, dry cloth and hang to dry, or use compressed air. When not in use,
+                                                                                                                   WITH PHYSICAL HAZARDS (THERMAL, CHEMICAL, ELECTRICAL,
+                                    REV F                                                                          ETC.). MAKE ONLY COMPATIBLE CONNECTIONS.                  store anchorage connectors in a cool, dry, clean environment, out of direct sunlight and free of corrosive or other degrading elements.
+                                                                                              Patent # US 7,357,363 / 7,011,281 / 6,729,821                         V3.1-F
+                     Spoon                        Main Cable Stop Sleeve             Spring
+                                                                                                                                                       REMOVAL INSTRUCTIONS:
+                              Cleaning Bushing                                                     Swage                 Anchor Loop
+                                                                                                                                                                                                                                                                                              May be used as an anchor point for a leading edge
+                                                                                                                                                       1. When removing anchor, place your thumb inside the anchor loop                                                                       restraint system. See optional anchor points below for
+                                                                                                                                                                                                                                                                                              example. The use of two anchors is not required for
+                                                                     11 5 inches                                                                                                                                                                                                              leading edge restraint systems unless otherwise
+                                                                     (293mm)
+                                                                                                                                                          thumb together until the trigger and spring fully compress.
+                                                                                                                                                       2. While squeezing the trigger, pull the anchor out of the hole.
+                                                                                                                                                       3. If the anchor becomes stuck, insert a punch, screwdriver or other
+                                                                                                                                                          object into the hole until it touches the top of the cleaning bushing.
+                                                                                                                                            2 inches   4. Lightly tap with a hammer, making sure the tool is touching the top
+    1.25 inches                                                                                                                             (50.8mm)      of the cleaning bushing, while squeezing the trigger. The cleaning
+    (31mm)
+                                                                                                                                                          bushing should be easily visible at the edge of the hole.
+                                                                                                                                                       5. If tool was required to remove the anchorage, inspect thoroughly                                                                                                                   OPTIONAL
+                                                                                                                                                          for damage after removal. If damage is found, remove from service                                                                                                               (ANCHOR POINTS)
+                                                                                                                                                          and destroy immediately.
+                                                                                                                      3 inches
+                                       5 inches                                                                       (76mm)
+                                       (127mm)
+
+                     End Termination              Heavy Duty Return Wire      Trigger
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                 WARNING!!! SWING FALLS MAY OCCUR WHEN THE WORKER IS NOT DIRECTLY UNDER ANCHOR POINT.
+                                                                                                                                                                                                                                                                                                                                WORK SURFACE
+                      PERFORMANCE:
+                      Minimum Breaking Strength (MBS):
+                                                                       REGULATORY COMPLIANCE:
+                                                                       ANSI Z359.18 Type A, ANSI Z359.7-2019
+                                                                                                                                                                                 TAP!!!                                                                                                                                             (ANCHOR POINT)
+                      5000-lbf (22kN)                                  OSHA 29 CFR 1926.502, OSHA 29 CFR                                                                                                                                                                                    *The user must be equipped with          Concrete must be
+                      Maximum Capacity: One worker when                1910.140                                                                                                                                                                                                             a means of limiting the maximum          3000-psi or higher and
+                      used as a single point anchorage                                                                                                                                                                                                                                      dynamic forces exerted on the            fully cured. Installation
+                      connector for personal fall arrest or                                                                                                                                                                                                                                 user during the arrest of a fall to a    location to be approved
+                                                                       COMPONENT MATERIALS:
+                      restraint system.                                                                                                                                                                                                                                                     maximum of 8 kN (1800-lbf).
+                                                                       Aluminum: Trigger
+                                                                       Aircraft Cable: Main Cable, Activator Wire
+                      DIMENSIONS:                                      Polyurethane: Loop Cover
+                      Weight: .44-lbs (200g)                           Stainless Steel: Cone, Spoons, Stop Sleeve
+                      Length: 11.5 inches (293mm)                      Zinc Plated Steel: Spring
+                      Diameter .75 inch (19mm)                         Zinc Plated Copper: Swage
+
+DRILLING & INSTALLATION INSTRUCTIONS:
+
+1. Drill a .75 inch (20mm) diameter hole at least 3.5 inches (89mm) deep. The drilled hole must be straight and
+   perpendicular to the surface. Make sure the hole is of uniform diameter and free of peaks and valleys on the
+
+
+
+
+                                                                                                                                                                                                                        ,
+                                                                                                                                                                                                                      er
+                                                                                                                                                                                                                                             US DO HO ING PE AC T L
+
+
+
+
+                                                                                                                                                                                                                          pp
+                                                                                                                                                                                                                                          T M TO S RN RO NT A
+                                                                                                                                                                                                                                       EN RE ERS VE E P CO TRIC
+                                                                                                                                                                                                                                                T R S UL TH RLY
+
+
+
+
+                                                                                                                                                                                                                              Co
+                                                                                                                                                                                                                                                   EA O D IS
+
+
+
+                                                                                                                                                                                                                                             U G S ID LEC
+                                                                                                                                                                                                                                                     D MA B E
+   inner wall.
+
+
+
+
+                                                                                                                                                                                                                                                      AN Y
+
+
+
+
+                                                                                                                                                                                                                                  ed
+                                                                                                                                                                                                                                               S U O E
+                                                                                                                                                                                                                                                        D
+
+
+
+
+                                                                                                                                                                                                                                EQ F ATH N M AV AL
+                                                                                                                                                                                                                          F T T O R UL OD E V EM NS
+
+
+                                                                                                                                                                                                                                     at
+                                                                                                                                                                                                                                      M U S O TB
+
+                                                                                                                                                                                                                             HIS N DE AT UC ICE IC
+                                                                                                                                                                                                                       S O UC O G PR D CH TIO
+
+
+
+                                                                                                                                                                                                                                       Pl
+                                                                                                                                                                                                                     ER STR URY T R IS THE AL EC
+                                                                                                                                                                                                                  U IN N EN T E RM NN
+
+
+                                                                                                                                                                                                                                            c
+2. Blow hole clean with compressed air.                                                                                                                                                                                                                                                  WORK SURFACE
+
+
+
+
+                                                                                                                                                                                                                                           IO T
+
+
+
+
+                                                                                                                                                                                                                                              in
+                                                                                                                                                                                                                                 F U E O
+                                                                                                                                                                                                            : A AL OUS RTINRS O TO ( TH LE C
+                                                                                                                                                                                                   6
+
+
+
+
+                                                                                                                                                                                                                                                ,Z
+                                                                                                                                                                                                   .6
+
+
+
+
+                                                                                                                                                                                                        NGND R PE SE W DS TIB
+                                                                                                                                                                                                                                  UIP AIL
+                                                                                                                                                                                                       10
+
+
+
+
+                                                                                                                                                                                                                                                    um
+                                                                                                                                                                                                      NI STA SE ITH LL U HO ZARMPA
+                                                                                                                                                                                                                                    H
+                                                                                                                                                                                                         19
+
+
+                                                                                                                                                                                                                                  S
+
+
+
+
+                                                                                                                                                                                                                                                        in
+                                                                                                                                                                                                                     A N A O
+3. Always inspect the hole carefully when reusing a previously drilled hole.
+
+
+
+
+                                                                                                                                                                                                  W ND ULT IAR ENT D OAL HLY C
+
+
+                                                                                                                                                                                                                                                           m
+                                                                                                                                                                                                              &
+
+
+
+
+                                                                                                                                                                                                   U ES L M TE IC N
+
+
+
+                                                                                                                                                                                                                                                             lu
+                                                                                                                                                                                                                02
+
+
+
+
+                                                                                                                                                                                                    R AM IP UC YS E O
+                                                                                                                                                                                                                           J
+
+
+
+
+                                                                                                                                                                                                                                                                ,A
+                                                                                                                                                                                                      F QU TR PH K
+                                                                                                                                                                                                                   .5
+
+
+
+
+                                                                                                                                                                                                        E S H MA
+                                                                                                                                                                                                                      26
+
+
+
+
+                                                                                                                                                                                                                                                                     l
+                                                                                                                                                                                                                   S
+                                                                                                                                                                                                                LL L
+
+
+
+
+                                                                                                                                                                                                                                                                  ee
+4.
+
+
+
+
+                                                                                                                                                                                                           N IT )
+                                                                                                                                                                                                                 W
+
+
+
+
+                                                                                                                                                                                                            W TC
+                                                                                                                                                                                                                         19
+
+
+
+
+                                                                                                                                                                                                                                                                       St
+                                                                                                                                                                                                               E
+                                                                                                                                                                                                            IN
+                                                                                                                                                                                                                              A
+
+
+
+
+                                                                                                                                                                                                                                                                         ss
+                                                                                                                                                                                                                                SH
+
+
+                                                                                                                                                                                                   A E R
+
+
+
+
+                                                                                                                                                                                                                                                                             le
+                                                                                                                                                                                                    R
+                                                                                                                 SPOON ORIENTATION
+
+
+
+
+                                                                                                                                                                                                                                    O
+
+
+
+
+                                                                                                                                                                                                                                                                              in     a
+                                                                                                                                                                                                                                      e:
+
+
+
+
+                                                                                                                                                                                                                                                                                  St
+                                                                                                                                                                                                                                         nc
+                                                                                                                                                                                                                                            ia
+                                                                                                                                                                                                                                                                                    VE
+5. Insert unit at least 3 inches (76mm) deep into hole and release the trigger. Do not force.
+
+
+
+
+                                                                                                                                                                                                                                              pl
+                                                                                                                                     Load
+                                                                                                                                                                                                                                                                                  O
+
+
+
+
+                                                                                                                                                                                                                                                   om
+                                                                                                                                                                                                                                                                               M
+                                                                                                                                                                                                                                                                             RE
+
+
+
+                                                                                                                     =
+
+
+
+
+                                                                                                                                                                                                                                                      C
+                                                                                                                                                                                                                                                                         T
+
+6. Set the unit with a slight tug on the anchor loop.                                                                                                                                                                                                             DO
+                                                                                                                                                                                                                                                                       NO
+
+
+                                                                                                    Best
+
+                                                                                                     *Best practice for spoon orientation
+                                                                                                     when loaded 90º to hole.
+                         drill .75 inch Ø   (A) inchesge                                                                             Load
+
+                                                                                                                     =
+                                                        y ed
+                                             min from an
+                                                                                                    Ok
+
+
+                                                                                                  See Spoon Orientation
+
+                                                                                   (B) inches
+                                                                                                           90º
+                                                                                                                           Good
+
+
+
+
+                                                                                                                             0º      Best
+                                                                                                                                                                     DO NOT REMOVE
+                                                                                                                                                                     WARNING LABEL!
+                                                                                                                                                                                                                                                                                         MINIMUM CLEARANCE 2 feet (.6m)
+             HOLE DRILLING REQUIREMENT CHART
+                                                                                                                                                                                                                                                                                                           DECK/FLOOR/GROUND LEVEL
+  (A) Inches Minimum distance from edge/corner (B) Inches Concrete thickness                                          Good
+                                                                                                           90º
+
+                  6 inches (15.3 cm)                             12 inches (30.5 cm)             See Spoon Orientation
+                                                                                                                                                                                                                                                                                          All products subjected to fall arresting forces should be removed
+                  12 inches (30.5 cm)                             5 inches (12.7 cm)                 PROPER LOADING                                                                                                                                                                       from service immediately!
+

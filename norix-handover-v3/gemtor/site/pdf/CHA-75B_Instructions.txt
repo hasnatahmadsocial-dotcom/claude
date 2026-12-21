@@ -1,0 +1,432 @@
+                                       USER INSTRUCTION MANUAL:
+                                      REMOVABLE CONCRETE ANCHOR
+                                               CHA-75B
+WARNING: This product is part of a personal fall arrest, restraint, work positioning, personnel riding, or rescue system.
+The user must follow the manufacturer’s instructions for each component of the system. These instructions must be
+provided to the user of this equipment. Serious injury during fall arrest can be prevented by using compliant fall
+protection and emergency rescue systems. Users must understand the manufacturer’s instructions and be trained in
+the proper use of this product per OSHA 29 CFR 1910.66 and 1926.503 or applicable local standards. Manufacturer’s
+instructions must be followed for proper installation, use, care, and maintenance of this product. These instructions
+must always be available for reference. Alterations or misuse of this product or failure to follow instructions may result
+in serious injury or death.
+
+IMPORTANT: This manual is intended to meet the manufacturer’s instructions as required by the American National
+Standard Institute Z359.18. This manual must always be available to the user and is only permitted to be removed by
+the user of this equipment. For proper use refer to supervisor, user instructions, or contact the manufacturer. Do not
+alter or intentionally misuse this equipment.
+
+1.0 WARNINGS REGARDING THE REMOVABLE CONCRETE ANCHOR:
+     •   To safely use this equipment, the user must have a sound mind and body. The user should also consult a
+         physician to ensure they are clear of any medical conditions that may influence their ability to safely use this
+         equipment in normal and emergency situations.
+     •   Users must be trained in accordance with OSHA 29 CFR 1910.66 requirements regarding the safe use of the
+         system and its components before using a personal fall arrest system.
+     •   Use only with ANSI/OSHA compliant personal fall arrest or restraint systems. The anchorage must have the
+         strength capable of supporting a static load, applied in the directions permitted by the system, of at least 5,000
+         lbs (22kN) in the absence of certification.
+     •   Users must be equipped with the means to limit the maximum dynamic forces exerted on them during fall arrest
+         to a maximum of 1,800 lbs (8kN).
+     •   Before use, a competent engineer or other qualified person must verify that this anchorage connector is
+         compatible with the structural and operational characteristics of both the installation location and the system
+         that it will be connected to.
+     •   Before use, the anchorage connector must be inspected for a variety of factors, including wear, damage, and
+         other deterioration. Components that do not pass this inspection must be immediately removed from service in
+         accordance with the requirements of OSHA 29 CFR 1910.66 and 1926.502.
+     •   Immediately after a fall, the anchorage connector must be removed from service and destroyed.
+     •   Before use, the complete fall protection system (including all components, calculating fall clearance, and swing
+         fall) should be planned. Ensure the anchorage connector is positioned to minimize the potential for falls and the
+         potential distance during use.
+     •   Users must have a rescue plan, and the means on hand to implement it, that either: ensures the prompt rescue
+         of users in the event of a fall or assures that users are able to rescue themselves.
+
+
+2.0 WARNINGS REGARDING WORKING AT HEIGHT:
+     •   Before use, consult your doctor to ensure that your physical condition allows you to safely withstand the impact
+         of all forces involved with working at height.
+     •   Do not use any fall protection equipment that has failed inspection.
+     •   Ensure all connections are compatible, and that all subsystem combinations do not interfere with the function
+         of this fall arrest system.
+     •   Ensure that a written rescue plan, and the means to implement it, are always available when using this
+         equipment.
+     •   Immediately seek medical attention for the affected party if a fall event occurs.
+     •   When inspecting, installing, or using the device / system, always ensure that you wear appropriate Personal
+         Protective Equipment.
+     •   Never expose workers to fall hazards during training.
+IMPORTANT: Immediately remove equipment from service if it has been subject to a fall arrest forces OR has failed
+inspection (see Section 11 for inspection procedures).
+
+                                                                                                                             1
+3.0 KEY COMPONENTS AND MATERIALS:
+      Refer to Figure 1 for identification of key components of CHA-75B Removable
+      Concrete Anchor.
+
+
+      1. Anchor Body – Stainless Steel
+      2. Cable Sleeve - PE
+      3. End Termination – Stainless Steel
+      4. Wedges – Stainless Steel
+      5. Spring – Stainless Steel
+      6. Collar – Stainless Steel
+      7. Connection Loop – Steel
+      8. Swage - Aluminum
+      9. Connection Loop Sleeve -TPU
+      10. Washer – Stainless Steel
+      11. Warning Tag – Nylon Fabric
+                                                                                             Figure 1: Key components of
+                                                                                              removable concrete anchor
+
+4.0 LIMITATIONS:
+      Do not use the CHA-75B Removable Concrete Anchor outside its
+      limitations, or for any purpose other than that for which it is intended.
+
+4.1   WEIGHT CAPACITY: As per ANSI, the anchorage connector is designed
+      for single user, with a capacity up to 310 lbs (140 kgs), including clothing,
+      tools, etc.
+
+4.2   PERMISSABLE DIRECTIONS OF LOADING: The anchorage connector
+      may not be subject to forces outside of allowable range shown in Figure
+      2.
+
+4.3   TEMPERATURE: The anchorage connector is designed for use in
+      temperatures ranging from -30ºF to +130ºF (-34°C to +54°C).                     Figure 2: Proper Loading Diagram
+
+4.4   COMPATIBILITY:
+      The CHA-75B Removable Concrete Anchor should only be coupled to compatible connectors. According to OSHA
+      29 CFR 1926.50 requirements, snaphooks are prohibited from being engaged to objects unless two requirements
+      are met: it must be a locking type snaphook, and it must be “designed for” making such a connection. When a
+      snaphook is “designed for” a connection, it means the manufacturer specifically designed said snaphook to
+      connect to the equipment listed.
+      According to ANSI Z359.0-2007, rollout describes a process by which a snaphook or carabiner unintentionally
+      disengages from another connector or the objects to which it is coupled. The following connections must be
+      avoided, since they can result in rollout if a non-locking snaphook is used:
+      •   Direct connection of a snaphook to horizontal lifeline.
+      •   Two (or more) snaphooks connected to one D-ring.
+      •   Two snaphooks connected to each other.
+      •   A snaphook connected back on its integral lanyard.
+      •   A snaphook connected to a webbing loop or webbing lanyard.
+      •   Improper dimensions of the D-ring, rebar, or other connection point in relation to the snaphook dimensions that
+          would allow the snaphook keeper to be depressed by a turning motion of the snaphook.
+
+4.5   MAKING CONNECTIONS: This equipment should only be used with self-locking connectors (ie: snap hooks, rebar
+      hooks, and carabiners) that are suitable for each application. All connectors should be compatible in size, shape,
+      and strength; do not use equipment that is not compatible. Before use, ensure all connectors are fully closed and
+      locked. Connectors are designed for use only as specified in this manual.
+
+4.6   PERSONAL FALL ARREST SYSTEMS (PFAS): Typical components of a PFAS include a properly fitted and adjusted
+      Full Body Harness (FBH); an energy absorbing connecting device, such as an Energy Absorbing Lanyard (EAL) or
+      SRD, or a fall arrester connecting subsystem that is attached to the dorsal D-ring of an FBH; and an anchorage.
+
+                                                                                                                           2
+       Ensure all PFAS used with this equipment meet OSHA requirements. As required by OSHA, the PFAS must be able
+       to arrest the user’s fall with a maximum arresting force (MAF) of 1,800 lbs (8 kN) and limit free fall to 6 ft (1.8 m).
+
+4.7    PFAS ANCHORAGE STRENGTH: Anchorages selected for use in a PFAS must be able to sustain a static load
+       applied in the direction permitted by the PFAS of at least:
+       A. Two times the maximum arrest force permitted (when certification exists), or
+       B. 5,000 lbs. (22.2 kN) in the absence of certification.
+       When selecting an anchorage location, users must consider a variety of factors including structural strength,
+       obstructions in the fall path, and swing fall hazards. In certain situations, a qualified person can determine that a
+       given structure is able to withstand the applied MAF of the PFAS with a safety factor of at least two.
+
+4.8    FREE FALL: As specified by ANSI Z329.1., the free fall of any PFAS system used with this equipment must be
+       limited to 6 feet. For more information, refer to the PFAS manufacturer’s instructions. Restraint systems, personnel
+       riding systems, and rescue systems used with this equipment must not allow any vertical free fall. Work positioning
+       systems must limit free fall to 2 feet or less.
+
+4.9    FALL CLEARANCE: The user should always assess their working environment to
+       ensure there is sufficient clearance below them to arrest a fall before they strike
+       the ground or other obstruction. The clearance required is dependent on the
+       following factors:
+       •    Deceleration distance
+       •   Free fall distance
+       •   Worker height
+       •   Movement of harness attachment element
+       •   Elevation of d-ring anchorage connector
+       •   Connecting Subsystem Length
+       For more information, refer to the PFAS system manufacturer’s instructions.
+
+4.10 SWING FALLS: As shown in Figure 3, swing falls happen when the anchorage
+     point is not directly above the point at which a fall occurs. The resultant force of
+     striking an object in a swing fall may cause serious injury or death. If injury could
+     occur, swing falls are not permitted. To minimize swing falls, the user should work           Figure 3: Swing fall.
+     as close to the anchorage point as possible. If the PFAS system involves an SRD
+     or other variable length connecting subsystem, swing falls will significantly
+     increase the clearance required.
+
+4.11    USE LIMITATIONS:
+       •  Do not expose the anchorage connector to chemicals or harsh solutions that may have a harmful effect.
+       •   Do not alter or modify this anchorage connector.
+       •   Contact between any component of a fall protection, work positioning, rope access, or rescue system and nearby
+           moving machinery, electrical hazards, sharp edges, or abrasive surfaces may cause equipment failure, personal
+           injury, or death.
+       •   Users must be trained by a “competent person” as defined by OSHA 29 CFR 1926.32(f) before installing / using
+           this equipment.
+       •   Do not remove the labeling from this product.
+       •   Before installation, all placements must be approved by a competent engineer or other qualified person.
+           Additional considerations may apply depending on anchorage type and fastening option utilized for installation.
+       •   This anchorage connector should not be used as part of a horizontal lifeline system that is not compatible with
+           / has not been designed for 5,000-lbs anchorage connectors.
+       •   This anchorage connector is only for personal fall protection, not for lifting equipment.
+
+5.0 TRAINING
+       Installation of this equipment must be performed by persons with training in its correct application and use. The
+       user bears full responsibility for understanding the contents of these instructions and assuring they are trained in
+       the correct care and use of this equipment, such as the operating characteristics, application limits, and
+       consequences of improper use. During training, the user must not be subjected to a fall hazard.
+
+6.0 SPECIFICATIONS:
+
+
+                                                                                                                             3
+6.1   PERFORMANCE:
+      •  Minimum Breaking Strength: 5,000-lbs (22 kN)
+      •   Maximum Capacity: One Worker with maximum weight of 310-lbs, including clothing, tools, etc., when used as
+          a single point anchorage connector for person fall arrest or restraint system.
+
+6.2   REGULATORY COMPLIANCE:
+      •  ANSI Z359.18 Type A
+
+7.0 APPLICATIONS
+
+WARNING: Swing fall may occur when the worker is not directly under anchor point.
+
+7.1   PURPOSE: The CHA-75B Removable Concrete Anchor should be installed into a pre-drilled hole made within a
+      minimum of 3,000 PSI fully cured concrete. Additional installation specifications regarding concrete thickness and
+      edge distance are also described within the manual – for more information, refer to Section 8.5. The structure to
+      which the CHA-75B Removable Concrete Anchor is attached must be capable of supporting loads as detailed in
+      Section 4. This anchor may be installed overhead, vertically, or horizontally. If the anchor is installed below the
+      FBH dorsal d-ring, a PFAS designed for extended free fall scenarios must also be used. When properly installed,
+      the anchors may be used as part of a PFAS, restraint or work positioning system.
+
+7.2   APPLICATION LIMITS: It is imperative that the CHA-75B Removable Concrete Anchor is installed to specifications
+      detailed in this manual – specifically to ensure the correct tools are used for installation, that the hole depth and
+      diameter conform are within requirements, and that the substrate is strong enough to support the intended loads.
+      Additionally, care should be taken when reusing the anchor in a previously drilled hole and/or if the anchor is
+      difficult to remove due to being ‘lodged’ within the hole. Regardless, A COMPETENT PERSON MUST INSPECT FOR
+      PROPER INSTALLATION AND REMOVAL OF THIS REMOVABLE CONCRETE ANCHOR.
+
+7.3   APPROVED APPLICATIONS: The CHA-75B Removable Concrete Anchor may be used for the following
+      applications, as detailed in the below figures. Note that this list is intended to anticipate the most common
+      applications of this anchor and is not exhaustive.
+      A. Personal fall arrest – the anchor is designed to be used as single person anchor point for a personal fall arrest
+         system, including horizontal lifelines. Use for the purpose of suspension is prohibited.
+      B. Work positioning – the CHA-75B Removable Concrete Anchor may be used as a component of a work positioning
+         system to support the user at a work position. Work positioning systems typically include an FBH with integrated
+         side D-ring, a body belt, and a positioning lanyard. A back up PFAS is required when the user is exposed to a
+         free fall of 2 ft (1.8 m) or more.
+      C. Restraint - the CHA-75B Removable Concrete Anchor may be used as a component of a restraint system to
+         prevent the user from reaching a fall hazard. Restraint systems typically include a full body harness containing
+         a body belt and a lanyard or restraint line.
+
+
+
+
+8.0 INSTALLATION AND USE:
+
+8.1   PLAN THE PERSONAL FALL ARREST SYSTEM (PFAS): Before use, users must carefully examine the work area
+      and address all potential hazards. When working at height, falls are a serious hazard. Comprehensive fall hazard
+      management with a PFAS concerns both equipment and training with regards to the below closely related factors
+      (among other things):
+        Anchorage
+         Minimum Required Fall Clearance (MRFC)
+
+                                                                                                                          4
+          Swing Fall and Expanded Work Zone
+          Overhead (above the FBH D-ring) Anchorage
+          Non-overhead (below the FBH D-ring) Anchorage
+          Rescue Plan
+      See the personal fall arrest system manufacturer’s instructions for more information.
+
+
+8.2   PRE-USE INSTRUCTIONS: Users must inspect the CHA-75B Removable Concrete Anchor thoroughly before each
+      use. A comprehensive pre-use inspection of the CHA-75B Removable Concrete Anchor should ensure the label is
+      affixed to the anchor and the anchor is free of any faults including cracks, bends, deformation, corrosion, or twisting.
+      For more details concerning inspection, refer to Section 11. If any of these conditions exist, remove from service.
+      When reusing a previously drilled hole, always inspect the hole for damage or wear.
+
+8.3   ANCHORAGE: For requirements concerning appropriate anchor points, refer to Section 4.7. Only use compatible
+      connectors when connecting with an appropriate anchor point to avoid unintentional disengagement. Additionally,
+      ensure all connectors close and lock securely before use.
+
+8.4   MINIMUM REQUIRED FALL CLEARANCE (MRFC): The MRFC defines the minimum distance a user needs
+      between themself, and the nearest obstruction (or ground) located below the walking/working surface to avoid
+      serious injury or death in case of a fall. To ensure there is sufficient clearance in the fall path, users of this equipment
+      must determine the MRFC for units discussed in this manual. When determining the MRFC, users must consider
+      variables discussed in this manual (ie: the height of the anchor point relative to the user’s FBH D‐ring), and those
+      indicated in the user manuals of other relevant connecting devices.
+
+8.5   INSTALLATION INSTRUCTIONS
+      1. Drill a .75” (19.05 mm) diameter hole at least 3.5” (89mm) deep. The drilled hole must be straight and
+         perpendicular to the surface. Make sure the hole is of uniform diameter and free of peaks and valleys on the
+         inner wall.
+      2. Blow hole clean using compressed air.
+      3. If using a previously drilled hole, always inspect it carefully before installing this anchorage connector.
+      4. When installing the anchor, place your thumb inside the anchor loop and your first two fingers around the trigger.
+         Squeeze fingers and thumb together till the trigger and spring fully compress.
+      5. Insert unit at least 3” (76 mm) deep into hole and release the trigger. Do not force. Do not insert pass the red
+         line.
+      6.   Set the unit with a slight tug on the anchor loop. The stop sleeve must always be partially inserted into the hole.
+      7.   Refer to Table 1 for hole location and concrete thickness requirements.
+
+ WARNING: Do not alter or intentionally misuse this equipment. Attempting to install the anchors in wood, hollow block,
+steel, or any substrates other than concrete could cause anchor failure and result in serious injury or death. Take action
+to avoid sharp and/or abrasive surfaces and edges when possible.
+
+
+
+
+                                                                            Place thumb inside
+                                                                                   anchor loop
+
+                                                                           Place 2 fingers under
+                                                                          collar. Squeeze thumb
+                                                                            and fingers together.
+                                                                                                          Do not insert
+                                                                                                          past red line.
+
+
+
+
+                                                                                            Remain squeezing
+                                                                                            during insert.
+
+
+
+
+                                                                                         Remove dust
+                                                                                         and debris.
+
+
+                                                                                                                                 5
+                                                         Table 1 – Hole Drilling Requirement
+                             (A) Minimum Distance From Any Edge/Corner                             (B) Concrete Thickness
+                                                6” (153 mm)                                             12” (305 mm)
+                                                12” (305 mm)                                            5” (127 mm)
+
+
+9.0 REMOVAL:
+
+             Step 1 – To remove anchor, place a thumb on the Connection Loop while grasping the Collar with two fingers.
+             Step 2 – Push the Connection Loop and Collar together, then pull the unit out of the hole.
+
+  IMPORTANT: If the hole is damaged on anchor removal, mark hole as unusable.
+
+
+
+
+10.0 REUSE AND DISPOSAL
+
+10.1 REUSE: If the CHA-75B Removable Concrete Anchor has been subjected to forces associated with a fall, it cannot
+     be reused.
+10.2 DISPOSAL: If the CHA-75B Removable Concrete Anchor was subjected to forces associated with a fall or inspection
+     reveals an unsafe or defective condition (see criteria outlined in Section 11), it should be removed from service and
+     destroyed. Before the CHA-75B Removable Concrete Anchor is disposed, destroy the Anchor in a way to eliminate
+     the possibility of unintentional reuse.
+
+11.0 INSPECTION
+
+11.1 FREQUENCY:
+     •  Before each use the CHA-75B Removable Concrete Anchor should be visually inspected as per instructions
+        detailed in Sections 11.2 and 11.3.
+      •       Annually: A competent person other than the user must formally inspect the CHA-75B Removable Concrete
+              Anchor and its connection to its respective structure at least annually. The actual frequency of inspections should
+              consider the conditions of use or exposure. Refer to Table 2 for inspection frequency and Sections 11.2 and 11.3
+              for inspection steps. Record the inspection results in the inspection and maintenance log in Appendix B.
+
+                                                            Table 2 – Inspection Frequency
+                                                                                                                         Inspection Frequency
+Type of Use         Application Examples                                Conditions of Use                              (by a Competent Person)
+                 Rescue and confined space,         Good storage conditions, indoor or infrequent outdoor use,
+ Infrequent         factory maintenance                                                                                        Annually
+                                                             room temperature, clean environments
+   to Light
+
+                       Transportation,             Fair storage conditions, indoor and extended outdoor use, all             Semi-annually
+Moderate to
+                  Residential Construction,                  temperatures, clean or dusty environment                         to Annually
+  Heavy
+                    Utilities, Warehouse
+                 Commercial Construction, Oil       Harsh storage conditions, prolonged or continuous outdoor               Quarterly to Semi-
+ Severe to
+                  and Gas, Mining, Foundry                   use, all temperatures, dirty environment                          annually
+Continuous
+
+
+
+IMPORTANT: Anchors subjected to extreme working conditions (harsh environment, prolonged use, etc.) may require
+more frequent inspection.
+
+
+                                                                                                                                                 6
+11.2 INSPECTION STEPS: The CHA-75B Removable Concrete Anchor should be inspected as illustrated below, as per
+      the frequency detailed in Section 11.1:
+         Step 1: Check that the CHA-75B Removable Concrete Anchor is straight and is operating smoothly.
+         Step 2: Ensure the label is attached to the CHA-75B Removable Concrete Anchor and is legible (see Appendix
+          A for images of labels).
+         Step 3: Ensure all components are in good working condition – ie: not kinked, frayed, damaged, excessively
+          corroded, or defected in any way.
+         Step 4: Make sure the wedges operate and move smoothly, and that no metal burrs are present. Also ensure
+          that wedges do not exhibit any deformities.
+
+11.3 DEFECTS: Immediately remove the CHA-75B Removable Concrete Anchor from service if inspection reveals a
+     defective condition. Disposal of defective anchors should be conducted as described in Section 10.2.
+
+11.4 PRODUCT LIFE: The functional life of the CHA-75B Removable Concrete Anchor is determined by work conditions
+     and maintenance. If the product passes inspection criteria, it may remain in service.
+
+12.0 STORAGE, SERVICE, AND MAINTENANCE
+
+12.1 MAINTENANCE AND CLEANING:
+   •  Periodic cleanings will prolong the life of this product. Cleaning frequency should be determined based on inspection
+      and severity of the environment.
+   •  Clean the device with compressed air and/or a stiff brush using water or a mild soap and water solution.
+   •  Do not clean the concrete anchor with corrosive chemicals, as these may damage the product.
+   •  After cleaning, wipe all surfaces with a clean, dry cloth and hang unit to dry or use compressed air.
+
+12.2 STORAGE:
+   •  When not in use, store the device in a clean, dry, and cool environment, out of direct sunlight and free of corrosive
+      or other degrading elements.
+   •  Position the device in such a way that excess water is allowed to drain out.
+   •  Avoid exposing device to chemical or caustic vapors.
+   •  After a prolonged period of storage, thoroughly inspect the device.
+
+12.3 SERVICE: The concrete anchor is not user repairable. If the concrete anchor does not pass pre-use inspection,
+     tag as “UNUSABLE” and either (a) dispose of it, or (b) contact an authorized service center.
+
+
+
+
+                                                                                                                         7
+APPENDIX A: LABELS
+
+
+
+
+                     8
+APPENDIX B: INSPECTION RECORD
+
+
+                               Inspection Record
+   Model #:                Serial #:                Date of Manufacture:
+
+
+  INSPECTION
+               INSPECTOR   COMMENTS     PASS/FAIL     CORRECTIVE ACTION NEEDED   APPROVED BY
+     DATE
+
+
+
+
+                                                                                               9
+        Gemtor, Inc.
+      One Johnson Ave.
+     Matawan, NJ 07747
+800-405-9048 • 732-583-6200
+   sales.info@gemtor.com
+      www.gemtor.com
+
+
+
+
+                              10
+
