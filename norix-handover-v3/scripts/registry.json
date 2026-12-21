@@ -1662,5 +1662,13 @@
   "seo_title": "Schaefer 42” Industrial Drum Fan - VKM42-2-O at Anchortex",
   "seo_desc": "Schaefer VKM42-2-O is a Versa-Kool 42” industrial drum fan with 2 speeds, up to 16,600 CFM, OSHA guards, a 115V belt-drive motor, and rubber wheels. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-vkm42-2-o-42-inch-versa-kool-2-speed-mobile-drum-fan-w-osha-guards.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vk36-36-inch-circulation-fan",
+  "html": "shopify-html/SCH-VK36.html",
+  "subtitle": "Ceiling-Mounted 36” Circulation Fan with ½ HP Motor, Single-Phase or Three-Phase",
+  "seo_title": "Schaefer 36” Industrial Fan - VK36 / VK36-3 at Anchortex",
+  "seo_desc": "Schaefer VK36 is a Versa-Kool 36” industrial fan with a 1/2 HP motor, 11,400 CFM, and a ceiling mount, in single-phase or three-phase (VK36-3). Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vk36-36-inch-circulation-fan.after-merge.json"
  }
 ]
