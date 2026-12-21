@@ -1726,5 +1726,13 @@
   "seo_title": "Schaefer 20” to 36” Fan with OSHA Guards - CFO at Anchortex",
   "seo_desc": "Schaefer CFO is a 2-speed OSHA circulation fan, from a 20” fan up to a 36” fan (12,120 CFM), with a 115V motor and a 10 ft cord, in white or black. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-cfo-osha-circulation-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-twister-industrial-oscillating-fan",
+  "html": "shopify-html/SCH-TW.html",
+  "subtitle": "2-Speed Oscillating Fan Head with 90° Oscillation, OSHA Guards, and a 10 ft Cord, in 20”, 24”, or 30”, White or Black",
+  "seo_title": "Schaefer Twister Industrial Oscillating Fan at Anchortex",
+  "seo_desc": "Schaefer Twister is an industrial oscillating fan with 90° oscillation, OSHA guards, 2 speeds, and a 10 ft cord, in 20”, 24”, or 30”, white or black. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-twister-industrial-oscillating-fan.after-merge.json"
  }
 ]
