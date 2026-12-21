@@ -1742,5 +1742,13 @@
   "seo_title": "Schaefer 36” Direct Drive Fan - 363P12DD at Anchortex",
   "seo_desc": "Schaefer 363P12DD is a 36” direct drive fan in a galvanized steel panel, with 10,083 CFM and a ½ HP TEAO motor, in single-phase or three-phase (363P12DD-3). Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-363p12dd-36-inch-direct-drive-galvanized-panel-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-24cfo-swds-24-inch-washdown-duty-fan",
+  "html": "shopify-html/SCH-SWDS24.html",
+  "subtitle": "Stainless Steel Fixed-Mount Circulation Fan for Food Processing and Wet Areas, Single-Phase or Three-Phase",
+  "seo_title": "Schaefer 24” Washdown Fan - 24CFO-SWDS at Anchortex",
+  "seo_desc": "Schaefer 24CFO-SWDS is a 24” washdown fan with stainless steel OSHA guards, for food processing and wet areas, in single-phase or three-phase (24CFO-SWDS-3-Q). Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-24cfo-swds-24-inch-washdown-duty-fan.after-merge.json"
  }
 ]
