@@ -1630,5 +1630,13 @@
   "seo_title": "Schaefer Versa-Kool 8” Fan with Ceiling Mount - VK8 at Anchortex",
   "seo_desc": "Schaefer VK8 is a Versa-Kool 8” fan with 450 CFM, a 115V motor, a power cord, and a ceiling mount bracket, for spot cooling in tents and small spaces. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vk8-8-inch-circulation-fan.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vk12-12-inch-circulation-fan",
+  "html": "shopify-html/SCH-VK12.html",
+  "subtitle": "1,470 CFM Deep-Guard Circulation Fan with Power Cord and Ceiling Mount, 115/230V, White or Black",
+  "seo_title": "Schaefer Versa-Kool 12” Fan - VK12 / VK12-B at Anchortex",
+  "seo_desc": "Schaefer VK12 is a Versa-Kool 12” fan with 1,470 CFM, a 115/230V variable speed motor, a power cord, and a ceiling mount, in white or black. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vk12-12-inch-circulation-fan.json"
  }
 ]
