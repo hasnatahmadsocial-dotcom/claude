@@ -1702,5 +1702,13 @@
   "seo_title": "Schaefer 20” Air Circulator Fan - VK20 / VK20-3 at Anchortex",
   "seo_desc": "Schaefer VK20 is a Versa-Kool 20” air circulator fan with a ceiling mount, in single-phase white or black (VK20, VK20-B) or three-phase (VK20-3). Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vk20-20-inch-circulation-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vk24-24-inch-circulation-fan",
+  "html": "shopify-html/SCH-VK24.html",
+  "subtitle": "Deep-Guard 24” Circulation Fan with Ceiling Mount, Single-Phase or Three-Phase, White or Black",
+  "seo_title": "Schaefer Versa-Kool 24” Industrial Fan - VK24 at Anchortex",
+  "seo_desc": "Schaefer VK24 is a Versa-Kool 24” industrial fan with a ½ HP motor, up to 7,860 CFM, and a ceiling mount, in single-phase or three-phase (VK24-3), white or black. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vk24-24-inch-circulation-fan.after-merge.json"
  }
 ]
