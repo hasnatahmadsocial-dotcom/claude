@@ -1758,5 +1758,13 @@
   "seo_title": "Schaefer 30” Washdown Duty Fan - 30CFO-SWDS-Q at Anchortex",
   "seo_desc": "Schaefer 30CFO-SWDS-Q is a 30” washdown duty fan with a ½ HP stainless steel motor, 10,710 CFM, and OSHA guards, in single-phase or three-phase (30CFO-SWDS-3-Q). Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-30cfo-swds-q-30-inch-washdown-duty-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-cfo-hl-hazardous-location-fan",
+  "html": "shopify-html/SCH-HL.html",
+  "subtitle": "Fixed-Mount OSHA Circulation Fan with Non-Sparking Aluminum Blades and a ½ HP TEFC Motor, 7,980 or 10,670 CFM, Black",
+  "seo_title": "Schaefer Hazardous Location Fan, 24” or 30” - CFO-HL at Anchortex",
+  "seo_desc": "Schaefer CFO-HL is a hazardous location fan in 24” or 30”, with a UL listed Class I and II, Division 1 motor, non-sparking aluminum blades, and OSHA guards. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-cfo-hl-hazardous-location-fan.after-merge.json"
  }
 ]
