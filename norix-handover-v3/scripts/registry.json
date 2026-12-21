@@ -1686,5 +1686,13 @@
   "seo_title": "Schaefer VersaMist Portable Misting Fan - PVM18C at Anchortex",
   "seo_desc": "Schaefer VersaMist PVM18C is a portable misting fan with an 18” 3-speed fan, a 14-gallon tank for up to 7 hours, wheels, and a 25 ft GFCI cord, rated for outdoor use. Shop Anchortex.",
   "baseline": "baselines/schaefer/versamist-pvm18c-portable-low-pressure-misting-fan.json"
+ },
+ {
+  "handle": "schaefer-waycool-wc-1hpmfaosc-portable-evaporative-cooler",
+  "html": "shopify-html/SCH-WAYCOOL.html",
+  "subtitle": "Industrial Swamp Cooler with a 24-Gallon Tank, 3,020 CFM, and Up to 4,700 sq ft of Coverage, White or Gray",
+  "seo_title": "Schaefer WayCool Portable Evaporative Cooler at Anchortex",
+  "seo_desc": "Schaefer WayCool is a 1 HP portable evaporative cooler with an oscillating outlet, 3,020 CFM, up to 4,700 sq ft of coverage, and a 24-gallon tank, in white or gray. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-waycool-wc-1hpmfaosc-portable-evaporative-cooler.json"
  }
 ]
