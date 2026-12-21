@@ -24,7 +24,8 @@ for h in H:
         t=v['title']
         if pr==0: iss.append(f'PRICE $0 {v["sku"]} {t}')
         if ca==0:
-            if h not in NO_CA: iss.append(f'compare-at $0 {v["sku"]} {t}')
+            if h not in NO_CA and not h.startswith(("schaefer-","master-","versamist-")):  # Pinnacle: no MSRP, no compare-at (Dec 18)
+                iss.append(f'compare-at $0 {v["sku"]} {t}')
         elif h.startswith(PCT75_PREFIX):
             if abs(pr-ca*0.75)>1: iss.append(f'price not 75% of compare-at {v["sku"]} {pr} vs {ca}')
         elif h.startswith('french-creek-'):
