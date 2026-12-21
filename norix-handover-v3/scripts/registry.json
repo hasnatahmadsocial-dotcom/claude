@@ -1622,5 +1622,13 @@
   "seo_title": "French Creek Flexible Web Access Ladder - WL-10 at Anchortex",
   "seo_desc": "French Creek WL-10 is a 10 ft flexible web access ladder with a 310 lb working capacity for confined space access and rescue. Shop Anchortex.",
   "baseline": "baselines/frenchcreek/french-creek-wl-flexible-web-access-ladder.before-merge.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vk8-8-inch-circulation-fan",
+  "html": "shopify-html/SCH-VK8.html",
+  "subtitle": "Compact 450 CFM Deep-Guard Circulation Fan with Power Cord and Ceiling Mount, 115V",
+  "seo_title": "Schaefer Versa-Kool 8” Fan with Ceiling Mount - VK8 at Anchortex",
+  "seo_desc": "Schaefer VK8 is a Versa-Kool 8” fan with 450 CFM, a 115V motor, a power cord, and a ceiling mount bracket, for spot cooling in tents and small spaces. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vk8-8-inch-circulation-fan.json"
  }
 ]
