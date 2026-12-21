@@ -1790,5 +1790,13 @@
   "seo_title": "Schaefer 36” Industrial Circulation Fan - 36DF at Anchortex",
   "seo_desc": "Schaefer 36DF is a 36” direct flow industrial circulation fan with 13,140 CFM, a ½ HP TEAO motor, and a ceiling mount, in single-phase or three-phase (36DF-3). Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-36df-36-inch-direct-flow-circulation-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-twister-oscillating-pedestal-fan",
+  "html": "shopify-html/SCH-TWPRB.html",
+  "subtitle": "2-Speed Twister Fan on a Round Black Pedestal with 90° Oscillation, OSHA Guards, and a 10 ft Cord, in 20”, 24”, or 30”, White or Black",
+  "seo_title": "Schaefer Twister Oscillating Pedestal Fan at Anchortex",
+  "seo_desc": "Schaefer Twister is an oscillating pedestal fan with OSHA guards, 90° oscillation, 2 speeds, and a 10 ft cord, in 20”, 24”, or 30”, with a white or black fan head. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-twister-oscillating-pedestal-fan.after-merge.json"
  }
 ]
