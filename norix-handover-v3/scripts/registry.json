@@ -1718,5 +1718,13 @@
   "seo_title": "Schaefer VKC36 36” Deep-Guard Circulation Fan at Anchortex",
   "seo_desc": "Schaefer VKC36 is a Versa-Kool 36” deep-guard circulation fan for chain mounting, with 11,690 CFM and a ½ HP motor, in single-phase or three-phase (VKC36-3). Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vkc36-36-inch-circulation-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-cfo-osha-circulation-fan",
+  "html": "shopify-html/SCH-CFO.html",
+  "subtitle": "2-Speed Fixed-Mount Circulation Fan with OSHA Guards and a 10 ft Cord, in 20”, 24”, 30”, or 36”, White or Black",
+  "seo_title": "Schaefer 20” to 36” Fan with OSHA Guards - CFO at Anchortex",
+  "seo_desc": "Schaefer CFO is a 2-speed OSHA circulation fan, from a 20” fan up to a 36” fan (12,120 CFM), with a 115V motor and a 10 ft cord, in white or black. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-cfo-osha-circulation-fan.after-merge.json"
  }
 ]
