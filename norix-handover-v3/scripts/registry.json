@@ -1774,5 +1774,13 @@
   "seo_title": "Schaefer Industrial Pedestal Fan, 20” or 30” - PFR at Anchortex",
   "seo_desc": "Schaefer PFR is an industrial pedestal fan with OSHA guards, 2 speeds, and a 115V motor, in a 20” size (4,050 CFM) or a 30” size (9,420 CFM), white or black. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-pfr-industrial-pedestal-fan.after-merge.json"
+ },
+ {
+  "handle": "master-all-in-one-confined-space-ventilator",
+  "html": "shopify-html/SCH-MASTER.html",
+  "subtitle": "Portable Manhole Ventilator with Attachable Duct Canister and 25 ft of Ducting, 930 or 1,970 CFM, 115V",
+  "seo_title": "Master Confined Space Ventilator, 8” or 12” at Anchortex",
+  "seo_desc": "Master MB-P0813-DC25 and MB-P1210-DC25 are 8” and 12” all-in-one confined space ventilators with 930 or 1,970 CFM and 25 ft of ducting in an attachable canister. Shop Anchortex.",
+  "baseline": "baselines/schaefer/master-all-in-one-confined-space-ventilator.after-merge.json"
  }
 ]
