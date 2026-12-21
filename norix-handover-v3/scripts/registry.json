@@ -1710,5 +1710,13 @@
   "seo_title": "Schaefer Versa-Kool 24” Industrial Fan - VK24 at Anchortex",
   "seo_desc": "Schaefer VK24 is a Versa-Kool 24” industrial fan with a ½ HP motor, up to 7,860 CFM, and a ceiling mount, in single-phase or three-phase (VK24-3), white or black. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vk24-24-inch-circulation-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vkc36-36-inch-circulation-fan",
+  "html": "shopify-html/SCH-VKC36.html",
+  "subtitle": "11,690 CFM Deep-Guard Circulation Fan with ½ HP Motor for Chain Mounting, Single-Phase or Three-Phase",
+  "seo_title": "Schaefer VKC36 36” Deep-Guard Circulation Fan at Anchortex",
+  "seo_desc": "Schaefer VKC36 is a Versa-Kool 36” deep-guard circulation fan for chain mounting, with 11,690 CFM and a ½ HP motor, in single-phase or three-phase (VKC36-3). Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vkc36-36-inch-circulation-fan.after-merge.json"
  }
 ]
