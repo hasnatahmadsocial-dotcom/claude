@@ -1646,5 +1646,13 @@
   "seo_title": "Schaefer 36” Oscillating Wall Mount Fan - VKWO36 at Anchortex",
   "seo_desc": "Schaefer VKWO36 is a Versa-Kool 36” wall mount fan with 90° oscillation, 11,690 CFM, a ½ HP 115/230V motor, and the oscillating wall mount included. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vkwo36-36-inch-wall-mount-oscillating-fan.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vkm24-o-24-inch-mobile-drum-fan-w-osha-guards",
+  "html": "shopify-html/SCH-VKM24.html",
+  "subtitle": "Portable 5,640 CFM Drum Fan on Wheels with OSHA-Compliant Guards and a 5 ft Cord, 115V",
+  "seo_title": "Schaefer 24” Drum Fan with OSHA Guards - VKM24-O at Anchortex",
+  "seo_desc": "Schaefer VKM24-O is a Versa-Kool 24” drum fan on wheels with OSHA guards, 5,640 CFM, a ½ HP motor on standard 115V power, and a 5 ft cord. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vkm24-o-24-inch-mobile-drum-fan-w-osha-guards.json"
  }
 ]
