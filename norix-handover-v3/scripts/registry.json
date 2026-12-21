@@ -1750,5 +1750,13 @@
   "seo_title": "Schaefer 24” Washdown Fan - 24CFO-SWDS at Anchortex",
   "seo_desc": "Schaefer 24CFO-SWDS is a 24” washdown fan with stainless steel OSHA guards, for food processing and wet areas, in single-phase or three-phase (24CFO-SWDS-3-Q). Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-24cfo-swds-24-inch-washdown-duty-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-30cfo-swds-q-30-inch-washdown-duty-fan",
+  "html": "shopify-html/SCH-SWDS30.html",
+  "subtitle": "10,710 CFM Stainless Steel Circulation Fan with OSHA Guards for Wet and Corrosive Areas, Single-Phase or Three-Phase",
+  "seo_title": "Schaefer 30” Washdown Duty Fan - 30CFO-SWDS-Q at Anchortex",
+  "seo_desc": "Schaefer 30CFO-SWDS-Q is a 30” washdown duty fan with a ½ HP stainless steel motor, 10,710 CFM, and OSHA guards, in single-phase or three-phase (30CFO-SWDS-3-Q). Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-30cfo-swds-q-30-inch-washdown-duty-fan.after-merge.json"
  }
 ]
