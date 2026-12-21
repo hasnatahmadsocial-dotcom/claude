@@ -1638,5 +1638,13 @@
   "seo_title": "Schaefer Versa-Kool 12” Fan - VK12 / VK12-B at Anchortex",
   "seo_desc": "Schaefer VK12 is a Versa-Kool 12” fan with 1,470 CFM, a 115/230V variable speed motor, a power cord, and a ceiling mount, in white or black. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vk12-12-inch-circulation-fan.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vkwo36-36-inch-wall-mount-oscillating-fan",
+  "html": "shopify-html/SCH-VKWO36.html",
+  "subtitle": "Industrial Wall Mount Fan with 90° Oscillation, 11,690 CFM, ½ HP Motor, and Power Cord",
+  "seo_title": "Schaefer 36” Oscillating Wall Mount Fan - VKWO36 at Anchortex",
+  "seo_desc": "Schaefer VKWO36 is a Versa-Kool 36” wall mount fan with 90° oscillation, 11,690 CFM, a ½ HP 115/230V motor, and the oscillating wall mount included. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vkwo36-36-inch-wall-mount-oscillating-fan.json"
  }
 ]

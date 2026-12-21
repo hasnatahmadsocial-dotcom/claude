@@ -1390,3 +1390,5 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - VK12 set GIVEN Dec 21: SCH-VK12.html, id 6236467167420, variants unchanged (VK12 - White S601547-1 / VK12-B - Black S601547-2, $315.70, 18 lb), Andrew "pre-wired?" answered, no text change. Photos images/sch-vk12/ (Pinnacle VK12-Right + VK12-B-Right 1000x1000) as images 3-4, with alt. Baseline Dec 21 (body = live18). Sheet row 18-19.
 - **VK12 PUBLISHED Dec 21 (14:28)**: review ISSUES none, sweep OK; 4 images (2 old + Pinnacle white/black with alt). Registry (205). Sheet L18:L19 = 12/21/2026.
 - VKWO36 set GIVEN Dec 21: SCH-VKWO36.html, id 6236469788860, S601558 $1,804.80, weight 255 -> 130 (spec), Andrew "There is no black" (copy names white only). Photo images/sch-vkwo36/ (Pinnacle VKWO36.jpg 1000x1000) as image 2 with alt. Sheet row 33.
+- **VKWO36 PUBLISHED Dec 21 (14:31)**: review ISSUES none, sweep OK; 130 lb; 2 images (old + Pinnacle with alt). Registry (206). Sheet L33 = 12/21/2026.
+- VKM24-O set GIVEN Dec 21: SCH-VKM24.html, id 6236603973820, S601545 $673.10 (Andrew "ok"), weight 255 -> 55. No Pinnacle photo (Questions tab), 1 image kept. Sheet row 53.
