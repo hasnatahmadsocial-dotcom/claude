@@ -1766,5 +1766,13 @@
   "seo_title": "Schaefer Hazardous Location Fan, 24” or 30” - CFO-HL at Anchortex",
   "seo_desc": "Schaefer CFO-HL is a hazardous location fan in 24” or 30”, with a UL listed Class I and II, Division 1 motor, non-sparking aluminum blades, and OSHA guards. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-cfo-hl-hazardous-location-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-pfr-industrial-pedestal-fan",
+  "html": "shopify-html/SCH-PFR.html",
+  "subtitle": "Portable 2-Speed Circulation Fan on a Round Black Pedestal, 4,050 or 9,420 CFM, 115V, White or Black Fan Head",
+  "seo_title": "Schaefer Industrial Pedestal Fan, 20” or 30” - PFR at Anchortex",
+  "seo_desc": "Schaefer PFR is an industrial pedestal fan with OSHA guards, 2 speeds, and a 115V motor, in a 20” size (4,050 CFM) or a 30” size (9,420 CFM), white or black. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-pfr-industrial-pedestal-fan.after-merge.json"
  }
 ]
