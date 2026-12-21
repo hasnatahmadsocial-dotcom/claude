@@ -1782,5 +1782,13 @@
   "seo_title": "Master Confined Space Ventilator, 8” or 12” at Anchortex",
   "seo_desc": "Master MB-P0813-DC25 and MB-P1210-DC25 are 8” and 12” all-in-one confined space ventilators with 930 or 1,970 CFM and 25 ft of ducting in an attachable canister. Shop Anchortex.",
   "baseline": "baselines/schaefer/master-all-in-one-confined-space-ventilator.after-merge.json"
+ },
+ {
+  "handle": "schaefer-36df-36-inch-direct-flow-circulation-fan",
+  "html": "shopify-html/SCH-36DF.html",
+  "subtitle": "13,140 CFM Livestock Cooling Fan with a Narrow Airflow Pattern, ½ HP TEAO Motor, and Ceiling Mount, Single-Phase or Three-Phase",
+  "seo_title": "Schaefer 36” Industrial Circulation Fan - 36DF at Anchortex",
+  "seo_desc": "Schaefer 36DF is a 36” direct flow industrial circulation fan with 13,140 CFM, a ½ HP TEAO motor, and a ceiling mount, in single-phase or three-phase (36DF-3). Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-36df-36-inch-direct-flow-circulation-fan.after-merge.json"
  }
 ]
