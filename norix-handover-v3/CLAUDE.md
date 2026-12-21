@@ -1406,3 +1406,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - VK36-3 draft handle = its own (schaefer-versa-kool-vk36-3-36-inch-circulation-fan), NOT the conflict. The auto redirect /products/schaefer-versa-kool-vk36-36-inch-circulation-fan -> /products/products-… still exists (storefront 301) = likely cause of 'already in use'. Asked Zeemal to delete that redirect first, then retry handle.
 - 15:04 VK36 HANDLE RESTORED (schaefer-versa-kool-vk36-36-inch-circulation-fan, 200; review ISSUES none vs after-merge baseline; sweep OK). products-… URL now 301 -> VK36 (harmless). ONLY MISSING: redirect old VK36-3 URL (404).
 - VK36 page DONE + registry (209, after-merge baseline). VK36-3 redirect still missing (404) at this check; asked for screenshot of URL redirects search vk36-3.
+- 15:0x check: VK36-3 redirect still 404 (not applied). Asked for screenshot of URL redirects list (search vk36) or move on and leave redirect open.
