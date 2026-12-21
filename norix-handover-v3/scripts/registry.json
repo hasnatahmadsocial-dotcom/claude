@@ -1670,5 +1670,13 @@
   "seo_title": "Schaefer 36” Industrial Fan - VK36 / VK36-3 at Anchortex",
   "seo_desc": "Schaefer VK36 is a Versa-Kool 36” industrial fan with a 1/2 HP motor, 11,400 CFM, and a ceiling mount, in single-phase or three-phase (VK36-3). Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vk36-36-inch-circulation-fan.after-merge.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vkm36-36-inch-mobile-mobile-drum-fan-white",
+  "html": "shopify-html/SCH-VKM36.html",
+  "subtitle": "Portable 36” Drum Fan on Wheels with OSHA-Compliant Guards, 11,020 CFM, White or Black",
+  "seo_title": "Schaefer Versa-Kool 36” Drum Fan - VKM36-O at Anchortex",
+  "seo_desc": "Schaefer VKM36-O is a Versa-Kool 36” mobile drum fan with OSHA guards, 11,020 CFM, a 1/2 HP motor, and a 12 ft cord, in white or black. Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vkm36-36-inch-mobile-mobile-drum-fan-white.json"
  }
 ]
