@@ -1678,5 +1678,13 @@
   "seo_title": "Schaefer Versa-Kool 36” Drum Fan - VKM36-O at Anchortex",
   "seo_desc": "Schaefer VKM36-O is a Versa-Kool 36” mobile drum fan with OSHA guards, 11,020 CFM, a 1/2 HP motor, and a 12 ft cord, in white or black. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-versa-kool-vkm36-36-inch-mobile-mobile-drum-fan-white.json"
+ },
+ {
+  "handle": "versamist-pvm18c-portable-low-pressure-misting-fan",
+  "html": "shopify-html/SCH-PVM18C.html",
+  "subtitle": "18” 3-Speed Low Pressure Misting Fan for Work Areas and Outdoor Events, Up to 7 Hours per Fill, 115V",
+  "seo_title": "Schaefer VersaMist Portable Misting Fan - PVM18C at Anchortex",
+  "seo_desc": "Schaefer VersaMist PVM18C is a portable misting fan with an 18” 3-speed fan, a 14-gallon tank for up to 7 hours, wheels, and a 25 ft GFCI cord, rated for outdoor use. Shop Anchortex.",
+  "baseline": "baselines/schaefer/versamist-pvm18c-portable-low-pressure-misting-fan.json"
  }
 ]
