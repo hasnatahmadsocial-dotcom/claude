@@ -1694,5 +1694,13 @@
   "seo_title": "Schaefer WayCool Portable Evaporative Cooler at Anchortex",
   "seo_desc": "Schaefer WayCool is a 1 HP portable evaporative cooler with an oscillating outlet, 3,020 CFM, up to 4,700 sq ft of coverage, and a 24-gallon tank, in white or gray. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-waycool-wc-1hpmfaosc-portable-evaporative-cooler.json"
+ },
+ {
+  "handle": "schaefer-versa-kool-vk20-20-inch-circulation-fan",
+  "html": "shopify-html/SCH-VK20.html",
+  "subtitle": "Deep-Guard 20” Air Circulator Fan with Ceiling Mount, Single-Phase (White or Black) or Three-Phase",
+  "seo_title": "Schaefer 20” Air Circulator Fan - VK20 / VK20-3 at Anchortex",
+  "seo_desc": "Schaefer VK20 is a Versa-Kool 20” air circulator fan with a ceiling mount, in single-phase white or black (VK20, VK20-B) or three-phase (VK20-3). Shop Anchortex.",
+  "baseline": "baselines/schaefer/schaefer-versa-kool-vk20-20-inch-circulation-fan.after-merge.json"
  }
 ]
