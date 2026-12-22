@@ -4,6 +4,7 @@
 # PDFs gemtor/site/pdf (Gemtor_Industrial_Catalog, AirFlo flyer, 55126H harness instructions, RS3-series_ins, Tripods),
 # competitor pages gemtor/comp (Fire Safety USA products.json, GovETS), web search Dec 21,
 # Ricky's keywords = French Creek worksheet tab "Keyword Research" (Gemtor rows).
+# Batch 2 (Dec 22) = pg2.py: 3000/3010, 3005/3015, 972/872, 832, 846427, RS3, MRW, MW, TP-7, TP-9, QP-4, QP-1 (PAGES 5-16).
 # Run: python3 -I pg.py                 -> checks
 #      python3 -I pg.py build <i> <tabId> -> req_g<i>.json (0 comp, 1 collection, 2 CSRS3, 3 975/875, 4 900)
 import json,re,sys,os
@@ -298,6 +299,7 @@ add(key='g900',tab='900 - Gemtor All Day Comfort Full Body Harness',short='900: 
   'Price: $61.20 / $64.90 / $73.60, compare-at $68.05 / $72.15 / $81.80 (90%, = worksheet). No change.',
   'Images: one image (155×274). Gemtor\'s photo is 132×235, so no photo is offered.'])
 
+exec(open(os.path.join(HERE,'pg2.py')).read())  # batch 2 (Dec 22): 12 products, PAGES 5-16
 def pcontent(d):
     URL=A+d['handle']
     sp=', '.join(f'[{n}]({u})' for n,u in d['specs'])
