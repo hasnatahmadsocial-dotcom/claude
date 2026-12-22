@@ -6,7 +6,7 @@
 # Sources: live pages misc/live (Dec 21-22), licefreee.com pages + products.json misc/site (lf_*), Quest Products SDS
 #   articles (qp_*), Bob Barker Games & Puzzles + Hair Care category pages misc/comp (bb_*), web search Dec 22.
 # Run: python3 -I pm.py                 -> checks
-#      python3 -I pm.py build <i> <tabId> -> req_m<i>.json (0 plan, 1 Licefreee)
+#      python3 -I pm.py build <i> <tabId> -> req_m<i>.json (0 plan, 1 Licefreee, 2 cards, 3 board games, 4 puzzle book)
 import json,re,sys,os
 HERE=os.path.dirname(os.path.abspath(__file__))
 A='https://www.anchortex.com/products/'
@@ -66,7 +66,7 @@ PLAN=[('h1','Miscellaneous Products: Competitor Research and Merge Plan'),
 
 # ---------------- Licefreee merged ----------------
 KEPT='licefreee-gel-lice-treatment'
-LFD=dict(key='lf',tab='Licefreee - Lice Treatment (Merged)',
+LFD=dict(key='lf',brand='Licefreee',tab='Licefreee - Lice Treatment (Merged)',
  short='Licefreee: Head Lice Treatment Spray, Gel, Kit, and Everyday Shampoo (4 Products, Merged Page)',
  handle='licefreee-lice-treatment',kept=KEPT,pid=6236563046588,
  merged=[('Licefreee! Spray Lice Treatment','licefreee-spray-lice-treatment'),('Licefreee! Everyday Shampoo','licefreee-everyday-shampoo'),
@@ -134,48 +134,56 @@ LFD=dict(key='lf',tab='Licefreee - Lice Treatment (Merged)',
 def pcontent(d):
     keptURL=A+d['kept']; newURL=A+d['handle']
     srcs=', '.join(f'[{u}]({u})' for u in d['src'])
-    sp=', '.join(f'[{n}]({u})' for n,u in d['specs'])
+    sp=', '.join(f'[{n}]({u})' for n,u in d.get('specs',[]))
     p=[('h1',d['short']),('p',f"**Page kept:** [{keptURL}]({keptURL})"),('p',f"**New URL (proposed):** {newURL}"),
        ('p',f"**Pages merged into this one ({len(d['merged'])}):**")]
     p+=[('b1',f"**{m}:** [{A+h}]({A+h})") for m,h in d['merged']]
-    p+=[('p',f"**Manufacturer pages:** {srcs}"),('p',f"**Safety data sheets:** {sp}"),('p','**Keywords:** '+d['kw']),
+    p+=[('p',f"**{d.get('srclabel','Manufacturer pages')}:** {srcs}")]
+    if sp: p.append(('p',f"**Safety data sheets:** {sp}"))
+    p+=[('p','**Keywords:** '+d['kw']),
         ('h2','Recommended H1 and Subtitle'),('p',f"**H1:** {d['h1']}"),('p',f"**Current H1 (kept page):** {d['cur_h1']}"),
         ('p',f"**Subtitle:** {d['sub']}"),('p',f"**Current subtitle (kept page):** {d['cur_sub']}"),
         ('h2','Revised Product Description'),('p','Headings marked [H2] should be set as H2 on the page.')]
     p+=[('p',x) for x in d['intro']]+[('b1',x) for x in d['bullets']]
     p.append(('p','**Available Models and Options**')); p+=[('b1',x) for x in d['models']]
-    p+=d['use']+d['apps']+d['faq']+d['about']
+    if d.get('after_models'): p.append(('p',d['after_models']))
+    p+=d.get('use',[])+d['apps']+d['faq']+d.get('about',[])
     p+=[('h2','Meta Title and Description'),('p',f"**Meta title ({len(d['mt'])} characters):** {d['mt']}"),('p',f"**Current meta title (kept page):** {d['cur_mt']}"),
         ('p',f"**Meta description ({len(d['md'])} characters):** {d['md']}"),('p',f"**Current meta description:** {d['cur_md']}")]
     p.append(('h2','Notes and Questions')); p+=[('n1',x) for x in d['notes']]
     return p
 
-PAGES=[(dict(key='plan',tab='Research and Merge Plan'),PLAN),(LFD,pcontent(LFD))]
+exec(open(os.path.join(HERE,'pm_games.py'),encoding='utf-8').read())
+PAGES=[(dict(key='plan',tab='Research and Merge Plan'),PLAN),(LFD,pcontent(LFD)),(GC,gcontent(GC)),(GB,gcontent(GB)),(PZ,scontent(PZ))]
 
 def norm(s): return re.sub(r'[\s\-–/]+',' ',re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',s).replace('*','').lower())
 def checks():
+    H2OK=('[H2] Applications','[H2] Frequently Asked Questions','[H2] How to Use','[H2] About Licefreee')
     for d,c in PAGES:
-        e=[]
+        e=[]; hdr=True; models=set('**'+m.split('**')[1] for m in d.get('models',[]))
         for k,t in c:
+            if k=='h2': hdr=False
             if '—' in t: e.append('EMDASH:'+t[:40])
             if '  ' in t: e.append('DBLSPACE:'+t[:40])
             if t!=t.strip(): e.append('TRAIL:'+t[:40])
             if re.search(r'\d"',t): e.append('STRAIGHTQ:'+t[:50])
             if re.search(r"\d'",t): e.append('FOOTMARK:'+t[:50])
-            if k=='b1' and t.rstrip().endswith('.') and d['key']!='plan' and not t.startswith('**FG'): e.append('BULLETDOT:'+t[:40])
-            if k=='h3' and t.startswith('[H2]') and t not in ('[H2] Applications','[H2] Frequently Asked Questions','[H2] How to Use','[H2] About Licefreee'): e.append('H2:'+t)
-            if '–' in t and not (k=='h1' or t.startswith(('**FG',))): e.append('ENDASH:'+t[:50])
-            if k!='n1' and re.search(r'anchortex\.com/products/',t) and not t.startswith(('**Page kept','**Licefreee!')): e.append('PRODUCTLINK:'+t[:40])
+            ism=any(t.startswith(m) for m in models)
+            if k=='b1' and t.rstrip().endswith('.') and d['key']!='plan' and not ism: e.append('BULLETDOT:'+t[:40])
+            if k=='h3' and t.startswith('[H2]') and t not in H2OK: e.append('H2:'+t)
+            if '–' in t and not (k=='h1' or (ism and d['key']=='lf')): e.append('ENDASH:'+t[:50])
+            if k!='n1' and not hdr and re.search(r'anchortex\.com/products/',t): e.append('PRODUCTLINK:'+t[:40])
             if 'placeholder' in t.lower(): e.append('PLACEHOLDER')
         if d['key']=='plan': print(d['tab'],'| paras',len(c),e or 'ok'); continue
         if not(50<=len(d['mt'])<=65): e.append('MT %d'%len(d['mt']))
         if not(140<=len(d['md'])<=195): e.append('MD %d'%len(d['md']))
         if not d['md'].endswith('Shop Anchortex.') or not d['mt'].endswith(' at Anchortex'): e.append('ANCHORTEX')
-        if not d['md'].startswith('Licefreee ') or not d['mt'].startswith('Licefreee ') or not d['h1'].startswith('Licefreee '): e.append('BRAND FIRST')
+        b=d.get('brand')
+        if b and not (d['md'].startswith(b+' ') and d['mt'].startswith(b+' ') and d['h1'].startswith(b+' ')): e.append('BRAND FIRST')
         if len(d['tab'])>50: e.append('TAB %d'%len(d['tab']))
-        k=norm(d['primary']); faq=norm(' '.join(t for _,t in d['faq'])); first=norm(d['intro'][0]).split('. ')[0]
-        pl={'H1':k in norm(d['h1']),'first':k in first,'FAQ':k in faq,'MT':k in norm(d['mt']),'MD':k in norm(d['md'])}
-        if not all(pl.values()): e.append('KW-PLACEMENT')
+        kk=norm(d['primary']); faq=norm(' '.join(t for _,t in d['faq'])); first=norm(d['intro'][0]).split('. ')[0]
+        pl={'H1':kk in norm(d['h1']),'sub':kk in norm(d['sub']),'first':kk in first,'FAQ':kk in faq,'MT':kk in norm(d['mt']),'MD':kk in norm(d['md'])}
+        if not all(v for x,v in pl.items() if x!='sub'): e.append('KW-PLACEMENT')
         print(d['tab'],'| mt',len(d['mt']),'md',len(d['md']),'| paras',len(c),e or 'ok'); print('   ',pl)
 if __name__=='__main__':
     if len(sys.argv)>1 and sys.argv[1]=='build':
