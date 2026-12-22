@@ -6,7 +6,7 @@
 # Sources: live pages misc/live (Dec 21-22), licefreee.com pages + products.json misc/site (lf_*), Quest Products SDS
 #   articles (qp_*), Bob Barker Games & Puzzles + Hair Care category pages misc/comp (bb_*), web search Dec 22.
 # Run: python3 -I pm.py                 -> checks
-#      python3 -I pm.py build <i> <tabId> -> req_m<i>.json (0 plan, 1 Licefreee, 2 cards, 3 board games, 4 puzzle book)
+#      python3 -I pm.py build <i> <tabId> -> req_m<i>.json (0 plan, 1 Licefreee, 2 cards, 3 board games, 4 puzzle book, 5 G500006)
 import json,re,sys,os
 HERE=os.path.dirname(os.path.abspath(__file__))
 A='https://www.anchortex.com/products/'
@@ -155,6 +155,7 @@ def pcontent(d):
 
 exec(open(os.path.join(HERE,'pm_games.py'),encoding='utf-8').read())
 PAGES=[(dict(key='plan',tab='Research and Merge Plan'),PLAN),(LFD,pcontent(LFD)),(GC,gcontent(GC)),(GB,gcontent(GB)),(PZ,scontent(PZ))]
+exec(open(os.path.join(HERE,'pm_g6.py'),encoding='utf-8').read()); PAGES.append((AS,scontent(AS)))
 
 def norm(s): return re.sub(r'[\s\-–/]+',' ',re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',s).replace('*','').lower())
 def checks():
