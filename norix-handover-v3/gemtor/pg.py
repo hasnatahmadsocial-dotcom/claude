@@ -280,7 +280,7 @@ add(key='g900',tab='900 - Gemtor All Day Comfort Full Body Harness',short='900: 
   ('p','**What is a full body harness?**'),
   ('p','A harness with shoulder, chest, and leg straps that spreads the force of a fall over the thighs, pelvis, chest, and shoulders. OSHA requires one for personal fall arrest, connected at the back D-ring.'),
   ('p','**What size should I order?**'),
-  ('p','Universal (900-2) fits most workers. XL (900-4) and 2XL (900-9) are for larger workers. See the Gemtor size chart before ordering.'),
+  ('p','Universal (900-2), XL (900-4), or 2XL (900-9). The Gemtor size chart picks the size by the worker\'s height and weight, so check it before ordering.'),
   ('p','**Does the 900 have a waist belt or pads?**'),
   ('p','No. It is Gemtor\'s lightweight harness. For a waist belt and padding, see the Gemtor AirFlo Elite harnesses.')],
  about=HARN_COMMON+GEM_ABOUT,
