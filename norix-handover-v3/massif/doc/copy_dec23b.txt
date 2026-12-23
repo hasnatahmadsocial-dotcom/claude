@@ -1,0 +1,274 @@
+h1  Massif Sample Pages: Partial vs Full Rewrite
+p   You asked for a couple of samples of both partial and full rewrites, and for suggestions. I did 2 products, each written both ways, so you can compare them side by side:
+li  MPNT00069O / M304760: 2-Piece Flight Suit Pant (V2), Military. This is the page you named, and your price list adds women’s fit variants to it.
+li  MSRT00009 / M304721: Cool Knit T-Shirt. A base layer, also getting women’s fit variants from the price list.
+p   The H1, subtitle, meta title, and meta description are the same in both versions of a product. Only the description body is different.
+h2  What Each Version Does
+p   Partial rewrite (selective optimization)
+li  New H1, subtitle, meta title, and meta description
+li  New opening paragraph (our current one is Massif’s text word for word)
+li  Massif’s feature bullets kept as plain bullets; only errors fixed, approvals on one line, and the fabric and flame-resistance spec added
+li  Women’s fit and the new colors from the price list added to the sizes and colors bullets
+li  New Applications section and the standard About Massif section
+li  HTML cleaned: no font code, no empty lines or extra line breaks
+p   Full rewrite
+li  Everything in the partial rewrite
+li  Opening rewritten as 2 short paragraphs that describe the men’s and women’s fit as one product
+li  Bullets rewritten in plain language and grouped under short H2s: Features, Fabric and Approvals, Sizes, Colors, and Care
+li  Care instructions and the Berry Amendment line from Massif’s tech sheet added
+li  A short FAQ (2 or 3 questions)
+h2  My Recommendation
+p   I would use the partial rewrite on most Massif pages. Massif’s feature bullets are accurate and match its tech sheets, so rewriting them adds work and the risk of changing a technical detail, without much SEO gain. The new opening, H1, metas, and Applications section are where the page gains the most.
+p   Merging men’s and women’s fit does not need a full rewrite. As the partial samples show, it only changes the opening sentence and the sizes and colors bullets.
+p   I would do a full rewrite only where the current page is thin or has wrong information, or where a page combines several products and Massif’s bullets no longer fit.
+h2  Collections
+p   Yes, I think the group makes sense: one brand page (Massif) plus 3 type pages (Military Base Layer, Military Shirts and Pants, Military Outerwear). That matches how buyers shop: by brand, or by the layer they need. The 3 type pages also hold Drifire, UJF, Propper, and Tru-Spec products, so their copy should stay brand-neutral.
+p   The collections exist today (Massif 34 products, Military & Security - Base Layer Undergarments 82, Military Tactical Clothing - Shirts and Pants 52, Military Clothing - Outerwear 36). Some Massif products sit in a collection that does not fit them. My suggestions:
+li  2-Piece Flight Suit Pant V2 and V3: only in Outerwear. Move them to Shirts and Pants (the matching flight suit jackets are already there).
+li  Non-FR Quarter Zip Combat Shirt: in Outerwear and Shirts and Pants. Shirts and Pants only.
+li  Flamestretch Union Suit: in Base Layer and Shirts and Pants. Base Layer only.
+li  Elements jackets (Tactical, NAVAIR, CWAS, First Responder) and the 2 flight suit jackets: in Outerwear and Shirts and Pants. The Elements jackets are outer jackets, so Outerwear only. The flight suit jackets can stay in both.
+li  Cold Weather Flight Gloves: in none of the 3 type collections. Add to Outerwear, with the beanie and skull cap that are already there.
+p   These are collection settings only. They do not change any product page.
+h2  Notes and Questions
+li  Prices: Massif’s website still shows $422.54 for the flight pant and $95.83 for the Cool Knit T-Shirt, the same as our compare-at prices. The 2027 price list has higher MSRPs ($443.67 and $98.70), so I think it takes effect in 2027. 25 of our 34 Massif pages have a compare-at below the 2027 MSRP. I did not change any prices. Should we update compare-at prices when the 2027 list starts?
+li  Variants: I followed your note: base SKU without -01 (M304760, M304721) on the new women’s variants, same price for all sizes. The existing Cool Knit variants already have M304721-01 to -14; I left those as they are.
+li  Keywords: there is no keyword research from Ricky for Massif yet. ChatGPT’s keyword list has no search volumes, so I used Massif’s product names and plain search terms (flight suit pant, FR flight pants, FR base layer, FR t-shirt). Will Ricky send keywords for Massif?
+li  About Massif: I used the final text you agreed with ChatGPT, with links to the Massif collection and our GSA contract page (/pages/gsa-contract). The GSA link is not a collection link; I think it is fine here because you asked for it.
+li  Made in the USA: confirmed on Massif’s FAQ ("Every fabric and garment are designed, prototyped, and manufactured in the United States") and on its tech sheets ("100% Made in the USA", "Berry Amendment Compliant").
+li  HTML errors found on the 2 sample pages (fixed in both versions): flight pant = empty paragraph after the opening, font-size span on "Approvals:", extra <br> line breaks; Cool Knit = empty paragraph, the About Massif text wrapped in leftover <div> code from another site, and an approval line with repeated text.
+h1  MPNT00069O: Massif 2-Piece Flight Suit Pant V2, Military (Partial Rewrite)
+p   Product URL: https://www.anchortex.com/products/massif-mpnt00069o-2-piece-flight-suit-pant-v2-military-fr
+p   Manufacturer pages: Men’s fit (V2, OCP), Women’s fit, Military approvals
+p   Tech sheet: Massif 2-Piece Flight Suit, Military (men’s fit)
+p   Version: Partial rewrite. New opening, H1, subtitle, metas, Applications and About Massif; Massif’s bullets kept with errors fixed; women’s fit added.
+h2  Recommended H1 and Subtitle
+p   H1: Massif Military FR Flight Suit Pant V2, Men’s and Women’s Fit – MPNT00069O / MPNT00084
+p   Subtitle: Flame-Resistant Sigma 4 Star™ Ripstop Flight Pant for Military Aircrew, Made in the USA
+p   Current H1: Massif MPNT00069O 2-Piece Flight Suit Pant (V2) - Military (FR)
+p   Current subtitle: Massif MPNT00069O-OCPV2 2-Piece Flight Suit Pant (V2) - Military (FR)
+h2  Revised Product Description
+p   Headings marked [H2] should be set as H2 on the page.
+p   The Massif 2-Piece Flight Suit Pant (V2), Military is a flame-resistant (FR) flight pant made in the USA from Sigma 4 Star™ ripstop fabric with DuPont™ Kevlar® and Nomex® brand fiber. Its patented 3-point attachment system connects it to the matching Massif 2-Piece Flight Suit Jacket, for flexibility while keeping coverage during flash fire events. Mesh-lined pockets help reduce heat stress and dry quickly. It is available in men’s and women’s fit.
+li  Sigma 4 Star™ ripstop fabric with DuPont™ Kevlar® and Nomex® brand fiber
+li  All fabrics pass the ASTM D6413/F2302 performance specification for flame resistance
+li  Flight Suit Pants with patented 3-point attachment system integrates with corresponding Massif® Flight Suit Jacket
+li  Contoured waistband with integrated elastic for adaptive fit
+li  Reinforced secure belt loops for superior durability
+li  Extended fly zipper for bladder relief in flight
+li  Slot-button waistband closure for enhanced durability
+li  Bias-cut gusset for maximum range of motion
+li  Articulated knees
+li  Snap closure Knife Pocket with webbing reinforced liner
+li  Zipper closure Dual Entry™ Cargo Pockets with bellows
+li  Mesh hand and cargo pocket bags for ventilation and drainage
+li  Zipper closure calf pockets with bellows
+li  Zippered leg gussets for donning and doffing over boots
+li  Approvals: AFSOC approved; approved by NAVAIR State of the Art Survival Items (SOASI) for helicopter, fixed-wing (non-ejection seat) aircrew as well as flight deck personnel/maintainers; U.S. Coast Guard approved; approved for CBP Air and Marine Operations (AMO)
+li  Sizes: XS-3XL in Short (30” inseam), Regular (32”), and Long (34”), men’s and women’s fit
+li  Colors: men’s fit OCP (MPNT00069O); women’s fit OCP, Sage Green, and NAVAIR Tan (MPNT00084)
+li  OCP is restricted to U.S. military customers
+h3  [H2] Applications
+p   The flight suit pant is approved for helicopter and fixed-wing (non-ejection seat) aircrew and for flight deck personnel and maintainers under NAVAIR, and it is approved by AFSOC, the U.S. Coast Guard, and CBP Air and Marine Operations. Wear it with the matching Massif 2-Piece Flight Suit Jacket to keep coverage during flash fire events. Explore more Military Tactical Clothing: Shirts and Pants at Anchortex.
+h3  [H2] About Massif
+p   Massif specializes in high-performance flame-resistant (FR) clothing designed for military personnel, aviation crews and professionals working in demanding environments. Made in the USA, Massif apparel combines advanced fabric technology with durability, comfort and freedom of movement.
+p   Anchortex supplies a wide selection of Massif military clothing and flame-resistant apparel, including base layers, combat uniforms, flight suits, outerwear and accessories. Many of these products are available through our GSA contract. Military and government buyers are encouraged to contact us for a GSA quote.
+h2  Meta Title and Description
+p   Meta title: Massif FR Flight Suit Pant V2, Military - Anchortex
+p   Meta description: Massif 2-Piece Flight Suit Pant V2: flame-resistant Sigma 4 Star ripstop with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.
+p   Current meta title: Massif MPNT00069O-OCPV2 2-Piece Flight Suit Pant (V2) - Military (FR) | Anchortex
+p   Current meta description: Government and GSA pricing on Massif high performace tactical uniforms and apparel for U.S. military and tactical operators.
+h2  Variants
+p   From your price list note "add variants for M304760". Options: Fit, Color, Size. 84 variants in total, all SKU M304760 (base SKU, as you said), all $388.70 / compare-at $422.54, 2 lb (as now).
+li  Men’s, OCP: 21 sizes (XS-3XL in Short, Regular, Long), as now (MPNT00069O-OCPV2)
+li  Women’s, OCP: 21 sizes (MPNT00084O-OCPV2)
+li  Women’s, Sage Green: 21 sizes (MPNT00084S-SAGRNV2)
+li  Women’s, NAVAIR Tan: 21 sizes (MPNT00084N-NVTANV2)
+h2  Notes and Questions
+li  Colors: the men’s Sage Green and NAVAIR Tan pants are on our V3 page (M304759, MPNT00069 V3). Your price list puts the women’s Sage Green and NAVAIR Tan on this V2 page (M304760). I followed the price list. Another option: put the women’s Sage Green and NAVAIR Tan on the V3 page, so each page has the same colors for men and women. Which do you prefer?
+li  Approvals: Massif’s V2 product page lists AFSOC, NAVAIR SOASI, U.S. Coast Guard, and CBP AMO (the same as our page, so they are verified). Massif’s women’s fit page lists no approvals; its approvals page gives the women’s 2-piece flight suit interim Safe-to-Fly. I wrote the approvals for the product as a whole. Is that OK, or should I say which fit each approval covers?
+li  First bullet fixed: our page says "Constructed with Dupont Kevlar and Nomex brand fiber – the first flame-resistant fiber selected for use in military uniforms". That sentence is from Massif’s Cool Knit page, not the flight pant. Massif names the pant fabric Sigma 4 Star ripstop, so I used that.
+li  Variant names: the current color value is "OCP (MPNT00069O-OCPV2)". I suggest plain color names (OCP, Sage Green, NAVAIR Tan) with the part numbers in the description. OK?
+li  Collections: this page is only in Military Clothing - Outerwear. I linked Military Tactical Clothing - Shirts and Pants in Applications and suggest moving it there (see the Approach tab).
+li  Meta description is 172 characters with the Anchortex sentence (the brand + product first rule we use now). The current one is a general Massif text with a typo ("performace").
+li  Photos: the 3 current photos are 351×750 and 600×750 (below the 500×500 minimum in one direction for the first 2). Massif’s women’s fit page has photos; I can add them (500×500 or larger, short alt text) once you approve the variants.
+h1  MPNT00069O: Massif 2-Piece Flight Suit Pant V2, Military (Full Rewrite)
+p   Product URL: https://www.anchortex.com/products/massif-mpnt00069o-2-piece-flight-suit-pant-v2-military-fr
+p   Manufacturer pages: Men’s fit (V2, OCP), Women’s fit, Military approvals
+p   Tech sheet: Massif 2-Piece Flight Suit, Military (men’s fit)
+p   Version: Full rewrite. Everything rewritten in plain language, grouped under short H2s, with care, Berry Amendment, and a short FAQ. H1, subtitle, and metas are the same as the partial version.
+h2  Recommended H1 and Subtitle
+p   H1: Massif Military FR Flight Suit Pant V2, Men’s and Women’s Fit – MPNT00069O / MPNT00084
+p   Subtitle: Flame-Resistant Sigma 4 Star™ Ripstop Flight Pant for Military Aircrew, Made in the USA
+p   Current H1: Massif MPNT00069O 2-Piece Flight Suit Pant (V2) - Military (FR)
+p   Current subtitle: Massif MPNT00069O-OCPV2 2-Piece Flight Suit Pant (V2) - Military (FR)
+h2  Revised Product Description
+p   Headings marked [H2] should be set as H2 on the page.
+p   The Massif 2-Piece Flight Suit Pant (V2), Military is a flame-resistant (FR) flight pant for military pilots and aircrew. It is made in the USA from Sigma 4 Star™ ripstop fabric with DuPont™ Kevlar® and Nomex® brand fiber, and Massif developed it with feedback from users across several service branches and aircraft platforms.
+p   A patented 3-point attachment system connects the pant to the matching Massif 2-Piece Flight Suit Jacket, so you can move freely while staying covered during a flash fire. Mesh-lined pockets help reduce heat stress and dry quickly. The pant comes in a men’s fit (OCP) and a women’s fit (OCP, Sage Green, and NAVAIR Tan).
+h3  [H2] Features
+li  Patented 3-point attachment system that connects to the matching Massif Flight Suit Jacket
+li  Contoured waistband with built-in elastic and a slot-button closure
+li  Reinforced belt loops
+li  Extended fly zipper for bladder relief in flight
+li  Bias-cut gusset and articulated knees for range of motion
+li  Zippered Dual Entry™ cargo pockets with bellows
+li  Zippered calf pockets with bellows
+li  Snap-closure knife pocket with a webbing-reinforced liner
+li  Mesh hand and cargo pocket bags for ventilation and drainage
+li  Zippered leg gussets for putting the pant on and taking it off over boots
+h3  [H2] Fabric and Approvals
+li  Sigma 4 Star™ ripstop fabric with DuPont™ Kevlar® and Nomex® brand fiber
+li  All fabrics pass the ASTM D6413/F2302 performance specification for flame resistance
+li  USAF authorized Safe-to-Fly (StF); the women’s fit has interim Safe-to-Fly approval
+li  AFSOC approved
+li  Approved by NAVAIR State of the Art Survival Items (SOASI) for helicopter and fixed-wing (non-ejection seat) aircrew and for flight deck personnel and maintainers
+li  U.S. Coast Guard approved
+li  Approved for CBP Air and Marine Operations (AMO)
+li  Made in the USA and Berry Amendment compliant
+h3  [H2] Sizes, Colors, and Care
+li  Men’s fit: OCP (MPNT00069O)
+li  Women’s fit: OCP, Sage Green, and NAVAIR Tan (MPNT00084)
+li  Sizes XS-3XL, each in Short (30” inseam), Regular (32”), and Long (34”)
+li  Men’s and women’s fit use separate Massif size charts. Size up if you are between measurements.
+li  OCP is restricted to U.S. military customers
+li  Care: turn inside out, machine wash cold, tumble dry low; no chlorine bleach, fabric softener, or starch; do not dry clean
+h3  [H2] Applications
+p   The flight suit pant is approved for helicopter and fixed-wing (non-ejection seat) aircrew and for flight deck personnel and maintainers under NAVAIR, and it is approved by AFSOC, the U.S. Coast Guard, and CBP Air and Marine Operations. Wear it with the matching Massif 2-Piece Flight Suit Jacket to keep coverage during flash fire events. Explore more Military Tactical Clothing: Shirts and Pants at Anchortex.
+h3  [H2] Frequently Asked Questions
+p   Who can buy the OCP color?
+p   Massif restricts the OCP pattern to U.S. military customers.
+p   Is the jacket included?
+p   No. The pant is sold on its own. It connects to the matching Massif 2-Piece Flight Suit Jacket, which is sold separately.
+p   What is the difference between the men’s and women’s fit?
+p   Both use the same fabric and features. The women’s fit is cut to Massif’s women’s size chart.
+h3  [H2] About Massif
+p   Massif specializes in high-performance flame-resistant (FR) clothing designed for military personnel, aviation crews and professionals working in demanding environments. Made in the USA, Massif apparel combines advanced fabric technology with durability, comfort and freedom of movement.
+p   Anchortex supplies a wide selection of Massif military clothing and flame-resistant apparel, including base layers, combat uniforms, flight suits, outerwear and accessories. Many of these products are available through our GSA contract. Military and government buyers are encouraged to contact us for a GSA quote.
+h2  Meta Title and Description
+p   Meta title: Massif FR Flight Suit Pant V2, Military - Anchortex
+p   Meta description: Massif 2-Piece Flight Suit Pant V2: flame-resistant Sigma 4 Star ripstop with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.
+p   Current meta title: Massif MPNT00069O-OCPV2 2-Piece Flight Suit Pant (V2) - Military (FR) | Anchortex
+p   Current meta description: Government and GSA pricing on Massif high performace tactical uniforms and apparel for U.S. military and tactical operators.
+h2  Variants
+p   From your price list note "add variants for M304760". Options: Fit, Color, Size. 84 variants in total, all SKU M304760 (base SKU, as you said), all $388.70 / compare-at $422.54, 2 lb (as now).
+li  Men’s, OCP: 21 sizes (XS-3XL in Short, Regular, Long), as now (MPNT00069O-OCPV2)
+li  Women’s, OCP: 21 sizes (MPNT00084O-OCPV2)
+li  Women’s, Sage Green: 21 sizes (MPNT00084S-SAGRNV2)
+li  Women’s, NAVAIR Tan: 21 sizes (MPNT00084N-NVTANV2)
+h2  Notes and Questions
+li  Colors: the men’s Sage Green and NAVAIR Tan pants are on our V3 page (M304759, MPNT00069 V3). Your price list puts the women’s Sage Green and NAVAIR Tan on this V2 page (M304760). I followed the price list. Another option: put the women’s Sage Green and NAVAIR Tan on the V3 page, so each page has the same colors for men and women. Which do you prefer?
+li  Approvals: Massif’s V2 product page lists AFSOC, NAVAIR SOASI, U.S. Coast Guard, and CBP AMO (the same as our page, so they are verified). Massif’s women’s fit page lists no approvals; its approvals page gives the women’s 2-piece flight suit interim Safe-to-Fly. I wrote the approvals for the product as a whole. Is that OK, or should I say which fit each approval covers?
+li  First bullet fixed: our page says "Constructed with Dupont Kevlar and Nomex brand fiber – the first flame-resistant fiber selected for use in military uniforms". That sentence is from Massif’s Cool Knit page, not the flight pant. Massif names the pant fabric Sigma 4 Star ripstop, so I used that.
+li  Variant names: the current color value is "OCP (MPNT00069O-OCPV2)". I suggest plain color names (OCP, Sage Green, NAVAIR Tan) with the part numbers in the description. OK?
+li  Collections: this page is only in Military Clothing - Outerwear. I linked Military Tactical Clothing - Shirts and Pants in Applications and suggest moving it there (see the Approach tab).
+li  Meta description is 172 characters with the Anchortex sentence (the brand + product first rule we use now). The current one is a general Massif text with a typo ("performace").
+li  Photos: the 3 current photos are 351×750 and 600×750 (below the 500×500 minimum in one direction for the first 2). Massif’s women’s fit page has photos; I can add them (500×500 or larger, short alt text) once you approve the variants.
+h1  MSRT00009: Massif Cool Knit T-Shirt (Partial Rewrite)
+p   Product URL: https://www.anchortex.com/products/massif-msrt00009-flame-resistant-cool-knit-short-sleeve-t-shirt
+p   Manufacturer pages: Men’s fit, Women’s fit, Military approvals
+p   Tech sheet: Cool Knit Lightweight Base Layers
+p   Version: Partial rewrite. New opening, H1, subtitle, metas, Applications and About Massif; Massif’s bullets kept with errors fixed; women’s fit added.
+h2  Recommended H1 and Subtitle
+p   H1: Massif Cool Knit FR T-Shirt, Men’s and Women’s Fit – MSRT00009 / MSRT00055
+p   Subtitle: Lightweight Flame-Resistant Base Layer T-Shirt with Kevlar® and Nomex®, Made in the USA
+p   Current H1: Massif MSRT00009 Cool Knit T-Shirt (FR)
+p   Current subtitle: Massif MSRT00009B-BLACK-REG, MSRT00009T-TN499-REG Massif Cool Knit Flame Resistant Short Sleeve T-Shirt - Lightweight Baselayer Shirt
+h2  Revised Product Description
+p   Headings marked [H2] should be set as H2 on the page.
+p   The Massif Cool Knit T-Shirt is a lightweight flame-resistant (FR) base layer made in the USA from Massif’s Cool Knit® fabric with DuPont™ Kevlar® and Nomex® brand fiber. It wicks sweat away from your skin to keep you cool and prevent saturation, has four-way stretch for a trim fit that keeps its shape, and packs down small. It is available in men’s and women’s fit.
+li  Short-sleeved Baselayer with a high neckline for protection
+li  Flat seam construction with narrow collar for comfort
+li  Underarm gussets for maximum range of motion
+li  Highly compressible for easy stowage
+li  Exceptional wicking for warm environments and strenuous activity
+li  Rolled forward shoulder seams to alleviate chafing
+li  All fabrics pass the ASTM D6413/F2302 performance specification for flame resistance
+li  Approvals: approved by U.S. Army, Army National Guard; Safe-to-Fly (StF) approved by U.S. Air Force, Air National Guard; USAF Letter of Approval Flame-Resistant Certification; approved by NAVAIR State of the Art Survival Items (SOASI) for helicopter, fixed-wing (non-ejection seat) aircrew as well as flight deck personnel/maintainers; U.S. Coast Guard approved; National Business Center, Aviation Management Directorate (AMD) approved for wear under a flight suit or under the yellow shirt and green pants; approved for CBP Air and Marine Operations (AMO); DEA approved
+li  Sizes: XS-3XL, men’s and women’s fit
+li  Colors: men’s fit Black and Tan 499 (MSRT00009); women’s fit Black (MSRT00055)
+h3  [H2] Applications
+p   The Cool Knit T-Shirt is worn as the first layer under a flight suit or uniform, in warm environments and during strenuous activity. It is approved for helicopter and fixed-wing (non-ejection seat) aircrew and flight deck personnel under NAVAIR, and by the U.S. Army, U.S. Air Force, U.S. Coast Guard, CBP Air and Marine Operations, the DEA, and the Aviation Management Directorate. Explore more Military and Security Base Layers at Anchortex.
+h3  [H2] About Massif
+p   Massif specializes in high-performance flame-resistant (FR) clothing designed for military personnel, aviation crews and professionals working in demanding environments. Made in the USA, Massif apparel combines advanced fabric technology with durability, comfort and freedom of movement.
+p   Anchortex supplies a wide selection of Massif military clothing and flame-resistant apparel, including base layers, combat uniforms, flight suits, outerwear and accessories. Many of these products are available through our GSA contract. Military and government buyers are encouraged to contact us for a GSA quote.
+h2  Meta Title and Description
+p   Meta title: Massif Cool Knit FR T-Shirt Base Layer - Anchortex
+p   Meta description: Massif Cool Knit FR T-Shirt: a lightweight flame-resistant base layer with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.
+p   Current meta title: Massif MSRT00009 Flame Resistant Cool Knit Short Sleeve T-Shirt | Anchortex
+p   Current meta description: Government and GSA pricing on Massif high performace tactical uniforms and apparel for U.S. military and tactical operators.
+h2  Variants
+p   From your price list note "add variants" (MSRT00055B-BLACK). Options: Fit, Color, Size. 21 variants in total, all $88.20 / compare-at $95.83, 2 lb (as now).
+li  Men’s, Black: 7 sizes XS-3XL, as now (M304721-01 to -07)
+li  Men’s, Tan 499: 7 sizes XS-3XL, as now (M304721-08 to -14)
+li  Women’s, Black: 7 sizes XS-3XL, new, SKU M304721 (base SKU, as you said)
+h2  Notes and Questions
+li  Approvals: all 8 approvals on our page are on Massif’s Cool Knit page and its approvals page, so they are verified. Massif’s women’s fit page shows only Safe-to-Fly; its approvals page names men’s and women’s Cool Knit only for the DEA. I wrote the approvals for the product as a whole. Is that OK?
+li  Fixed: the AMD approval line repeats "for wear under a flight suit or under the yellow shirt and green pants" twice on our page. Also removed the en dashes in "U.S. Army – Army National Guard" (our no-dash rule).
+li  Women’s colors: the price list has the women’s T-Shirt in Black only (MSRT00055B). Massif’s website also shows Black only. Tan 499 is men’s only.
+li  Size option: the current size values say "XS Regular" etc. Cool Knit has only one length, so I suggest XS, S, M... without "Regular". OK?
+li  Meta description is 169 characters with the Anchortex sentence. The current one is the general Massif text with a typo ("performace").
+li  Photos: 2 current photos (Tan 499, Black, 1250×1000). Massif’s women’s fit page has photos; I can add them (500×500 or larger, short alt text) once you approve the variants.
+h1  MSRT00009: Massif Cool Knit T-Shirt (Full Rewrite)
+p   Product URL: https://www.anchortex.com/products/massif-msrt00009-flame-resistant-cool-knit-short-sleeve-t-shirt
+p   Manufacturer pages: Men’s fit, Women’s fit, Military approvals
+p   Tech sheet: Cool Knit Lightweight Base Layers
+p   Version: Full rewrite. Everything rewritten in plain language, grouped under short H2s, with care, Berry Amendment, and a short FAQ. H1, subtitle, and metas are the same as the partial version.
+h2  Recommended H1 and Subtitle
+p   H1: Massif Cool Knit FR T-Shirt, Men’s and Women’s Fit – MSRT00009 / MSRT00055
+p   Subtitle: Lightweight Flame-Resistant Base Layer T-Shirt with Kevlar® and Nomex®, Made in the USA
+p   Current H1: Massif MSRT00009 Cool Knit T-Shirt (FR)
+p   Current subtitle: Massif MSRT00009B-BLACK-REG, MSRT00009T-TN499-REG Massif Cool Knit Flame Resistant Short Sleeve T-Shirt - Lightweight Baselayer Shirt
+h2  Revised Product Description
+p   Headings marked [H2] should be set as H2 on the page.
+p   The Massif Cool Knit T-Shirt is a lightweight flame-resistant (FR) base layer for military and federal crews who need FR protection next to the skin. It is made in the USA from Massif’s Cool Knit® fabric with DuPont™ Kevlar® and Nomex® brand fiber.
+p   The fabric wicks sweat away from your skin to keep you cool and prevent saturation. Four-way stretch gives a trim fit that keeps its shape over time, and the shirt packs down small. It comes in a men’s fit (Black and Tan 499) and a women’s fit (Black).
+h3  [H2] Features
+li  Short sleeves and a high neckline for protection
+li  Flat seams and a narrow collar for comfort
+li  Underarm gussets for range of motion
+li  Shoulder seams rolled forward to reduce chafing
+li  Strong wicking for warm environments and hard work
+li  Packs down small for easy storage
+h3  [H2] Fabric and Approvals
+li  Cool Knit® fabric with DuPont™ Kevlar® and Nomex® brand fiber
+li  All fabrics pass the ASTM D6413/F2302 performance specification for flame resistance
+li  Approved by the U.S. Army and Army National Guard
+li  Safe-to-Fly (StF) approved by the U.S. Air Force and Air National Guard, with a USAF Letter of Approval for flame-resistant certification
+li  Approved by NAVAIR State of the Art Survival Items (SOASI) for helicopter and fixed-wing (non-ejection seat) aircrew and for flight deck personnel and maintainers
+li  U.S. Coast Guard approved
+li  Approved by the Aviation Management Directorate (AMD) for wear under a flight suit or under the yellow shirt and green pants
+li  Approved for CBP Air and Marine Operations (AMO) and by the DEA
+li  Made in the USA and Berry Amendment compliant
+h3  [H2] Sizes, Colors, and Care
+li  Men’s fit: Black and Tan 499 (MSRT00009)
+li  Women’s fit: Black (MSRT00055)
+li  Sizes XS-3XL. Men’s and women’s fit use separate Massif size charts. Size up if you are between measurements.
+li  Care: machine wash cold, tumble dry low; no bleach or liquid softener; do not dry clean
+h3  [H2] Applications
+p   The Cool Knit T-Shirt is worn as the first layer under a flight suit or uniform, in warm environments and during strenuous activity. It is approved for helicopter and fixed-wing (non-ejection seat) aircrew and flight deck personnel under NAVAIR, and by the U.S. Army, U.S. Air Force, U.S. Coast Guard, CBP Air and Marine Operations, the DEA, and the Aviation Management Directorate. Explore more Military and Security Base Layers at Anchortex.
+h3  [H2] Frequently Asked Questions
+p   What is the difference between the Cool Knit T-Shirt and the Cool Knit Crew?
+p   The T-Shirt has short sleeves and shoulder seams rolled forward. The Crew has long sleeves and shoulder seams rolled backward. Both are made from the same Cool Knit fabric.
+p   Is there a women’s version?
+p   Yes. The women’s fit has the same fabric and features and is cut to Massif’s women’s size chart. It comes in Black.
+h3  [H2] About Massif
+p   Massif specializes in high-performance flame-resistant (FR) clothing designed for military personnel, aviation crews and professionals working in demanding environments. Made in the USA, Massif apparel combines advanced fabric technology with durability, comfort and freedom of movement.
+p   Anchortex supplies a wide selection of Massif military clothing and flame-resistant apparel, including base layers, combat uniforms, flight suits, outerwear and accessories. Many of these products are available through our GSA contract. Military and government buyers are encouraged to contact us for a GSA quote.
+h2  Meta Title and Description
+p   Meta title: Massif Cool Knit FR T-Shirt Base Layer - Anchortex
+p   Meta description: Massif Cool Knit FR T-Shirt: a lightweight flame-resistant base layer with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.
+p   Current meta title: Massif MSRT00009 Flame Resistant Cool Knit Short Sleeve T-Shirt | Anchortex
+p   Current meta description: Government and GSA pricing on Massif high performace tactical uniforms and apparel for U.S. military and tactical operators.
+h2  Variants
+p   From your price list note "add variants" (MSRT00055B-BLACK). Options: Fit, Color, Size. 21 variants in total, all $88.20 / compare-at $95.83, 2 lb (as now).
+li  Men’s, Black: 7 sizes XS-3XL, as now (M304721-01 to -07)
+li  Men’s, Tan 499: 7 sizes XS-3XL, as now (M304721-08 to -14)
+li  Women’s, Black: 7 sizes XS-3XL, new, SKU M304721 (base SKU, as you said)
+h2  Notes and Questions
+li  Approvals: all 8 approvals on our page are on Massif’s Cool Knit page and its approvals page, so they are verified. Massif’s women’s fit page shows only Safe-to-Fly; its approvals page names men’s and women’s Cool Knit only for the DEA. I wrote the approvals for the product as a whole. Is that OK?
+li  Fixed: the AMD approval line repeats "for wear under a flight suit or under the yellow shirt and green pants" twice on our page. Also removed the en dashes in "U.S. Army – Army National Guard" (our no-dash rule).
+li  Women’s colors: the price list has the women’s T-Shirt in Black only (MSRT00055B). Massif’s website also shows Black only. Tan 499 is men’s only.
+li  Size option: the current size values say "XS Regular" etc. Cool Knit has only one length, so I suggest XS, S, M... without "Regular". OK?
+li  Meta description is 169 characters with the Anchortex sentence. The current one is the general Massif text with a typo ("performace").
+li  Photos: 2 current photos (Tan 499, Black, 1250×1000). Massif’s women’s fit page has photos; I can add them (500×500 or larger, short alt text) once you approve the variants.
