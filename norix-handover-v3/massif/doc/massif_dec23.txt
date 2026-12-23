@@ -1,0 +1,12 @@
+[p] 12/21/2026Please read this ChatGPT conversation.  https://chatgpt.com/share/6b29e488-2628-83ea-badd-2ae535592c28
+[p] I think it will take less time for you to read the whole conversation than for me to try to summarize it.  After you read it, let me know how this tactic (giving you a link to a ChatGPT conversation) works for you.
+[p] 12/22/2026 note: I am reconsidering whether to take the minimalist approach in that chat, or rewrite, especially because we are merging men’s and women’s for some products.  I like the basic style (ex: bullet points that do not have headings in bold).
+[p] Note about obvious errors on existing pages: Do a visual inspection of the product description WYSIWYG and html code in the Shopify page to look for errors.
+[p] For example, in Massif MPNT00069O - a) an extra line break between the opening paragraph and the bullet pointsb) <span style="font-size: 0.875rem;"> –  we never want font code on the page.
+[p] Note: as stated on PDPs, the OCP color pattern is restricted to US Military
+[p] “MASSIF 2027 DEALER PRICING - recd 2026-11-09.xlsx”
+[p] See the Massif price list - some products have additional colors and women’s sizes.  Add these to the PDP descriptions and variants.  You can use the base SKU (ex. M304760) without -01, -02, etc.  For some products like these, the -01’s do not matter, and they are easier to add and edit in Excel and import.  All sizes are the same price.  [You probably know this, but it is easy to copy down a whole column of prices, SKU’s, etc. in Shopify Bulk Edit. You do not need to type in each cell, if the data is the same.]
+[p] On the price list, the Massif products are matched to our SKU’s.  If there is no SKU the product is not on our web.  Maybe we will add new products to our web later.  Later, Claude and you may recommend some products to add.
+[p] In addition to Massif products, we will do:        Collections: Massif, Military base layer, Military Shirts and Pants, Military Outerwear
+[p] Ask Claude if this collection group makes sense.  That is, should I group the existing products into collection pages differently?
+[p] Please do a few sample pages.
