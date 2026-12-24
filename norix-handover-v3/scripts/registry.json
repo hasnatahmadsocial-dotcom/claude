@@ -1894,5 +1894,13 @@
   "seo_title": "Gemtor Hi-Vis Fall Protection Vest Harness - 846427 at Anchortex",
   "seo_desc": "Gemtor 846427 fall protection vest harness, an ANSI Type R, Class 2 hi-vis mesh vest with a built-in harness, back D-ring, and pass-thru buckles. Sizes Small to 2XL. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-846427-class-2-fall-protection-vest-harness.json"
+ },
+ {
+  "handle": "gemtor-rs3-three-way-arresting-retrieval-lowering-winch",
+  "html": "shopify-html/GEM-RS3.html",
+  "subtitle": "Arresting, Retrieval, and Lowering Device with 50 ft or 100 ft of Galvanized or Stainless Steel Cable",
+  "seo_title": "Gemtor RS3 3-Way Confined Space Rescue Winch at Anchortex",
+  "seo_desc": "Gemtor RS3 3-way confined space rescue winch that arrests a fall, then raises or lowers the worker. 310 lb capacity, 50 or 100 ft galvanized or stainless steel cable. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-rs3-three-way-arresting-retrieval-lowering-winch.json"
  }
 ]
