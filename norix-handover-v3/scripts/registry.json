@@ -1942,5 +1942,13 @@
   "seo_title": "Gemtor QP-4 Portable Confined Space Quadpod at Anchortex",
   "seo_desc": "Gemtor QP-4 portable confined space quadpod with four adjustable legs, a 360° rotating boom for two winches, 26” reach, and 310 lb working load. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-qp-4-portable-quadpod-confined-space-fall-protection-system.json"
+ },
+ {
+  "handle": "gemtor-qp-1-permanent-davit-confined-space-fall-protection-system",
+  "html": "shopify-html/GEM-QP1.html",
+  "subtitle": "Permanent Floor or Truck Mount Base, Extension Pole, and 360° Rotating Boom for Fall Arrest, Retrieval, and Lowering",
+  "seo_title": "Gemtor QP-1 Confined Space Davit with Permanent Base at Anchortex",
+  "seo_desc": "Gemtor QP-1 confined space davit with a permanent base for floors, concrete, or truck beds, an extension pole, and a 360° rotating boom. 310 lb working load. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-qp-1-permanent-davit-confined-space-fall-protection-system.json"
  }
 ]
