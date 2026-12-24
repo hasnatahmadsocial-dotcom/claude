@@ -1918,5 +1918,13 @@
   "seo_title": "Gemtor MW Confined Space Winch for Materials at Anchortex",
   "seo_desc": "Gemtor MW winch, a confined space winch for raising and lowering materials, with a cable guide and 50 or 100 ft of galvanized or stainless steel cable. Not for personnel. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-mw-work-winch.json"
+ },
+ {
+  "handle": "gemtor-t7-confined-space-fall-arrest-tripod",
+  "html": "shopify-html/GEM-TP7.html",
+  "subtitle": "Adjustable 4 ft to 7 ft Aluminum Tripod with Auto-Locking Legs, 5,000 lb Static Test Load, and 310 lb Working Load",
+  "seo_title": "Gemtor TP-7 7-Foot Confined Space Tripod at Anchortex",
+  "seo_desc": "Gemtor TP-7 7-foot confined space tripod for fall arrest, adjustable from 4 ft to 7 ft, with auto-locking legs, a 5,000 lb static test load, and a 310 lb working load. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-t7-confined-space-fall-arrest-tripod.json"
  }
 ]
