@@ -1934,5 +1934,13 @@
   "seo_title": "Gemtor TP-9 Confined Space Rescue Tripod at Anchortex",
   "seo_desc": "Gemtor TP-9 9-foot confined space rescue tripod for confined space fall protection, adjustable from 57½” to 9 ft, with auto-locking legs and a 310 lb working load. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-t9-confined-space-fall-protection-tripod.json"
+ },
+ {
+  "handle": "gemtor-qp-4-portable-quadpod-confined-space-fall-protection-system",
+  "html": "shopify-html/GEM-QP4.html",
+  "subtitle": "Four-Leg Portable Base and 360° Rotating Boom for Fall Arrest, Retrieval, and Lowering Equipment",
+  "seo_title": "Gemtor QP-4 Portable Confined Space Quadpod at Anchortex",
+  "seo_desc": "Gemtor QP-4 portable confined space quadpod with four adjustable legs, a 360° rotating boom for two winches, 26” reach, and 310 lb working load. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-qp-4-portable-quadpod-confined-space-fall-protection-system.json"
  }
 ]
