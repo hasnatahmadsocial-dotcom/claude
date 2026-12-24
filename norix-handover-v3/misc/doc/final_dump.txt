@@ -1,0 +1,385 @@
+######## Research and Merge Plan
+0 HE1   Miscellaneous Products: Competitor Research and Merge Plan
+1      Checked December 22, 2026. Sources: your notes in the worksheet, our 24 live pages (4 Licefreee and 20 games) plus the N500384 playing card page, the Licefreee website (licefreee.com) and its safety data sheet pages, the Bob Barker website, and web search results. Search results come from a web search tool, not a Google rank tracker, so they show who competes, not exact rankings.
+2      There is no keyword sheet from Ricky for these products (you confirmed Ricky will not send one), so the keywords in the tabs are my picks from the product names and search results.
+3 HE2   1. What the worksheet asks for
+4    * Licefreee (4 pages): merge into 1 product
+5    * Games (20 pages): merge into 2 to 4 products (playing cards, board games, maybe others)
+6    * N500384 playing cards: include in the merged playing card product, but do not delete its page
+7    * G500006 Assorted Games and Recreation: the original SKU; the single game pages have no prices because there is no good supplier
+8 HE2   2. What our current pages look like
+9    * Licefreee: 4 pages (Gel, Spray, Everyday Shampoo, Kit), all $0.00 with no compare-at price, one 500×370 image each, and the same general meta description on all 4. All 4 are in the Toiletries and Personal Care Supplies collection.
+10    * Games: 19 single game pages, all $0.00 with no compare-at price, 1 lb each (the puzzle book pack 5 lb), plus the G500006 Assorted page. All 20 have the same general meta description ("behavorial" is misspelled in it). Only the G500006 Assorted page has prices ($10.80 to $67.50 for its 7 variants). All are in the Commissary and Recreation Items collection.
+11    * N500384: "Playing Cards - CARDS144", NWI brand, a case of 144 individually boxed decks, $131.30 (compare-at $154.50), in the Commissary and Recreation Items collection
+12    * Errors on the current game pages: the UNO subtitle says "Games - Duple Game", Scrabble says "wooden titles" (tiles), Rook says "card came", and 4-In-A-Row says "Compare to Connect 4" (a comparison with another brand). These go away with the merge.
+13 HE2   3. Who sells these products
+14      Licefreee: I did not find any correctional or institutional supplier that sells Licefreee. The Licefreee website sends buyers to retail stores (Walmart, Target, H-E-B, Dollar General, Rite Aid, and others). Bob Barker, a large correctional supplier, sells other lice brands (Liceall, Pre-Emptive Strike, Claire, and Lice Trap Shampoo), not Licefreee. Our own store also sells Lice B Gone shampoo.
+15      Licefreee prices on licefreee.com (December 22): Spray 6 oz $11.99, Spray 12 oz $19.99, Kit $24.99, Everyday Shampoo 8 oz $11.99. The website no longer sells the Gel on its own (it comes inside the Kit), but Licefreee still has a safety data sheet for the Gel, updated in May 2026.  I have been unable to get a new price list, and we have not had any inq
+16      Games: Bob Barker has one "Games & Puzzles" category with 31 products, and lists each game as its own product. Its prices (December 22):
+17    * Card games: UNO $10.92, Rook $10.39, Skip-Bo $16.28, Phase 10 $16.25
+18    * Playing cards: Economy Playing Cards $22.30 (12 per case), Aviator Playing Cards $36.24 (12 per case)
+19    * Board games: Monopoly $40.26, Risk $53.44, Sorry $33.76, Yahtzee $18.06, Chess $11.74, Backgammon $11.73, and silicone chess, checkers, and dominoes sets
+20    * Puzzles and books: Word Puzzle Variety Pack and Logic Puzzle Variety Pack $68.84 each (24 per case), Scrabble Dictionary $14.10
+21      Searches like "board games for correctional facilities" and "playing cards for jails" show news stories, prison policies, and wholesale card sites, but no correctional supplier product pages. So there is little competition for these searches.
+22 HE2   4. My recommendation
+23      Licefreee: 4 pages into 1, with 3 variants (Spray, Everyday Shampoo, Kit). The Gel page is deleted and redirected, since you said not to keep the Gel. The full draft is on the next tab.
+24      Games: the 19 single game pages and the G500006 Assorted page into 3 products (2 merged pages, and the puzzle book page on its own):
+25    * Playing Cards and Card Games (7 variants): Bicycle Standard Playing Cards (pack of 2 decks), Bicycle Playing Cards - Classic Pinochle, UNO Card Game, Rook Card Game, Scrabble Slam Card Game, Duple Card Game, and the NWI Playing Cards case of 144 decks (N500384, its own page stays as you said)
+26    * Board Games (13 variants): Classic Monopoly Game, Classic Scrabble Game Set, Risk Game, Sorry! Game, Yahtzee Game, Classic Chess Set, Classic Checkers Set, Backgammon Set, Checkers/Chess/Backgammon 3-in-1 Game Set, 4-In-A-Row Checker Game, Double 6 Tournament Dominos Game Set, Cribbage Board Game, and the Scrabble Dictionary (from G500006)
+27    * Puzzle Books: the Puzzle Book Easy Pack (G500125, 24 books) stays as its own page, since there is only one puzzle book product. If you want it merged too, it could go with the board games.
+28      If 12 board games is too many for one page, they can be split into 2: "Family Board Games" (Monopoly, Scrabble, Risk, Sorry!, Yahtzee) and "Chess, Checkers, and Dominoes" (the other 7). That makes 4 products.  [H:I like this, maybe we will change to this if the collection page looks too bare.][G: ][G:Answer:][G: Noted. The games stay as 3 products for now; I can split the board games later if the collection page looks too bare.
+]
+29 HE2   5. Questions
+30    * Is the 3-product grouping for the games OK, or do you prefer 4 (board games split in 2)? [H:3 is good][G: ][G:Answer:][G: Done. The game tabs stay as 3 products: Playing Cards and Card Games, Board Games, and the Puzzle Book page.
+]
+31    * G500006 Assorted Games and Recreation: its 7 variants (Scrabble dictionary, Scrabble game, UNO, checkers, chess, playing cards, puzzle book variety pack) overlap the merged products. Should it be merged into them, kept as it is, or deleted and redirected? The Scrabble dictionary would not fit in any of the 3 groups.  [H:Merge. Put the Scrabble Dictionary in the same product as the Scrabble game][G: ][G:Answer:][G: Done. G500006 is merged: its Scrabble Dictionary is a new variant on the Board Games page (G500061-13, listed right after the Scrabble game). Its Scrabble game, checkers, and chess are already on the Board Games page, and its UNO and playing cards are on the Card Games page, so they are not added twice. The G500006 page is then deleted and redirected to the Board Games page. The G500006 tab now shows where each item goes. Only one point is still open: whether its Puzzle Book Variety Pack is the same as the Easy Pack (question on the Puzzle Book tab).][H: It is
+]
+32    * Prices: every game variant except G500006 is $0.00, and so is every Licefreee page. Do you want to set prices before the merged pages go live? The Bob Barker prices above may help.  [H:Good idea, but we do not have good sources so at this point I would not want to get an order for these.][G: ][G:Answer:][G: Done. No Bob Barker prices are used. Every variant will be $0.00 with no compare-at price (your note below).
+]
+33    * Which page should each merged product keep? For the games I suggest the Bicycle Standard Playing Cards page (G500067) and the Monopoly page (G500061), with new URLs and redirects, and SKUs from the kept page (G500067-1, -2... and G500061-1, -2...), the same way as Schaefer.   
+34    * Keywords: will Ricky send a keyword sheet for these products? If so, I will update the tabs to his keywords.  [H:No][G: ][G:Answer:][G: Done. The tabs keep the keywords I picked from the product names and search results.
+]
+37      [H:At this point, all of our prices are old and unreliable so make them $0.][G: ][G:Answer:][G: Done. All variants on the merged Licefreee, Card Games, and Board Games pages and the Puzzle Book page will be $0.00 with no compare-at price, including the G500006 items (they were $10.80 to $67.50) and the NWI case of 144 decks on the Card Games page. The N500384 page itself keeps $131.30 / $154.50. Do you want it at $0 too?][H: No][G: ][G:Answer:][G: OK. The N500384 page keeps $131.30 / $154.50.
+]
+38      [H:
+]
+39      [H:If all the options are $0 and can not be ordered, would it make sense to have no variants?][G: ][G:Answer:][G: I suggest keeping the variants. On our store a $0.00 page shows "Get A Quote" and no Add to cart button (I checked the live Monopoly page), so nothing can be ordered with or without variants. With variants, each game keeps its own name, photo, and SKU, a quote request can say which game the buyer wants, each old page redirects to its own game, and when you get a price list you only need to add prices. Without variants, all 12 board games would share one SKU and the buyer could not choose a game. ][H: Ok
+]
+######## Licefreee - Lice Treatment (Merged)
+0 HE1   Licefreee: Head Lice Treatment Spray, Kit, and Everyday Shampoo (3 Products, Merged Page)
+1      Page kept: https://www.anchortex.com/products/licefreee-spray-lice-treatment
+2      New URL (proposed): https://www.anchortex.com/products/licefreee-lice-treatment
+3      Pages merged into this one (3):
+4    * Licefreee! Gel Lice Treatment (no Gel variant, page deleted and redirected): https://www.anchortex.com/products/licefreee-gel-lice-treatment
+5    * Licefreee! Everyday Shampoo: https://www.anchortex.com/products/licefreee-everyday-shampoo
+6    * Licefreee! Lice Treatment Kit: https://www.anchortex.com/products/licefreee-kit-lice-treatment
+7      Manufacturer pages: https://licefreee.com/products/licefreee-spray, https://licefreee.com/products/licefreee-kit, https://licefreee.com/products/licefreee-everyday-shampoo
+8      Safety data sheets: Gel, Spray, Kit, Everyday Shampoo
+9      Keywords: No keyword sheet from Ricky. Main term used: "lice treatment" (with "head lice", "lice spray", "nit comb", and "lice shampoo").
+10 HE2   Recommended H1 and Subtitle
+11      H1: Licefreee Head Lice Treatment Spray, Kit, and Everyday Shampoo
+12      Current H1 (kept page): Licefreee! Spray Lice Treatment
+13      Subtitle: Pesticide-Free Lice Treatments with a Nit Comb, Plus an Everyday Shampoo to Help Avoid Reinfestation
+14      Current subtitle (kept page): LiceFreee FG10241
+15 HE2   Revised Product Description
+16      Headings marked [H2] should be set as H2 on the page.
+17      Licefreee head lice treatments kill lice and their eggs (nits) with sodium chloride instead of chemical pesticides. Choose the spray or the kit to treat head lice, and the Everyday Shampoo to help avoid reinfestation after treatment.
+18      The spray goes on dry hair and is left to air dry, with no rinsing. The kit has the gel, which is applied with a root applicator and combed out after 60 minutes. Both come with a nit comb and can be used on adults and children 6 months and older.
+19    * Active Ingredient: Sodium chloride (Natrum muriaticum 1X HPUS 10%), in a homeopathic formula with no chemical pesticides
+20    * Treats: Head lice, including super lice, and nits
+21    * Nit Comb: Included with the spray and the kit, for removing dead lice and nits
+22    * Ages: Adults and children 6 months and older; not for children under 6 months
+23    * Storage: 59°F to 86°F (15°C to 30°C)
+24    * Made In: The U.S.A., from U.S. and imported ingredients
+25      Available Models and Options
+26    * FG10241 – Licefreee Spray: 6 oz non-aerosol pump spray bottle with a nit comb. Case of 24 bottles.
+27    * FG10256 – Licefreee Everyday Shampoo: 8 oz daily lice shampoo
+28    * FG10285 – Licefreee Kit: Licefreee Gel, an 8 oz Licefreee Everyday Shampoo, a root applicator, and a nit comb
+29 HE3   [H2] How to Use
+30    * Spray: Spray dry hair and the entire scalp until fully soaked, and let it air dry without rinsing. Dead lice and nits can be combed out. Once the hair is dry, wash and style it as usual
+31    * Gel (in the kit): With the root applicator, apply to dry hair and the entire scalp, starting at the back of the neck and behind the ears. Cover the hair with a plastic cap for at least 60 minutes, comb out the dead lice and nits, then rinse. A second treatment in 7 to 10 days is recommended
+32    * Everyday Shampoo: Start the day after a spray or gel treatment, in place of regular shampoo. Leave the lather on for 2 minutes, rinse, and repeat for 3 minutes. Use daily for at least 7 to 10 days
+33 HE3   [H2] Applications
+34      Licefreee products suit facilities that need to treat head lice on site:
+35    * Correctional facilities: Jails, prisons, and juvenile detention centers
+36    * Shelters and group homes: Homeless and emergency shelters and residential programs
+37    * Schools, camps, and childcare: Head lice outbreaks and follow-up care
+38      Explore Anchortex's Toiletries and Personal Care Supplies collection for more personal care products.
+39 HE3   [H2] Frequently Asked Questions
+40      What is the difference between the Licefreee Spray and Kit?
+41      The spray stays in the hair and dries, with no rinsing. The kit has the gel, which stays on for at least 60 minutes under a plastic cap and is then combed out and rinsed, plus an Everyday Shampoo for daily use after treatment. Both are a lice treatment with sodium chloride, and both come with a nit comb.
+42      Does Licefreee contain pesticides?
+43      No. The active ingredient is sodium chloride in a homeopathic formula, with no chemical pesticides.
+44      Who can use it?
+45      Adults and children 6 months and older. Ask a doctor before use for lice in the eyebrows or eyelashes, and before using the Everyday Shampoo during pregnancy.
+46      What is the Everyday Shampoo for?
+47      It is used daily after a spray or gel treatment, in place of regular shampoo, to help avoid reinfestation. It is not the main treatment.
+48      Claims are based on traditional homeopathic practice, not accepted medical evidence. Not evaluated by the FDA.
+49 HE3   [H2] About Licefreee
+50      Licefreee makes head lice treatments and lice prevention products with no chemical pesticides, including sprays, gels, shampoos, and nit combs. Its products are made in the U.S.A. from U.S. and imported ingredients.
+51 HE2   Meta Title and Description
+52      Meta title (56 characters): Licefreee Head Lice Treatment Spray and Kit at Anchortex
+53      Current meta title (kept page): Licefreee! Spray Lice Treatment | Anchortex
+54      Meta description (166 characters): Licefreee head lice treatment spray and kit kill lice and nits with sodium chloride, no chemical pesticides. Nit comb included. Plus Everyday Shampoo. Shop Anchortex.
+55      Current meta description: Low prices and fast shipping on Licefreee lice treatments and shampoos and other personal care and hygiene products for institutional use.
+56 HE2   Notes and Questions
+57    * Merge (changed Dec 24, since the Gel is not kept): keep the Spray page (product ID 6236563275964) and change its URL handle to licefreee-lice-treatment with "Create a URL redirect" ticked. Add the Everyday Shampoo and Kit as variants. The Gel, Everyday Shampoo, and Kit pages (listed at the top) then need to be deleted and redirected to the new URL.
+58    * New SKUs (one SKU for the merged product, as you asked on Schaefer): L500453-1 Spray, L500453-2 Everyday Shampoo, L500453-3 Kit. Option name "Product", variant names "FG10241 - Spray, 6 oz", "FG10256 - Everyday Shampoo, 8 oz", "FG10285 - Kit". Current SKUs: L500453 (Spray), L500454 (Everyday Shampoo), L500452 (Kit); the Gel SKU L500455 is no longer used.
+59    * Prices: all 4 pages are $0.00 with no compare-at price. Licefreee.com prices (December 22): Spray 6 oz $11.99, Kit $24.99, Everyday Shampoo 8 oz $11.99 (the Gel is not sold there on its own). Our Gel and Spray pages say they are sold by the case of 24, so they need a case price. What prices should I use? [H:None, we do not have a current PL.][G: ][G:Answer:][G: Done. All 3 variants stay $0.00 with no compare-at price.
+]
+60    * Gel: licefreee.com no longer sells the Gel on its own (it comes inside the Kit), but Licefreee updated the Gel safety data sheet in May 2026. Keep the Gel variant? [H:No][G: ][G:Answer:][G: Done. No Gel variant. The Gel is out of the H1, intro, models, FAQ, and meta, and the Gel page is deleted and redirected. Since the Gel page was the kept page, I moved the merge to the Spray page (Merge and SKU notes above). The Kit still contains the gel, so the Kit line and "How to Use" still describe it.
+]
+61    * Licefreee also makes a 12 oz Spray (FG10287). We only sell the 6 oz. Add it? [H:Yes
+]
+62    * Case packs and weights: our Gel and Spray pages say "case packed 24 bottles, must purchase in full cases"; the Kit and Everyday Shampoo pages give no case pack, so I left it out for those two. Current weights are 1 lb (Gel), 14 lbs (Spray, looks like a full case), 3 lbs (Everyday Shampoo), and 1 lb (Kit). No change made. The Gel size (8 oz) and "up to two treatments" also come from our current Gel page, since Licefreee no longer has a Gel page. Do you know the case packs and case weights? [H:No][G: ][G:Answer:][G: OK, no change. "Case of 24 bottles" stays on the Spray line only (from our current Spray page), and the weights stay as they are now.
+]
+63    * Left out from the current pages: "safe to use", "safe to use after traditional pesticide products", "patented nit comb", "stainless steel nit comb", and "helps relieve scalp itching". The current Licefreee pages do not say these about these products (itching is a separate Licefreee product, AfterLice). I added Licefreee's own note that the claims are based on homeopathic practice and are not evaluated by the FDA, as it appears on every Licefreee product page.
+64    * Name: Licefreee writes "Licefreee" in its product names (the bottles say "Licefreee!"). I used "Licefreee" in the H1 and meta, so the name is the same everywhere.
+65    * The kit's gel bottle size is not given by Licefreee, so the kit line does not give it.
+66    * Images: each page has one 500×370 image. The Licefreee photos of these products are 450×450, below 500×500, so no photo is offered.
+67    * Collection: all 4 pages are already in the Toiletries and Personal Care Supplies collection, so the merged page stays there.
+######## Playing Cards and Card Games (Merged)
+0 HE1   Playing Cards and Card Games (7 Products, Merged Page)
+1      Page kept: https://www.anchortex.com/products/anc-games-bicycle-standard-playing-cards-g500067
+2      New URL (proposed): https://www.anchortex.com/products/playing-cards-and-card-games
+3      Pages merged into this one (5):
+4    * Bicycle Playing Cards - Classic Pinochle: https://www.anchortex.com/products/anc-games-bicycle-playing-cards-classic-pinochle-g500060
+5    * UNO Card Game: https://www.anchortex.com/products/anc-games-uno-card-game-g500124
+6    * Rook Card Game: https://www.anchortex.com/products/anc-games-rook-card-game-g500094
+7    * Scrabble Slam Card Game: https://www.anchortex.com/products/anc-games-scrabble-slam-card-game-g500032
+8    * Duple Card Game: https://www.anchortex.com/products/anc-games-duple-card-game-g500123
+9      Also included as a variant (page stays, as you said): Playing Cards - CARDS144 (N500384)
+10      Manufacturer page: https://shop.mattel.com/products/uno-w2087-en-ca
+11      Keywords: No keyword sheet from Ricky. Main term used: "playing cards" (with "card games", "Bicycle playing cards", and "playing cards in bulk").
+12 HE2   Recommended H1 and Subtitle
+13      H1: Bicycle and NWI Playing Cards, Plus UNO, Rook, and Other Card Games
+14      Current H1 (kept page): Bicycle Standard Playing Cards
+15      Subtitle: Standard and Pinochle Decks, a Case of 144 Decks, and Classic Card Games for Dayrooms and Recreation Programs
+16      Current subtitle (kept page): Games - Bicycle Classic Playing Cards, Standard Index
+17 HE2   Revised Product Description
+18      Headings marked [H2] should be set as H2 on the page.
+19      Variety of classic [S:Bicycle and NWI ]playing cards, plus the UNO, Rook, Scrabble Slam, and Duple card games, for dayrooms, recreation programs, and commissary. [S:Choose a Bicycle standard or Pinochle deck, a case of 144 individually boxed NWI decks, or one of the card games below.The Bicycle standard deck works for all card games, and the Pinochle deck is made for Pinochle, with extra pips across the top that make matched sets easier to see.] [S:Scrabble Slam and Duple are word games, and UNO plays with 2 to 10 players.
+]
+20    * Decks: Bicycle standard index and Bicycle Pinochle decks, plus a case of 144 NWI decks
+21    * Card Games: UNO, Rook, Scrabble Slam, and Duple
+22    * Players: From 2 players (Scrabble Slam) up to 10 (UNO)
+23    * Ages: UNO 7 and up, Rook 8 and up, Duple 10 and up
+24      Available Models and Options
+25    * Bicycle Standard Playing Cards: Pack of [S:2 ]standard index decks, for all card games; deck colors (red or blue) are selected at random
+26    * Bicycle Pinochle Playing Cards: One standard index Pinochle deck with extra pips across the top and rules for several ways to play; red or blue, selected at random
+27    * NWI Playing Cards, Case of 144 Decks: Full decks, each individually boxed, printed in red and blue on plastic coated white card stock; 12 boxes of 12 decks
+28    * UNO Card Game: The classic color and number matching card game, for 2 to 10 players, individually or in teams; ages 7 and up
+29    * Rook Card Game: Tournament-quality cards divided by colors instead of suits, with the wild Rook bird card and a score pad; the deck can also be used for other card games; ages 8 and up
+30    * Scrabble Slam Card Game: Fast word game of card slapping and word changing, for 2 to 6 players
+31    * Duple Card Game: Word party game where players race to name a word with the letters on 2 cards; 64 letter cards, 44 category cards, 8 wild cards, and 4 All-Play cards; 3 to 6 players, ages 10 and up, 20 to 30 minutes
+32      Product names, colors, box designs, and materials are subject to change without notice.
+33 HE3   [H2] Applications
+34      These games suit facilities that need easy-to-learn recreation for groups:
+35    * Correctional facilities: Dayrooms, recreation programs, and commissary in jails, prisons, and detention centers
+36    * Behavioral health and treatment facilities: Activity rooms and group programs
+37    * Shelters, schools, and camps: Free time and group activities
+38      Explore Anchortex's Commissary and Recreation Items collection for more recreation products.
+39 HE3   [H2] Frequently Asked Questions
+40      What is the difference between the Bicycle Standard and Pinochle playing cards?
+41      The standard deck is a regular deck for all card games. The Pinochle deck is made for the game of Pinochle, with extra pips across the top of each card and rules for several ways to play.
+42      [S:How many decks are in the NWI case?
+]
+43      [S:144 decks, packed as 12 boxes of 12. Each deck is individually boxed.
+]
+44      [S:How many people can play the card games?
+]
+45      [S:UNO is for 2 to 10 players, Scrabble Slam for 2 to 6, and Duple for 3 to 6.
+]
+46      Which card games are word games?
+47      Scrabble Slam and Duple. Both have players race to make or name words.
+48 HE2   Meta Title and Description
+49      Meta title (55 characters): Bicycle Playing Cards, UNO, and Card Games at Anchortex
+50      Current meta title (kept page): Bicycle Standard Playing Cards - Games for Hospitals, Prisons, Institutions | Anchortex
+51      Meta description (172 characters): Bicycle and NWI playing cards, plus UNO, Rook, Scrabble Slam, and Duple card games for dayrooms and recreation programs. Includes a case of 144 boxed decks. Shop Anchortex.
+52      Current meta description: Low prices on a wide selection of games, stationery, office supplies, commissary supplies, and other recreation items for corrections and behavorial health care facilities.
+53 HE2   Notes and Questions
+54    * Merge: keep the Bicycle Standard Playing Cards page (product ID 7936826081516) and change its URL handle to playing-cards-and-card-games with "Create a URL redirect" ticked. Add the other 6 as variants. The 5 merged pages (listed at the top) then need to be deleted and redirected to the new URL. The N500384 page stays, as you said.
+55    * New SKUs (one SKU for the merged product, as you asked on Schaefer): G500067-1 Bicycle Standard, G500067-2 Bicycle Pinochle, G500067-3 NWI case of 144, G500067-4 UNO, G500067-5 Rook, G500067-6 Scrabble Slam, G500067-7 Duple (decks first, then games; tell me if you want another order). Option name "Product", variant names as in the list above. Current SKUs: G500067, G500060, N500384, G500124, G500094, G500032, G500123.
+56    * N500384 variant: since its page stays, should the variant use G500067-3 (as above) or the same SKU N500384, so both listings share one SKU? Price $0.00 like the other variants (your answer on the plan tab); its own page keeps $131.30 / $154.50. Weight 35 lbs.   [H:Use G500067-3
+]
+57    * Prices: the 6 game pages are $0.00 with no compare-at price. Bob Barker (December 22): UNO $10.92, Rook $10.39, Economy Playing Cards $22.30 (12 per case). Our G500006 Assorted page has UNO $13.40 and Playing Cards $10.80. What prices should I use? [H:$0][G: ][G:Answer:][G: All $0.00 with no compare-at price (your answer on the plan tab).
+]
+58    * Bicycle Standard: our page says "Pack of 2 decks" and also "One randomly selected deck in either red or blue". I wrote a pack of 2 decks with random colors. Is it 1 deck or 2? [H:idk, be vague
+]
+59    * UNO: Mattel's current UNO (W2087) has 112 cards, including customizable wild cards. Our page and photo may be an older edition, so I left the card count out. Add it? [H:Leave the card count out, add new picture
+]
+60    * Rook: our page calls it the "100th anniversary edition" (Rook started in 1906), which may be out of date, so I left that out. The typo "card came" is gone.
+61    * Duple: our page does not name the publisher, so the copy does not name one. The UNO page subtitle "Games - Duple Game" was a copy error and goes away with the merge.
+62    * Sources: Mattel's UNO page could be read. The Bicycle website loads its products with JavaScript and Hasbro (Rook, Scrabble Slam) sends visitors to a "where to buy" page, so those facts come from our current pages.
+63    * Images: each game page has one image. Upload them to the merged page, link each to its variant, and add short alt text (game name). The Pinochle image is 420×420 and the second Bicycle Standard image is 170×130, below 500×500; I could not get larger Bicycle photos. The N500384 image is 576×441. Weights stay 1 lb per game.
+64    * Collection: all 7 are already in the Commissary and Recreation Items collection, so the merged page stays there.
+65    * G500006 merged (your answer on the plan tab): its UNO card game and playing cards are already covered by this page, so no variants are added for them.
+######## Board Games (Merged)
+0 HE1   Classic Board Games (13 Products, Merged Page)
+1      Page kept: https://www.anchortex.com/products/anc-games-monopoly-g500061
+2      New URL (proposed): https://www.anchortex.com/products/classic-board-games
+3      Pages merged into this one (12):
+4    * Classic Scrabble Game Set: https://www.anchortex.com/products/anc-games-scrabble-g500034
+5    * Risk Game: https://www.anchortex.com/products/anc-games-risk-game-g500097
+6    * Sorry! Game: https://www.anchortex.com/products/anc-games-sorry-game-g500093
+7    * Yahtzee Game: https://www.anchortex.com/products/anc-games-yahtzee-game-g500092
+8    * Classic Chess Set: https://www.anchortex.com/products/anc-games-classic-chess-set-g500058
+9    * Classic Checkers Set: https://www.anchortex.com/products/anc-games-classic-checkers-set-g500057
+10    * Backgammon Set: https://www.anchortex.com/products/anc-games-backgammon-set-g500056
+11    * Checkers/Chess/Backgammon 3-in-1 Game Set: https://www.anchortex.com/products/anc-games-checkers-chess-backgammon-game-set-g500091
+12    * 4-In-A-Row Checker Game: https://www.anchortex.com/products/anc-games-4-in-a-row-checker-game-g500059
+13    * Double 6 Tournament Dominos Game Set: https://www.anchortex.com/products/anc-games-tournament-double-6-dominos-game-set-g500055
+14    * Cribbage Board Game: https://www.anchortex.com/products/anc-games-cribbage-game-g500120
+15    * G500006 Assorted Games and Recreation (its Scrabble Dictionary becomes a variant here): https://www.anchortex.com/products/anc-games-assorted-games-and-recreation-g500006
+16      Manufacturer pages (Pressman): https://www.goliathgames.us/product/chess-new-red-box/, https://www.goliathgames.us/product/checkers-new-red-box/, https://www.goliathgames.us/product/dominoes-double-six-urea-tournament-dominoes/
+17      Keywords: No keyword sheet from Ricky. Main term used: "board games" (with "classic board games", "chess set", "checkers", and "dominoes").
+18 HE2   Recommended H1 and Subtitle
+19      H1: Classic Board Games: Monopoly, Scrabble, Chess, Checkers, Dominoes, and More
+20      Current H1 (kept page): Classic Monopoly Game
+21      Subtitle: Family, Strategy, and 2-Player Games, from Monopoly and Risk to Chess, Backgammon, and Cribbage
+22      Current subtitle (kept page): Games Hasbro Monopoly
+23 HE2   Revised Product Description
+24      Headings marked [H2] should be set as H2 on the page.
+25      Classic board games for dayrooms and recreation programs, from family games like Monopoly, Scrabble, Risk, Sorry!, and Yahtzee to 2-player games like chess, checkers, and backgammon. Choose the game you need from the list below.
+26      The Pressman chess, checkers, backgammon, and 3-in-1 sets come with folding game boards, and the dominoes come in a vinyl storage case. Games range from 2 players up to 8.
+27    * Family and Strategy Games: Monopoly, Scrabble, Risk, Sorry!, and Yahtzee (Hasbro)
+28    * 2-Player Games: Chess, checkers, backgammon, a 3-in-1 set, and 4-In-A-Row (Pressman)
+29    * Dominoes and Cribbage: Double six tournament dominoes (Pressman) and a 3-track cribbage board (Bicycle)
+30    * Players: From 2 players up to 8 (Monopoly)
+31      Available Models and Options
+32    * Classic Monopoly Game (Hasbro): The classic Monopoly board game, for 2 to 8 players
+33    * Classic Scrabble Game Set (Hasbro): English language crossword game with wooden tiles, wooden tile racks, and a folding textured gameboard, for 2 to 4 players
+34    * Scrabble Dictionary: Word dictionary for checking plays in Scrabble
+35    * Risk Game (Hasbro): Strategy game of conquest with updated figures, Mission cards, dice, and 5 armies in war crates, for 2 to 5 players, ages 10 and up
+36    * Sorry! Game (Hasbro): Gameboard, 16 pawns, 45 cards, and a game guide, for 2 to 4 players, ages 6 and up
+37    * Yahtzee Game (Hasbro): Dice game with a shaker, 5 dice, a score pad, and a game guide, for 2 or more players
+38    * Classic Chess Set (Pressman): Folding game board and 32 black and ivory plastic Staunton chess pieces with a 2½” king, for 2 players, ages 8 and up
+39    * Classic Checkers Set (Pressman): Folding checker board and 24 red and black interlocking plastic checkers, for 2 players, ages 6 and up
+40    * Backgammon Set (Pressman): Folding game board and 2 dice, for 2 players
+41    * Checkers/Chess/Backgammon 3-in-1 Game Set (Pressman): Full color, 2-sided folding game board, 30 interlocking plastic checkers, Staunton chess pieces with a 2½” king, dice, and instructions, for 2 players, ages 8 and up
+42    * 4-In-A-Row Checker Game (Pressman): Classic checker game: get 4 in a row while blocking your opponent, for 2 players
+43    * Double 6 Tournament Dominos Game Set (Pressman): 28 tournament-size crystalline dominoes with a vinyl storage case and instructions, for 2 to 4 players, ages 5 and up
+44    * Cribbage Board Game (Bicycle): 3-track cribbage board with 9 scoring pegs (3 red, 3 blue, and 3 white) and condensed rules, for 2 to 3 players, ages 10 and up
+45      Product names, colors, box designs, and materials are subject to change without notice.
+46 HE3   [H2] Applications
+47      These games suit facilities that need easy-to-learn recreation for groups:
+48    * Correctional facilities: Dayrooms, recreation programs, and commissary in jails, prisons, and detention centers
+49    * Behavioral health and treatment facilities: Activity rooms and group programs
+50    * Shelters, schools, and camps: Free time and group activities
+51      Explore Anchortex's Commissary and Recreation Items collection for more recreation products.
+52 HE3   [H2] Frequently Asked Questions
+53      Which board games are for 2 players?
+54      Chess, checkers, backgammon, the 3-in-1 set, and 4-In-A-Row are 2-player games. The cribbage board is for 2 or 3 players.
+55      Which games suit larger groups?
+56      Monopoly is for 2 to 8 players and Risk for 2 to 5. Scrabble, Sorry!, and the dominoes set are for 2 to 4.
+57      Do the chess and checkers boards fold?
+58      Yes. The Pressman chess, checkers, backgammon, and 3-in-1 sets all come with a folding game board.
+59      What size are the chess pieces?
+60      The chess set and the 3-in-1 set have Staunton chess pieces with a 2½” king.
+61 HE2   Meta Title and Description
+62      Meta title (59 characters): Classic Board Games: Monopoly, Scrabble, Chess at Anchortex
+63      Current meta title (kept page): Monopoly Game - Games for Hospitals, Prisons, Institutions | Anchortex
+64      Meta description (178 characters): Classic board games including Monopoly, Scrabble, Risk, Sorry!, Yahtzee, chess, checkers, backgammon, dominoes, and cribbage for dayrooms and recreation programs. Shop Anchortex.
+65      Current meta description: Low prices on a wide selection of games, stationery, office supplies, commissary supplies, and other recreation items for corrections and behavorial health care facilities.
+66 HE2   Notes and Questions
+67    * Merge: keep the Monopoly page (product ID 6236719022268) and change its URL handle to classic-board-games with "Create a URL redirect" ticked. Add the other 11 games and the Scrabble Dictionary (from G500006) as variants. The 12 merged pages (listed at the top) then need to be deleted and redirected to the new URL.
+68    * New SKUs (one SKU for the merged product, as you asked on Schaefer): G500061-1 Monopoly, -2 Scrabble, -3 Risk, -4 Sorry!, -5 Yahtzee, -6 Chess, -7 Checkers, -8 Backgammon, -9 3-in-1 Set, -10 4-In-A-Row, -11 Dominoes, -12 Cribbage (family games first, then 2-player games), -13 Scrabble Dictionary (from G500006, listed right after the Scrabble game). Option name "Game", variant names as in the list above. Current SKUs: G500061, G500034, G500097, G500093, G500092, G500058, G500057, G500056, G500091, G500059, G500055, G500120, G500006-01.
+69    * Prices: all 12 pages are $0.00 with no compare-at price. Bob Barker (December 22): Monopoly $40.26, Risk $53.44, Sorry $33.76, Yahtzee $18.06, Chess $11.74, Backgammon $11.73. Our G500006 Assorted page has Scrabble $35.20, Checkers $13.90, and Chess $13.90. What prices should I use? [H:$0][G: ][G:Answer:][G: All $0.00 with no compare-at price (your answer on the plan tab).
+]
+70    * Sources: the Pressman chess, checkers, and dominoes facts come from Pressman's current website (Goliath Games [H:reseller]), including ages 6 and up for checkers and 5 and up for dominoes, which our pages did not give. The backgammon, 3-in-1, and 4-In-A-Row sets are no longer on that website, and the Hasbro and Bicycle websites could not be read, so those facts come from our current pages.
+71    * Errors fixed: Scrabble "wooden titles" is now "wooden tiles", and "Compare to Connect 4" on the 4-In-A-Row page is left out (a comparison with another brand).
+72    * Backgammon: our page lists only a folding game board and 2 dice. Does the set include checkers? I did not add them. [H:idk, ok
+]
+73    * Cribbage: cribbage is played with a deck of cards, but our page does not say whether one is included, so the copy does not say. Is a deck included? [H:idk]
+74    * Weights: all 12 pages are 1 lb. No change made.
+75    * Images: each game page has one image (Scrabble has 2), all 725×725 or larger. Upload them to the merged page, link each to its variant, and add short alt text (game name). No new photos needed.
+76    * Collection: all 12 are already in the Commissary and Recreation Items collection, so the merged page stays there.
+77    * G500006 merged (your answer on the plan tab): its Scrabble Dictionary is variant 13 here, and its Scrabble game, checkers, and chess are the same games already on this page. Its page is deleted and redirected here. Its only image is a Giant UNO box, so the Scrabble Dictionary has no photo.
+######## G500125 - Puzzle Book Easy Pack
+0 HE1   G500125: Puzzle Book Easy Pack
+1      Product URL: https://www.anchortex.com/products/anc-games-puzzle-book-pack-24-g500125
+2      Keywords: No keyword sheet from Ricky. Main term used: "puzzle books" (with "puzzle book pack" and "bulk puzzle books").
+3 HE2   Recommended H1 and Subtitle
+4      H1: Puzzle Book Easy Pack: 24 Assorted Puzzle Books
+5      Current H1: Puzzle Book Easy Pack
+6      Subtitle: Pack of 24 Puzzle Books, 80 Pages Each, in Varying Levels of Difficulty for Dayrooms and Recreation Programs
+7      Current subtitle: Games and Recreation Products - Pack of 24 Puzzle Books
+8 HE2   Revised Product Description
+9      Headings marked [H2] should be set as H2 on the page.
+10      The Puzzle Book Easy Pack has 24 assorted puzzle books for dayrooms, recreation programs, and commissary. Each book has 80 pages, and the books come in varying levels of difficulty, so they suit different skill levels.
+11    * Pack: 24 puzzle books (2 dozen)
+12    * Pages: 80 pages per book
+13    * Book Size: 8”×11”
+14    * Difficulty: Varying levels of difficulty
+15      Product names, colors, box designs, and materials are subject to change without notice.
+16 HE3   [H2] Applications
+17      Puzzle books suit facilities that need quiet, individual recreation:
+18    * Correctional facilities: Dayrooms, housing units, and commissary in jails, prisons, and detention centers
+19    * Behavioral health and treatment facilities: Activity rooms and quiet time
+20    * Shelters, schools, and camps: Free time and group activities
+21      Explore Anchortex's Commissary and Recreation Items collection for more recreation products.
+22 HE3   [H2] Frequently Asked Questions
+23      How many puzzle books are in the Easy Pack?
+24      24 books, each with 80 pages and 8”×11” in size.
+25      Are the puzzle books all the same level?
+26      No. The pack has books in varying levels of difficulty.
+27 HE2   Meta Title and Description
+28      Meta title (51 characters): Puzzle Book Easy Pack, 24 Puzzle Books at Anchortex
+29      Current meta title: Puzzle Book Easy Pack Games for Hospitals, Prisons, Institutions | Anchortex
+30      Meta description (172 characters): Puzzle Book Easy Pack with 24 assorted 80-page, 8 x 11 inch puzzle books in varying levels of difficulty, for dayrooms, recreation programs, and commissary. Shop Anchortex.
+31      Current meta description: Low prices on a wide selection of games, stationery, office supplies, commissary supplies, and other recreation items for corrections and behavorial health care facilities.
+32 HE2   Notes and Questions
+33    * Single page, not merged: this is the only puzzle book product, so it keeps its own page and URL. If you prefer, it can go into the Board Games page as a 13th variant.
+34    * Name: "Easy Pack" sounds like easy puzzles, but our page says "varying levels of difficulty". I kept the name and the varying levels. Is that right? [H:Yes
+]
+35    * Puzzle types (word search, crossword, sudoku, and so on), the publisher, and the binding are not given on our page, so the copy does not give them. Do you know them? [H:No
+]
+36    * G500006 Assorted has a "Puzzle Book Variety Pack" variant (G500006-07, $67.50, 3 lbs, 24 per case). Is that the same product as this Easy Pack (G500125, 5 lbs)?  [H:Yes][G: ][G:Answer:][G: Done. Nothing is added here: the G500006 Puzzle Book Variety Pack is this Easy Pack, so this page covers it.
+]
+37      Since G500006 is now merged, this decides where it goes: if it is the same, nothing changes here; if not, it becomes a 2nd variant on this page.
+38    * Price: $0.00 with no compare-at price. Bob Barker sells a Word Puzzle Variety Pack and a Logic Puzzle Variety Pack at $68.84 for 24 (December 22). What price should I use?[G: ][G:Answer:][G: Done. It stays $0.00 with no compare-at price (your answer on the plan tab).
+]
+39    * Weight: 5 lbs. No change made. Our page also says "Case packs and minimum orders vary by item", which I left out since this is one pack.
+40    * Image: one 540×540 image, kept. No supplier photo found.
+41    * Collection: already in the Commissary and Recreation Items collection.
+######## G500006 - Assorted Games (Merged)
+0 HE1   G500006: Assorted Games and Recreation
+1      Product URL: https://www.anchortex.com/products/anc-games-assorted-games-and-recreation-g500006
+2 HE2   Merged (Your Answer on the Plan Tab)
+3      Your answer (plan tab, question 2): "Merge. Put the Scrabble Dictionary in the same product as the Scrabble game." So this page is not rewritten. Its 7 items go to the merged pages, and the page is then deleted and redirected to the Board Games page. The draft below was written before your answer and is no longer needed. I kept it because your answers are in its notes.
+4      Where each item goes:
+5    * Scrabble dictionary (G500006-01): New variant on the Board Games page, "Scrabble Dictionary", SKU G500061-13, right after the Scrabble game
+6    * Scrabble game (G500006-02): Already on the Board Games page (G500061-2), not added twice
+7    * Uno card game (G500006-03): Already on the Card Games page (G500067-4), not added twice
+8    * Checker game (G500006-04): Already on the Board Games page (G500061-7), not added twice
+9    * Chess game (G500006-05): Already on the Board Games page (G500061-6), not added twice
+10    * Playing Cards (G500006-06): The Card Games page already has Bicycle decks and the NWI case of 144 decks, so no variant is added
+11    * Puzzle Book Variety Pack (G500006-07): The same product as the Puzzle Book Easy Pack (your answer on that tab), so nothing is added
+12      Steps:
+13    * Board Games page: add the "Scrabble Dictionary" variant (your capitalized name), SKU G500061-13, $0.00 with no compare-at price, 1 lb. The Giant UNO image is not used (your answer), so it has no photo.
+14    * After the merged pages are live: delete the G500006 page and redirect it to the Board Games page, since 4 of its 7 items are there.
+15    * The old G500006 prices are not carried over (your answer: they are not current).
+16      Keywords: No keyword sheet from Ricky. Main term used: "games and recreation" (with "recreation products" and "games for correctional facilities"). The merged pages use "playing cards" and "board games", so this page does not compete with them.
+17 HE2   Recommended H1 and Subtitle
+18      H1: Assorted Games and Recreation: Scrabble, UNO, Chess, Checkers, Cards, and Puzzle Books
+19      Current H1: Assorted Games and Recreation
+20      Subtitle: Scrabble Game and Dictionary, UNO, Chess, Checkers, Playing Cards, and a Puzzle Book Variety Pack for Dayrooms and Recreation Programs
+21      Current subtitle: Games and Recreation Products for Prisons, Hospitals, Detention Centers
+22 HE2   Revised Product Description
+23      Headings marked [H2] should be set as H2 on the page.
+24      Assorted games and recreation products for dayrooms, recreation programs, and commissary. Choose a Scrabble game, a Scrabble dictionary, the UNO card game, a checker game, a chess game, playing cards, or a puzzle book variety pack.
+25    * Word Games: Scrabble game and Scrabble dictionary
+26    * Card Games: UNO card game and playing cards
+27    * Board Games: Checker game and chess game
+28    * Puzzle Books: Puzzle book variety pack, 24 per case
+29      Case packs and minimum orders vary by item.
+30 HE3   [H2] Applications
+31      These games suit facilities that need easy-to-learn recreation for groups:
+32    * Correctional facilities: Dayrooms, recreation programs, and commissary in jails, prisons, and detention centers
+33    * Behavioral health and treatment facilities: Activity rooms and group programs
+34    * Shelters, schools, and camps: Free time and group activities
+35      Explore Anchortex's Commissary and Recreation Items collection for more recreation products.
+36 HE3   [H2] Frequently Asked Questions
+37      Which games and recreation products are on this page?
+38      A Scrabble game, a Scrabble dictionary, the UNO card game, a checker game, a chess game, playing cards, and a puzzle book variety pack.
+39      How many puzzle books are in the variety pack?
+40      24 per case.
+41      Is there a minimum order?
+42      Case packs and minimum orders vary by item.
+43 HE2   Meta Title and Description
+44      Meta title (51 characters): Assorted Games and Recreation Products at Anchortex
+45      Current meta title: Assorted Games and Recreation | Anchortex
+46      Meta description (191 characters): Assorted games and recreation products: Scrabble game and dictionary, UNO, chess, checkers, playing cards, and a puzzle book variety pack for dayrooms and recreation programs. Shop Anchortex.
+47      Current meta description: Low prices on a wide selection of games, stationery, office supplies, commissary supplies, and other recreation items for corrections and behavorial health care facilities.
+48 HE2   Notes and Questions
+49    * Your decision is still open (question 2 on the plan tab): merge G500006 into the merged pages, keep it, or delete and redirect it. This tab keeps it as its own page with the same URL, SKUs, and prices, so it is ready if you keep it. If you choose to merge or delete it, tell me and I will change this tab.
+50    * Overlap: the Scrabble game, UNO, checkers, chess, and playing cards are also on the merged Playing Cards and Board Games pages, and the Puzzle Book Variety Pack may be the same as the G500125 Easy Pack (asked on that tab). The Scrabble dictionary is the only item not on another page in the worksheet.
+51    * Prices: this is the only game page with prices: Scrabble dictionary $15.60, Scrabble game $35.20, UNO $13.40, checkers $13.90, chess $13.90, playing cards $10.80, puzzle book variety pack $67.50, no compare-at prices. No change made. Your worksheet note says there is no good supplier. Are these prices still current? [H:No
+]
+52    * Details: our page gives no brand, edition, or contents for these items (for example, which Scrabble dictionary, or how many decks come with Playing Cards), so the copy only names them. Do you know them? [H:No]
+53    * Variant names: they mix capital and small letters ("Scrabble dictionary", "Uno card game", "Checker game"). Rename them to "Scrabble Dictionary", "Scrabble Game", "UNO Card Game", "Checker Game", "Chess Game", "Playing Cards", and "Puzzle Book Variety Pack"? [H:Yes ]The option name "Type" and SKUs G500006-01 to G500006-07 stay.
+54    * Current description: its list leaves out Playing Cards (a variant) and says "Chess game set" while the variant is "Chess game". The new copy lists all 7 variants.
+55    * Weights: 1 lb each, puzzle book variety pack 3 lbs. No change made.
+56    * Image: one 900×900 image of a Giant UNO box (alt text "Assorted Games and Recreation"). Giant UNO is not one of the variants. Keep it, or replace it with a photo of the items on this page? [H:Do not use it if it does not match anything. ] I did not find a supplier photo.
+57    * Meta description: the current one is the same general text used on all 20 game pages and misspells "behavioral".
+58    * Collection: already in the Commissary and Recreation Items collection.
