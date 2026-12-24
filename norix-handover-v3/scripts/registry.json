@@ -1846,5 +1846,13 @@
   "seo_title": "Gemtor AirFlo Construction Harness - 975 / 875 at Anchortex",
   "seo_desc": "Gemtor 975 / 875 AirFlo Elite construction harness, fully padded with a removable tool belt, lumbar pad, and quick connect or tongue buckle leg straps. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-975-875-elite-construction-harness.json"
+ },
+ {
+  "handle": "gemtor-900-construction-style-all-day-comfort-full-body-harness",
+  "html": "shopify-html/GEM-900.html",
+  "subtitle": "Lightweight Sub-Pelvic Polyester Harness with a Sliding Back D-Ring, in Universal, XL, and 2XL",
+  "seo_title": "Gemtor 900 Lightweight Full Body Harness at Anchortex",
+  "seo_desc": "Gemtor 900 all day comfort full body harness, a lightweight sub-pelvic polyester harness with a sliding back D-ring. Universal, XL, and 2XL sizes. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-900-construction-style-all-day-comfort-full-body-harness.json"
  }
 ]
