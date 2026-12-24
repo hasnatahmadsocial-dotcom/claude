@@ -1990,5 +1990,13 @@
   "seo_title": "Massif Cool Knit FR T-Shirt Base Layer - Anchortex",
   "seo_desc": "Massif Cool Knit FR T-Shirt: a lightweight flame-resistant base layer with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
   "baseline": "baselines/massif/massif-msrt00009-flame-resistant-cool-knit-short-sleeve-t-shirt.after.json"
+ },
+ {
+  "handle": "massif-2-piece-flight-suit-pant-military-fr",
+  "html": "shopify-html/MAS-PANT.html",
+  "subtitle": "Flame-Resistant Sigma 4 Star™ Ripstop Flight Pants for Military Aircrew, Made in the USA",
+  "seo_title": "Massif 2-Piece FR Flight Suit Pant, Military - Anchortex",
+  "seo_desc": "Massif 2-Piece Flight Suit Pant, Military: flame-resistant Sigma 4 Star ripstop flight pants with Kevlar and Nomex, in men’s and women’s fit. Shop them at Anchortex, with GSA pricing for buyers.",
+  "baseline": "baselines/massif/massif-2-piece-flight-suit-pant-military-fr.after.json"
  }
 ]
