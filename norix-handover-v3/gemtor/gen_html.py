@@ -7,7 +7,7 @@ tab=[t for t in dp.load(F) if t['title'].startswith(PRE)]; assert len(tab)==1,[t
 P=tab['paras']
 def plain(p): return ''.join(r['t'] for r in p['runs'] if not r['strike']).strip()
 def field(label):
-    c=[p for p in P if plain(p).startswith(label)]; assert len(c)==1,(label,len(c))
+    c=[p for p in P if plain(p).startswith(label) and not p['bullet']]; assert len(c)==1,(label,len(c))
     p=c[0]; assert not any(dp.mark(r) for r in p['runs']),('MARK in',label)
     return re.sub(r'^'+re.escape(label)+r'(\s*\(\d+ characters\))?:\s*','',plain(p))
 coll=tab['title'].startswith('Collection')

@@ -1838,5 +1838,13 @@
   "seo_title": "Gemtor CSRS3 Confined Space Retrieval System at Anchortex",
   "seo_desc": "Gemtor CSRS3 confined space retrieval system with a TP-7 7 ft tripod and RS3 3-way device that arrests a fall and raises or lowers the worker. 50 or 100 ft cable. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-complete-non-entry-confined-space-retrieval-system.json"
+ },
+ {
+  "handle": "gemtor-975-875-elite-construction-harness",
+  "html": "shopify-html/GEM-975.html",
+  "subtitle": "Fully Padded Sub-Pelvic Harness with Lumbar Pad, Tool Belt, and Quick Connect or Tongue Buckle Leg Straps",
+  "seo_title": "Gemtor AirFlo Construction Harness - 975 / 875 at Anchortex",
+  "seo_desc": "Gemtor 975 / 875 AirFlo Elite construction harness, fully padded with a removable tool belt, lumbar pad, and quick connect or tongue buckle leg straps. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-975-875-elite-construction-harness.json"
  }
 ]
