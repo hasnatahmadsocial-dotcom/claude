@@ -1926,5 +1926,13 @@
   "seo_title": "Gemtor TP-7 7-Foot Confined Space Tripod at Anchortex",
   "seo_desc": "Gemtor TP-7 7-foot confined space tripod for fall arrest, adjustable from 4 ft to 7 ft, with auto-locking legs, a 5,000 lb static test load, and a 310 lb working load. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-t7-confined-space-fall-arrest-tripod.json"
+ },
+ {
+  "handle": "gemtor-t9-confined-space-fall-protection-tripod",
+  "html": "shopify-html/GEM-TP9.html",
+  "subtitle": "Adjustable 57½” to 9 ft Aluminum Tripod with Auto-Locking Legs, 5,000 lb Static Test Load, and 310 lb Working Load",
+  "seo_title": "Gemtor TP-9 Confined Space Rescue Tripod at Anchortex",
+  "seo_desc": "Gemtor TP-9 9-foot confined space rescue tripod for confined space fall protection, adjustable from 57½” to 9 ft, with auto-locking legs and a 310 lb working load. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-t9-confined-space-fall-protection-tripod.json"
  }
 ]
