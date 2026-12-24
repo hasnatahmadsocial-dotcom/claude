@@ -1854,5 +1854,13 @@
   "seo_title": "Gemtor 900 Lightweight Full Body Harness at Anchortex",
   "seo_desc": "Gemtor 900 all day comfort full body harness, a lightweight sub-pelvic polyester harness with a sliding back D-ring. Universal, XL, and 2XL sizes. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-900-construction-style-all-day-comfort-full-body-harness.json"
+ },
+ {
+  "handle": "gemtor-3000-3010-elite-wind-energy-construction-climbing-harness",
+  "html": "shopify-html/GEM-3000.html",
+  "subtitle": "Fully Padded Sub-Pelvic Harness with Front D-Ring, Removable Tool Belt, and Trauma Relief Straps",
+  "seo_title": "Gemtor AirFlo Wind Turbine Climbing Harness at Anchortex",
+  "seo_desc": "Gemtor 3000 / 3010 AirFlo Elite wind turbine climbing harness, fully padded with a front D-ring, removable tool belt, and trauma relief straps. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-3000-3010-elite-wind-energy-construction-climbing-harness.json"
  }
 ]
