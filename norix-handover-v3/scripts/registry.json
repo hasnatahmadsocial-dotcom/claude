@@ -1982,5 +1982,13 @@
   "seo_title": "Massif Elements Jacket CWAS, FR Softshell - Anchortex",
   "seo_desc": "Massif Elements Jacket CWAS: a flame-resistant Battleshield X softshell with WINDSTOPPER for U.S. Air Force aircrew, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
   "baseline": "baselines/massif/massif-mjkt00059-flame-resistant-cwas-elements-jacket.after.json"
+ },
+ {
+  "handle": "massif-msrt00009-flame-resistant-cool-knit-short-sleeve-t-shirt",
+  "html": "shopify-html/MAS-CK.html",
+  "subtitle": "Lightweight Flame-Resistant Base Layer T-Shirt with Kevlar® and Nomex®, Made in the USA",
+  "seo_title": "Massif Cool Knit FR T-Shirt Base Layer - Anchortex",
+  "seo_desc": "Massif Cool Knit FR T-Shirt: a lightweight flame-resistant base layer with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
+  "baseline": "baselines/massif/massif-msrt00009-flame-resistant-cool-knit-short-sleeve-t-shirt.after.json"
  }
 ]
