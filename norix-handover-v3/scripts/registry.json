@@ -1870,5 +1870,13 @@
   "seo_title": "Gemtor AirFlo Tower Climbing Harness - 3005 / 3015 at Anchortex",
   "seo_desc": "Gemtor 3005 / 3015 AirFlo Elite tower climbing harness with a seat sling, front D-ring, hip positioning D-rings, padded waist belt, and trauma relief straps. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-3005-3015-elite-tower-climbing-harness-w-seat-sling.json"
+ },
+ {
+  "handle": "gemtor-972-872-elite-multi-purpose-harness",
+  "html": "shopify-html/GEM-972.html",
+  "subtitle": "Lightweight Sub-Pelvic Harness with Breathable Shoulder and Leg Pads, with or without Hip D-Rings",
+  "seo_title": "Gemtor 972 / 872 AirFlo Multi-Purpose Harness at Anchortex",
+  "seo_desc": "Gemtor 972 / 872 AirFlo Elite multi-purpose harness, a lightweight padded harness with quick connect or tongue buckle leg straps, with or without hip D-rings. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-972-872-elite-multi-purpose-harness.json"
  }
 ]
