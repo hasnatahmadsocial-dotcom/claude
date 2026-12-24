@@ -1545,3 +1545,5 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **BOARD 4th check 13:08**: same swap. pos 2 Classic-Scrabble-Game-Set.jpg = BOX (red), linked to Dictionary; pos 3 Classic-Scrabble-Game-Set.jpg_ddbed0dc-....jpg = BOARD, linked to Scrabble Game. Gave click-by-click steps.
 - **BOARD 5th check 13:10**: links still swapped (verified by exact src). Gave delete-and-reupload route: delete pos 2 box photo (unlinks Dictionary), re-upload images/misc-board/Classic-Scrabble-Game-Set.jpg, link to Scrabble Game; board photo stays unlinked.
 - **BOARD 6th check 13:12**: Dictionary no image ✅. New box photo uploaded pos 3 (Classic-Scrabble-Game-Set_d870e100...jpg, red box, unlinked). Scrabble Game still linked to board (pos 2). One step left: link Scrabble Game -> pos 3.
+- **BOARD GAMES DONE on ANC Dec 24 13:13**: Scrabble Game -> new box photo (pos 3), Dictionary no photo, board photo pos 2 unlinked. sweep OK. after-merge baseline re-saved.
+- **PUZZLE BOOK set GIVEN**: shopify-html/MISC-PUZZLE.html (tab t.9otco3g42crl), single page, URL/SKU unchanged, baseline saved.
