@@ -1910,5 +1910,13 @@
   "seo_title": "Gemtor MRW Man Rated Winch for Confined Spaces at Anchortex",
   "seo_desc": "Gemtor MRW man rated winch for raising and lowering a worker in confined spaces, with two independent brakes, a cable guide, and 50 or 100 ft of steel cable. Not for fall arrest. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-mrw-man-rated-winch.json"
+ },
+ {
+  "handle": "gemtor-mw-work-winch",
+  "html": "shopify-html/GEM-MW.html",
+  "subtitle": "Material Winch with Cable Guide and 50 ft or 100 ft of Galvanized or Stainless Steel Cable, Not for Personnel",
+  "seo_title": "Gemtor MW Confined Space Winch for Materials at Anchortex",
+  "seo_desc": "Gemtor MW winch, a confined space winch for raising and lowering materials, with a cable guide and 50 or 100 ft of galvanized or stainless steel cable. Not for personnel. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-mw-work-winch.json"
  }
 ]
