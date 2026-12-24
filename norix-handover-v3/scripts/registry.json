@@ -1862,5 +1862,13 @@
   "seo_title": "Gemtor AirFlo Wind Turbine Climbing Harness at Anchortex",
   "seo_desc": "Gemtor 3000 / 3010 AirFlo Elite wind turbine climbing harness, fully padded with a front D-ring, removable tool belt, and trauma relief straps. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-3000-3010-elite-wind-energy-construction-climbing-harness.json"
+ },
+ {
+  "handle": "gemtor-3005-3015-elite-tower-climbing-harness-w-seat-sling",
+  "html": "shopify-html/GEM-3005.html",
+  "subtitle": "Fully Padded Harness with Front D-Ring, Seat Sling, Hip Positioning D-Rings, and Trauma Relief Straps",
+  "seo_title": "Gemtor AirFlo Tower Climbing Harness - 3005 / 3015 at Anchortex",
+  "seo_desc": "Gemtor 3005 / 3015 AirFlo Elite tower climbing harness with a seat sling, front D-ring, hip positioning D-rings, padded waist belt, and trauma relief straps. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-3005-3015-elite-tower-climbing-harness-w-seat-sling.json"
  }
 ]
