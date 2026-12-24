@@ -1902,5 +1902,13 @@
   "seo_title": "Gemtor RS3 3-Way Confined Space Rescue Winch at Anchortex",
   "seo_desc": "Gemtor RS3 3-way confined space rescue winch that arrests a fall, then raises or lowers the worker. 310 lb capacity, 50 or 100 ft galvanized or stainless steel cable. Shop Anchortex.",
   "baseline": "baselines/gemtor/gemtor-rs3-three-way-arresting-retrieval-lowering-winch.json"
+ },
+ {
+  "handle": "gemtor-mrw-man-rated-winch",
+  "html": "shopify-html/GEM-MRW.html",
+  "subtitle": "Personnel and Material Winch with Two Independent Brakes and 50 ft or 100 ft of Galvanized or Stainless Steel Cable",
+  "seo_title": "Gemtor MRW Man Rated Winch for Confined Spaces at Anchortex",
+  "seo_desc": "Gemtor MRW man rated winch for raising and lowering a worker in confined spaces, with two independent brakes, a cable guide, and 50 or 100 ft of steel cable. Not for fall arrest. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-mrw-man-rated-winch.json"
  }
 ]
