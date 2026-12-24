@@ -54,6 +54,7 @@ while i<len(items):
         else: out.append(f'  <li>{s}</li>')
     out.append('</ul>')
 h='\n'.join(out)+'\n'
+h=re.sub(r'(?<=\S)  +(?=\S)',' ',h)  # Andrew strikes leave double spaces
 open(OUT,'w').write(h)
 print(h)
 print('H1:',H1); print('SUB:',SUB); print('MT:',len(MT),MT); print('MD:',len(MD),MD)
