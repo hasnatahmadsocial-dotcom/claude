@@ -1830,5 +1830,13 @@
   "seo_title": "Puzzle Book Easy Pack, 24 Puzzle Books at Anchortex",
   "seo_desc": "Puzzle Book Easy Pack with 24 assorted 80-page, 8 x 11 inch puzzle books in varying levels of difficulty, for dayrooms, recreation programs, and commissary. Shop Anchortex.",
   "baseline": "baselines/misc/anc-games-puzzle-book-pack-24-g500125.after.json"
+ },
+ {
+  "handle": "gemtor-complete-non-entry-confined-space-retrieval-system",
+  "html": "shopify-html/GEM-CSRS3.html",
+  "subtitle": "Complete TP-7 Tripod and RS3 3-Way Arresting, Retrieval, and Lowering System with 50 ft or 100 ft of Steel Cable",
+  "seo_title": "Gemtor CSRS3 Confined Space Retrieval System at Anchortex",
+  "seo_desc": "Gemtor CSRS3 confined space retrieval system with a TP-7 7 ft tripod and RS3 3-way device that arrests a fall and raises or lowers the worker. 50 or 100 ft cable. Shop Anchortex.",
+  "baseline": "baselines/gemtor/gemtor-complete-non-entry-confined-space-retrieval-system.json"
  }
 ]
