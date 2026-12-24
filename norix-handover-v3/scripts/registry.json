@@ -1814,5 +1814,13 @@
   "seo_title": "Bicycle Playing Cards, UNO, and Card Games at Anchortex",
   "seo_desc": "Bicycle and NWI playing cards, plus UNO, Rook, Scrabble Slam, and Duple card games for dayrooms and recreation programs. Includes a case of 144 boxed decks. Shop Anchortex.",
   "baseline": "baselines/misc/playing-cards-and-card-games.after-merge.json"
+ },
+ {
+  "handle": "classic-board-games",
+  "html": "shopify-html/MISC-BOARD.html",
+  "subtitle": "Family, Strategy, and 2-Player Games, from Monopoly and Risk to Chess, Backgammon, and Cribbage",
+  "seo_title": "Classic Board Games: Monopoly, Scrabble, Chess at Anchortex",
+  "seo_desc": "Classic board games including Monopoly, Scrabble, Risk, Sorry!, Yahtzee, chess, checkers, backgammon, dominoes, and cribbage for dayrooms and recreation programs. Shop Anchortex.",
+  "baseline": "baselines/misc/classic-board-games.after-merge.json"
  }
 ]
