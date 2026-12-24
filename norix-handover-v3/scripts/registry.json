@@ -1966,5 +1966,13 @@
   "seo_title": "Massif Flamestretch FR Pullover Base Layer - Anchortex",
   "seo_desc": "Massif Flamestretch Pullover: Massif’s warmest flame-resistant base layer, a quarter-zip fleece with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
   "baseline": "baselines/massif/massif-msrt00005-flame-resistant-flamestretch-pullover.after.json"
+ },
+ {
+  "handle": "massif-mcms00032-flame-resistant-advanced-quarter-zip-combat-shirt",
+  "html": "shopify-html/MAS-AQZ.html",
+  "subtitle": "Flame-Resistant 4-Way Stretch Combat Shirt with Internal Elbow Pad Pockets, Made in the USA",
+  "seo_title": "Massif Advanced Quarter Zip FR Combat Shirt - Anchortex",
+  "seo_desc": "Massif Advanced Quarter Zip Combat Shirt: a flame-resistant combat shirt with 4-way stretch and elbow pad pockets, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
+  "baseline": "baselines/massif/massif-mcms00032-flame-resistant-advanced-quarter-zip-combat-shirt.after.json"
  }
 ]
