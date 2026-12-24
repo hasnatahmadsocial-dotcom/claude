@@ -1958,5 +1958,13 @@
   "seo_title": "Massif Locator Cold Weather FR Flight Gloves - Anchortex",
   "seo_desc": "Massif Locator Cold Weather Flight Gloves: flame-resistant Battleshield X gloves with a fleece liner and touchscreen-compatible goatskin. Shop them at Anchortex, with GSA pricing for buyers.",
   "baseline": "baselines/massif/massif-mglv00012-flame-resistant-cold-weather-flight-gloves.json"
+ },
+ {
+  "handle": "massif-msrt00005-flame-resistant-flamestretch-pullover",
+  "html": "shopify-html/MAS-FS.html",
+  "subtitle": "Heavyweight Flame-Resistant Quarter-Zip Base Layer with Kevlar® and Nomex®, Made in the USA",
+  "seo_title": "Massif Flamestretch FR Pullover Base Layer - Anchortex",
+  "seo_desc": "Massif Flamestretch Pullover: Massif’s warmest flame-resistant base layer, a quarter-zip fleece with Kevlar and Nomex, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
+  "baseline": "baselines/massif/massif-msrt00005-flame-resistant-flamestretch-pullover.after.json"
  }
 ]
