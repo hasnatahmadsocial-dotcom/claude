@@ -1822,5 +1822,13 @@
   "seo_title": "Classic Board Games: Monopoly, Scrabble, Chess at Anchortex",
   "seo_desc": "Classic board games including Monopoly, Scrabble, Risk, Sorry!, Yahtzee, chess, checkers, backgammon, dominoes, and cribbage for dayrooms and recreation programs. Shop Anchortex.",
   "baseline": "baselines/misc/classic-board-games.after-merge.json"
+ },
+ {
+  "handle": "anc-games-puzzle-book-pack-24-g500125",
+  "html": "shopify-html/MISC-PUZZLE.html",
+  "subtitle": "Pack of 24 Puzzle Books, 80 Pages Each, in Varying Levels of Difficulty for Dayrooms and Recreation Programs",
+  "seo_title": "Puzzle Book Easy Pack, 24 Puzzle Books at Anchortex",
+  "seo_desc": "Puzzle Book Easy Pack with 24 assorted 80-page, 8 x 11 inch puzzle books in varying levels of difficulty, for dayrooms, recreation programs, and commissary. Shop Anchortex.",
+  "baseline": "baselines/misc/anc-games-puzzle-book-pack-24-g500125.after.json"
  }
 ]

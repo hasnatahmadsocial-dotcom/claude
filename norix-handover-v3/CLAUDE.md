@@ -1547,3 +1547,5 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - **BOARD 6th check 13:12**: Dictionary no image ✅. New box photo uploaded pos 3 (Classic-Scrabble-Game-Set_d870e100...jpg, red box, unlinked). Scrabble Game still linked to board (pos 2). One step left: link Scrabble Game -> pos 3.
 - **BOARD GAMES DONE on ANC Dec 24 13:13**: Scrabble Game -> new box photo (pos 3), Dictionary no photo, board photo pos 2 unlinked. sweep OK. after-merge baseline re-saved.
 - **PUZZLE BOOK set GIVEN**: shopify-html/MISC-PUZZLE.html (tab t.9otco3g42crl), single page, URL/SKU unchanged, baseline saved.
+- **PUZZLE BOOK PUBLISHED ON ANC Dec 24 13:19**: review OK (only H1 en dash 0, expected), sweep OK. Registry 229. Worksheet B44 title updated (SKU/handle unchanged).
+- **ANC MISC ALL DONE Dec 24**: Licefreee, Card Games, Board Games, Puzzle Book live; 20 old pages Draft; redirects/misc-redirects-anc.csv (20 rows) for Andrew. NEXT: ADS (Zeemal to answer same text vs own wording).
