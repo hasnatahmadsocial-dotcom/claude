@@ -1974,5 +1974,13 @@
   "seo_title": "Massif Advanced Quarter Zip FR Combat Shirt - Anchortex",
   "seo_desc": "Massif Advanced Quarter Zip Combat Shirt: a flame-resistant combat shirt with 4-way stretch and elbow pad pockets, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
   "baseline": "baselines/massif/massif-mcms00032-flame-resistant-advanced-quarter-zip-combat-shirt.after.json"
+ },
+ {
+  "handle": "massif-mjkt00059-flame-resistant-cwas-elements-jacket",
+  "html": "shopify-html/MAS-CWAS.html",
+  "subtitle": "Flame-Resistant Softshell Cold Weather Aviation Jacket with WINDSTOPPER®, Made in the USA",
+  "seo_title": "Massif Elements Jacket CWAS, FR Softshell - Anchortex",
+  "seo_desc": "Massif Elements Jacket CWAS: a flame-resistant Battleshield X softshell with WINDSTOPPER for U.S. Air Force aircrew, in men’s and women’s fit. Shop it at Anchortex, with GSA pricing for buyers.",
+  "baseline": "baselines/massif/massif-mjkt00059-flame-resistant-cwas-elements-jacket.after.json"
  }
 ]
