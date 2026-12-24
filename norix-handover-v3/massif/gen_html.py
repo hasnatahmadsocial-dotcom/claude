@@ -8,8 +8,8 @@ P=tab['paras']
 def plain(p): return ''.join(r['t'] for r in p['runs'] if not r['strike']).strip()
 def field(label):
     c=[p for p in P if plain(p).startswith(label) and not p['bullet']]; assert len(c)==1,(label,len(c))
-    p=c[0]; assert not any(dp.mark(r) for r in p['runs']),('MARK in',label)
-    return re.sub(r'^'+re.escape(label)+r'(\s*\(\d+ characters\))?:\s*','',plain(p))
+    p=c[0]; assert not any(dp.mark(r) in ('H','G') for r in p['runs']),('MARK in',label)  # Andrew strikes allowed (dropped by plain)
+    return re.sub(r'  +',' ',re.sub(r'^'+re.escape(label)+r'(\s*\(\d+ characters\))?:\s*','',plain(p)))
 coll=tab['title'].startswith('Collection')
 H1=field('H1 (collection title)' if coll else 'H1'); SUB='' if coll else field('Subtitle')
 MT=field('Meta title'); MD=field('Meta description')
