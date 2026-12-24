@@ -34,6 +34,8 @@ for h in H:
             if abs(pr-ca*0.95)>0.01: iss.append(f'price not 95% of compare-at {v["sku"]} {pr} vs {ca}')
         elif h.startswith('gemtor-'):  # Gemtor: 90% of list rounded to $0.10 (Dec 24)
             if abs(pr-round(ca*0.9+1e-9,1))>0.051: iss.append(f'price not 90% of compare-at {v["sku"]} {pr} vs {ca}')
+        elif h.startswith('massif-'):  # Massif: 92% of compare-at, rounded to $0.10 (live pattern, Dec 24)
+            if abs(pr-round(ca*0.92+1e-9,1))>0.051: iss.append(f'price not 92% of compare-at {v["sku"]} {pr} vs {ca}')
         elif h in MSRP:
             if abs(pr-ca)>0.01: iss.append(f'price not MSRP (= compare-at) {v["sku"]} {pr} vs {ca}')
         elif pr and abs(pr-ca*0.8)>0.01: iss.append(f'price not 80% of compare-at {v["sku"]} {pr} vs {ca}')
