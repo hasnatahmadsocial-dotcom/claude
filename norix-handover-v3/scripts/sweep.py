@@ -3,6 +3,7 @@ OK_NAMES|={f'{h} Hinge / {m}' for h in ('Left','Right') for m in ('No Mirror','S
 # Evac/REX: REX has no compare-at (Rapid Extraction has no MSRP on our page); Evac+Chair price = 75% of compare-at (not 80%).
 # Andrew Dec 7: drying racks have no set discount, listed at MSRP (price = compare-at).
 MSRP={'cortech-meal-tray-drying-rack'}
+ZERO_OK={'licefreee-lice-treatment','playing-cards-and-card-games','classic-board-games','anc-games-puzzle-book-pack-24-g500125'}  # Misc: Andrew 'make them $0' (Dec 24)
 NO_CA={'rex-dcs-cf-multi-purpose-extraction-stretcher-for-correctional-facilities','rex-one-dcs-multi-purpose-extraction-stretcher-with-descent-control-system','rapid-extraction-rex-one-multi-purpose-extraction-stretcher'}
 PCT75_PREFIX='evac-chair-'
 import json,sys,urllib.request,random,time,collections
@@ -22,6 +23,7 @@ for h in H:
     for v in p['variants']:
         pr=float(v['price']);ca=float(v['compare_at_price'] or 0)
         t=v['title']
+        if h in ZERO_OK: continue
         if pr==0: iss.append(f'PRICE $0 {v["sku"]} {t}')
         if ca==0:
             if h not in NO_CA and not h.startswith(("schaefer-","master-","versamist-")):  # Pinnacle: no MSRP, no compare-at (Dec 18)

@@ -1798,5 +1798,13 @@
   "seo_title": "Schaefer Twister Oscillating Pedestal Fan at Anchortex",
   "seo_desc": "Schaefer Twister is an oscillating pedestal fan with OSHA guards, 90° oscillation, 2 speeds, and a 10 ft cord, in 20”, 24”, or 30”, with a white or black fan head. Shop Anchortex.",
   "baseline": "baselines/schaefer/schaefer-twister-oscillating-pedestal-fan.after-merge.json"
+ },
+ {
+  "handle": "licefreee-lice-treatment",
+  "html": "shopify-html/MISC-LICEFREEE.html",
+  "subtitle": "Pesticide-Free Lice Treatments with a Nit Comb, Plus an Everyday Shampoo to Help Avoid Reinfestation",
+  "seo_title": "Licefreee Head Lice Treatment Spray and Kit at Anchortex",
+  "seo_desc": "Licefreee head lice treatment spray and kit kill lice and nits with sodium chloride, no chemical pesticides. Nit comb included. Plus Everyday Shampoo. Shop Anchortex.",
+  "baseline": "baselines/misc/licefreee-lice-treatment.after-merge.json"
  }
 ]
