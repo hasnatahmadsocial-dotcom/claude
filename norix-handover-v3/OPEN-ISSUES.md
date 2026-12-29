@@ -28,7 +28,7 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - 26 documented Massif pages (copy doc) need to go into Andrew's main Massif doc for his review (Zeemal copies them).
 
 ## Our to-do (no answer needed)
-- Misc: new NWI and Pinochle photos on the ANC and ADS Card Games pages (Andrew Dec 29: NWI site link, Pinochle from Google). Then update the Misc End Notes line about the photos.
+- Misc: update the End Notes line about the Pinochle and NWI photos (the photos are now replaced).
 - Schaefer: add "confined space fan" to the Confined Space Rescue collection page (Andrew: "Do it"). Not done yet.
 - Massif: the old V3 flight pant URL (/products/massif-mpnt00069-2-piece-flight-suit-pant-v3-military-fr) returns 404. Import redirects/massif-redirects-anc.csv (1 row).
 
@@ -37,6 +37,7 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - Misc: split the Board Games page if it gets too long (Andrew: maybe later).
 
 ## Closed recently
+- Dec 29: new NWI (New World Imports) and Pinochle (Bicycle) photos, 1000x1000, live on the ANC and ADS Card Games pages.
 - Dec 29: ADS Board Games now has all 13 games (3-in-1, Cribbage, Scrabble Dictionary added).
 - Dec 29: Gemtor End Notes added. Inventory numbers are only counters (100 = no orders), so no stock checks are needed before deletes.
 - Dec 28: Schaefer (18) and Misc (20 ANC, 17 ADS) redirects added and old pages deleted. G500006 Assorted Games merged and deleted.
