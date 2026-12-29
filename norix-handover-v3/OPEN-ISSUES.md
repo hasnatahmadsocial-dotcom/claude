@@ -1,0 +1,42 @@
+# Open Issues (Anchortex / ADS PDP work)
+
+Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after every step and every answer.
+
+## Waiting for Gemtor (Andrew asked them; questions are on the Gemtor Questions tab)
+- 900 buckles: pass-thru (website) or quick connect (catalog)? The buckle type is left out of the 900 page for now.
+- 832 chest buckle: pass-thru (website) or quick connect (catalog)?
+- MRW 100 ft weight: 45 lbs (website, catalog) or 40 lbs (manual)? The page uses 45 lbs.
+- QP-1 specs: 310 lbs load, base 48 lbs, boom 57 lbs (website) or 350/600 lbs, base 46 lbs, boom 41 lbs (manual)? The page uses the website numbers.
+- QP-1: are mounting bolts included with the QP-B base? The page says "sold separately".
+- QP-4 specs: height 90", base 102 lbs, boom 57 lbs (website) or 94", 75 lbs, 41 lbs (manual)? The page uses the website numbers.
+
+## Waiting for Andrew's OK (Gemtor)
+- 51C pulley and 5105 carabiner as variants on the RS3, MRW, and MW (Andrew said "Yes"). Prices from the April 2025 list: $84.40 / $31.10. SKUs G600976/77/78 -05 and -06. Not added yet.
+- 900H (hip D-rings) as 900 variants: $77.00 / $81.60 / $89.30, SKUs G600974-04/-05/-06. Not added yet.
+- 875-4 price: $290.30 now (same as 875-2); 90% of list would be $296.60 (compare-at $329.50).
+- 5105 or 5105-1 part number for the carabiner ($34.50 vs $32.50 list). We used 5105.
+
+## Waiting for Pinnacle / the January price list (Schaefer)
+- VKM36 / VKM36-B prices (variants not added yet; proposed SKUs S601544-3 / -4).
+- PVM18 price (variant on the PVM18C page; proposed SKU S600979-1).
+- PVM18C CFM: 2,200 or 2,600? The page uses 2,200.
+- Twister (TW) wall mounts: add after the January price list.
+- All Schaefer prices: update in January.
+
+## Waiting for Andrew (Massif)
+- CWAS jacket: the OCP Long variants reuse SKUs M304713-29..-35 (the same as OCP Regular). On the price list, OCP runs -22..-42, so Long should probably be -36..-42. Not changed.
+- 26 documented Massif pages (copy doc) need to go into Andrew's main Massif doc for his review (Zeemal copies them).
+
+## Our to-do (no answer needed)
+- Misc: new NWI and Pinochle photos on the ANC and ADS Card Games pages (Andrew Dec 29: NWI site link, Pinochle from Google). Then update the Misc End Notes line about the photos.
+- Schaefer: add "confined space fan" to the Confined Space Rescue collection page (Andrew: "Do it"). Not done yet.
+- Massif: the old V3 flight pant URL (/products/massif-mpnt00069-2-piece-flight-suit-pant-v3-military-fr) returns 404. Import redirects/massif-redirects-anc.csv (1 row).
+
+## Later / optional
+- Misc: prices are $0 until there is a current price list.
+- Misc: split the Board Games page if it gets too long (Andrew: maybe later).
+
+## Closed recently
+- Dec 29: ADS Board Games now has all 13 games (3-in-1, Cribbage, Scrabble Dictionary added).
+- Dec 29: Gemtor End Notes added. Inventory numbers are only counters (100 = no orders), so no stock checks are needed before deletes.
+- Dec 28: Schaefer (18) and Misc (20 ANC, 17 ADS) redirects added and old pages deleted. G500006 Assorted Games merged and deleted.
