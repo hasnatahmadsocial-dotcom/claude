@@ -26,7 +26,6 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 ## Waiting for Andrew (Massif)
 - CWAS jacket: the OCP Long variants reuse SKUs M304713-29..-35 (the same as OCP Regular). On the price list, OCP runs -22..-42, so Long should probably be -36..-42. Not changed.
 - Massif main doc: Zeemal copied the documented tabs (Dec 29). Andrew has started commenting (base layer tabs: Cool Knit Bottom, HotJohns Crew/Bottom, Flamestretch Pant, Flamestretch Uni, Beanie). No marks yet on the later tabs. Apply his answers when he finishes.
-- Massif: Andrew "Yes, but add to the question list" on NAVAIR for the Flamestretch Uni -> add it to the Massif Questions tab.
 
 ## Our to-do (no answer needed)
 
@@ -35,6 +34,8 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - Misc: split the Board Games page if it gets too long (Andrew: maybe later).
 
 ## Closed recently
+- Dec 29: Flamestretch Uni NAVAIR question added to the Massif Questions tab (Andrew: "add to the question list"), green Answer on the Uni tab.
+- Dec 29: full recheck: all 56 redirects (Schaefer 18, Misc 20 ANC + 17 ADS, Massif 1) and the 15 old French Creek URLs go to the right page in 1 hop.
 - Dec 29: "confined space fan" added to the Confined Space Rescue collection page (Ventilation bullet + FAQ), Andrew "Do it".
 - Dec 29: Massif old V3 flight pant URL now 301 -> merged pant page.
 - Dec 29: Massif main doc complete: the missing Cool Knit Crew tab was added after Gloves (identical to the copy doc).
