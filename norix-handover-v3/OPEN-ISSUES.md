@@ -29,7 +29,6 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - Massif: Andrew "Yes, but add to the question list" on NAVAIR for the Flamestretch Uni -> add it to the Massif Questions tab.
 
 ## Our to-do (no answer needed)
-- Massif main doc: the "MSRT00010 - Cool Knit Crew" tab is missing (all other tabs copied OK). It goes after the Gloves tab, before Cool Knit Bottom.
 - Schaefer: add "confined space fan" to the Confined Space Rescue collection page (Andrew: "Do it"). Not done yet.
 - Massif: the old V3 flight pant URL (/products/massif-mpnt00069-2-piece-flight-suit-pant-v3-military-fr) returns 404. Import redirects/massif-redirects-anc.csv (1 row).
 
@@ -38,6 +37,7 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - Misc: split the Board Games page if it gets too long (Andrew: maybe later).
 
 ## Closed recently
+- Dec 29: Massif main doc complete: the missing Cool Knit Crew tab was added after Gloves (identical to the copy doc).
 - Dec 29: new NWI (New World Imports) and Pinochle (Bicycle) photos, 1000x1000, live on the ANC and ADS Card Games pages. Misc End Notes updated.
 - Dec 29: ADS Board Games now has all 13 games (3-in-1, Cribbage, Scrabble Dictionary added).
 - Dec 29: Gemtor End Notes added. Inventory numbers are only counters (100 = no orders), so no stock checks are needed before deletes.
