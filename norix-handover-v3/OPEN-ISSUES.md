@@ -30,13 +30,13 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 
 ## Our to-do (no answer needed)
 - Schaefer: add "confined space fan" to the Confined Space Rescue collection page (Andrew: "Do it"). Not done yet.
-- Massif: the old V3 flight pant URL (/products/massif-mpnt00069-2-piece-flight-suit-pant-v3-military-fr) returns 404. Import redirects/massif-redirects-anc.csv (1 row).
 
 ## Later / optional
 - Misc: prices are $0 until there is a current price list.
 - Misc: split the Board Games page if it gets too long (Andrew: maybe later).
 
 ## Closed recently
+- Dec 29: Massif old V3 flight pant URL now 301 -> merged pant page.
 - Dec 29: Massif main doc complete: the missing Cool Knit Crew tab was added after Gloves (identical to the copy doc).
 - Dec 29: new NWI (New World Imports) and Pinochle (Bicycle) photos, 1000x1000, live on the ANC and ADS Card Games pages. Misc End Notes updated.
 - Dec 29: ADS Board Games now has all 13 games (3-in-1, Cribbage, Scrabble Dictionary added).
