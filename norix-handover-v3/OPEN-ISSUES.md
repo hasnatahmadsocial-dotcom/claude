@@ -27,13 +27,25 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - CWAS jacket: the OCP Long variants reuse SKUs M304713-29..-35 (the same as OCP Regular). On the price list, OCP runs -22..-42, so Long should probably be -36..-42. Not changed.
 - Massif main doc: Zeemal copied the documented tabs (Dec 29). Andrew has started commenting (base layer tabs: Cool Knit Bottom, HotJohns Crew/Bottom, Flamestretch Pant, Flamestretch Uni, Beanie). No marks yet on the later tabs. Apply his answers when he finishes.
 
+## Waiting for Andrew (Drifire, copy doc "Copy Drifire PDP Optimization", 6 tabs written Dec 29)
+- Stock/MTO: OK with options Color / Size (size and length together, written out) / Availability ("In Stock" or "Made to Order (4-8 weeks)")? Test on one product first?
+- New 2027 colors as variants (505 base layers NB/MO/BK, 505TS BK, 550CS/CP NWUIII, CR-550CP NWUIII + NATO Woodland, CR-550FS Woodland MARPAT)?
+- 762-SB / 762-BS: Desert Sand -> Tan 499 + Coyote Brown (same pages)?
+- V2 Combat Pants: worksheet MPNs say DF4-550VFP (field pant); should be DF4-550VCP.
+- MultiCam on 550VCS/VCP (list: "available upon request"); 245LS/245LP not on the 2027 list.
+- Worksheet color/MPN swaps: 762HNG rows 257/259, 762CNG rows 255/256, MIL-762-PBB Tan/Coyote rows.
+- 505TS: add 3XL? keep USMC cert line? GSA for Drifire? 802SJ/802SP in project? lead time 4-8 weeks OK?
+- Missing: the xlsx price list (recd 2026-12-28) is not shared; no Ricky keywords.
+
 ## Our to-do (no answer needed)
+- Drifire: Zeemal moves the 6 copy-doc tabs to Andrew's main Drifire doc when happy with them.
 
 ## Later / optional
 - Misc: prices are $0 until there is a current price list.
 - Misc: split the Board Games page if it gets too long (Andrew: maybe later).
 
 ## Closed recently
+- Dec 29: Drifire research done + 6 tabs in the copy doc (Approach, Color and Part Number Check, Competitor Research, Questions, DF4-505TS and PHX1-7129-450 samples), all verified.
 - Dec 29: Flamestretch Uni NAVAIR question added to the Massif Questions tab (Andrew: "add to the question list"), green Answer on the Uni tab.
 - Dec 29: full recheck: all 56 redirects (Schaefer 18, Misc 20 ANC + 17 ADS, Massif 1) and the 15 old French Creek URLs go to the right page in 1 hop.
 - Dec 29: "confined space fan" added to the Confined Space Rescue collection page (Ventilation bullet + FAQ), Andrew "Do it".

@@ -1,0 +1,992 @@
+{
+ "SOA-DF2-FRCR-500CP-SG-": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae SOA Combat Pant (NAVAIR)",
+  "sizes": "",
+  "layer": "FR-L4",
+  "mat": "FORTREX\u00ae 4.5 oz",
+  "colors": [
+   [
+    "SOA-DF2-FRCR-500CP-SG",
+    "Sage"
+   ]
+  ]
+ },
+ "DF2-G2-PANT-": {
+  "name": "DRIFIRE\u00ae Storm System Hardshell Pant",
+  "sizes": "28-40 (Short, Regular, Long)",
+  "layer": "FR-L6",
+  "mat": "4.8 oz. GORE-TEX PYRAD\u00ae FR breathable fabric technology",
+  "colors": [
+   [
+    "DF2-G2CB-PANT",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-G2MC-PANT",
+    "MultiCam"
+   ]
+  ]
+ },
+ "DF4-CR-550VCS--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae V2 Combat Shirt",
+  "sizes": "SM-3X (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae V2",
+  "colors": [
+   [
+    "DF4-CR-550VCS-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF4-303TS--": {
+  "name": "DRIFIRE\u00ae Athletic Short Sleeve Tee",
+  "sizes": "",
+  "layer": "FR-L1",
+  "mat": "Ultra-lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-303TS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-303TS-TN",
+    "Tan 499"
+   ],
+   [
+    "DF4-303TS-TN-3PK",
+    "Tan 499"
+   ],
+   [
+    "DF4-303TS-CB-3PK",
+    "Coyote Brown"
+   ]
+  ]
+ },
+ "SOA-DF4-FRCR-550VCP-OCP-": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 V2 SOA Combat Pant (NAVAIR)",
+  "sizes": "",
+  "layer": "FR-L4",
+  "mat": "FORTREX\u00ae V2 5.5 OZ",
+  "colors": []
+ },
+ "DF2-762HNG-": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Hot Weather Neck Gaiter",
+  "sizes": "",
+  "layer": "FR-L1",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122",
+  "colors": []
+ },
+ "DF2-550FP--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Field Pant",
+  "sizes": "28-40 (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-550FP-WM",
+    "Woodland MARPAT"
+   ],
+   [
+    "DF2-550FP-DM",
+    "Desert MARPAT"
+   ],
+   [
+    "DF2-550FP-N3",
+    "NWUIII"
+   ],
+   [
+    "DF2-550FP-NW",
+    "NATO Woodland"
+   ]
+  ]
+ },
+ "DF2-CR-550FS--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae Field Shirt",
+  "sizes": "SM-3X",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-CR-550FS-WM",
+    "Woodland MARPAT"
+   ],
+   [
+    "DF2-CR-550FS-DM",
+    "Desert MARPAT"
+   ],
+   [
+    "DF2-CR-550FS-N3",
+    "NWUIII"
+   ],
+   [
+    "DF2-CR-550FS-NW",
+    "NATO Woodland"
+   ]
+  ]
+ },
+ "DF4-550VCP--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Combat Pant",
+  "sizes": "SM-2X (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX V2\u00ae",
+  "colors": []
+ },
+ "DF4-606TS--": {
+  "name": "DRIFIRE\u00ae Elite Lightweight 4-Way Stretch Short Sleeve",
+  "sizes": "",
+  "layer": "FR-L1",
+  "mat": "5.5 oz. FR CONTROL 2.0\u2122",
+  "colors": [
+   [
+    "DF4-606TS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-606TS-TN",
+    "Tan 499"
+   ],
+   [
+    "DF4-606TS-BK",
+    "Black"
+   ]
+  ]
+ },
+ "DF2-850-FDPE-NB-": {
+  "name": "DRIFIRE\u00ae FR Flight Deck Pant",
+  "sizes": "XS-2X (Short, Regular, Long)",
+  "layer": "",
+  "mat": "6.5 oz FR Woven",
+  "colors": []
+ },
+ "SOA-DF2-FRCR-500CS-SG-": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae SOA Combat Shirt (NAVAIR)",
+  "sizes": "",
+  "layer": "FR-L4",
+  "mat": "FORTREX\u00ae 4.5 oz",
+  "colors": []
+ },
+ "DF2-246FDS--": {
+  "name": "DRIFIRE\u00ae FR Flight Deck Jersey",
+  "sizes": "SM-3X",
+  "layer": "",
+  "mat": "7 oz. Flightdeck Jersey Knit",
+  "colors": [
+   [
+    "DF2-246FDS-DB",
+    "Brown"
+   ],
+   [
+    "DF2-246FDS-GN",
+    "Green"
+   ],
+   [
+    "DF2-246FDS-PP",
+    "Purple"
+   ],
+   [
+    "DF2-246FDS-RD",
+    "Red"
+   ],
+   [
+    "DF2-246FDS-RB",
+    "Royal Blue"
+   ],
+   [
+    "DF2-246FDS-WH",
+    "White"
+   ],
+   [
+    "DF2-246FDS-YW",
+    "Yellow"
+   ]
+  ]
+ },
+ "DF2-802SP-OCP-": {
+  "name": "DRIFIRE\u00ae Soft Shell Pant",
+  "sizes": "SM-XL",
+  "layer": "FR-L5",
+  "mat": "14 oz. FR DRIFIRE Tri-Laminate with DWR",
+  "colors": [
+   [
+    "DF2-802SP-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-550FS--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Field Shirt",
+  "sizes": "",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-550FS-WM",
+    "Woodland MARPAT"
+   ],
+   [
+    "DF2-550FS-DM",
+    "Desert MARPAT"
+   ],
+   [
+    "DF2-550FS-N3",
+    "NWUIII"
+   ],
+   [
+    "DF2-550FS-NW",
+    "NATO Woodland"
+   ]
+  ]
+ },
+ "DFG950CB01": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae FR Liner Gloves",
+  "sizes": "",
+  "layer": "",
+  "mat": "DRIFIRE\u00ae FORTREX\u00ae FR knit 9.5 oz interlock fabric",
+  "colors": []
+ },
+ "DF4-505BB--": {
+  "name": "DRIFIRE\u00ae Advanced Ultra-Lightweight Boxer Brief",
+  "sizes": "SM-3X",
+  "layer": "FR-L1",
+  "mat": "Ultra-lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-505BB-BK",
+    "Black"
+   ],
+   [
+    "DF4-505BB-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-505BB-MO",
+    "Marine Olive Drab"
+   ],
+   [
+    "DF4-505BB-NB",
+    "Navy"
+   ],
+   [
+    "DF4-505BB-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-CR-550CS--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae Combat Shirt",
+  "sizes": "SM-2X (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-CR-550CS-WM",
+    "Woodland MARPAT"
+   ],
+   [
+    "DF2-CR-550CS-DM",
+    "Desert MARPAT"
+   ],
+   [
+    "DF2-CR-550CS-N3",
+    "NWUIII"
+   ],
+   [
+    "DF2-CR-550CS-NW",
+    "NATO Woodland"
+   ]
+  ]
+ },
+ "DF4-CR-550VCP--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae V2 Combat Pant",
+  "sizes": "28-44 (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae V2",
+  "colors": [
+   [
+    "DF4-CR-550VCP-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "PHX2-7129-PA-450--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Flight Suit Pant (NAVAIR)",
+  "sizes": "SM-2X",
+  "layer": "FR-L4",
+  "mat": "4.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "PHX2-7129-PA-450-SG",
+    "Sage"
+   ],
+   [
+    "PHX2-7129-PA-450-TN",
+    "Tan"
+   ]
+  ]
+ },
+ "DF4-505TS--": {
+  "name": "DRIFIRE\u00ae Advanced Ultra-Light Short Sleeve Tee",
+  "sizes": "SM-3X",
+  "layer": "FR-L1",
+  "mat": "Ultra-lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-505TS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-505TS-MO",
+    "Marine Olive Drab"
+   ],
+   [
+    "DF4-505TS-NB",
+    "Navy"
+   ],
+   [
+    "DF4-505TS-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "PHX4-550V-WFSP--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Women's Flight Suit Pant",
+  "sizes": "XS-2X",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae V2",
+  "colors": [
+   [
+    "PHX4-550V-WFSP-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-MIL-762-PTS--": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Soft Compression Short Sleeve Tee",
+  "sizes": "SM-3X",
+  "layer": "FR-L2",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122",
+  "colors": [
+   [
+    "DF2-MIL-762-PTS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-MIL-762-PTS-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DFG95004": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae FR Long Flyers Touchscreen Gloves",
+  "sizes": "",
+  "layer": "",
+  "mat": "DRIFIRE\u00ae FORTREX\u00ae High Performance FR knit 9.5 oz interlock fabric",
+  "colors": []
+ },
+ "DF2-550CP--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Combat Pant",
+  "sizes": "SM-3X (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-550CP-DM",
+    "Desert MARPAT"
+   ]
+  ]
+ },
+ "DF4-CR-550VFS--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae V2 Field Shirt",
+  "sizes": "XS-3X (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae V2",
+  "colors": [
+   [
+    "DF4-CR-550VFS-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-245LP--": {
+  "name": "DRIFIRE\u00ae Heavyweight Long John Pant",
+  "sizes": "SM-3X",
+  "layer": "FR-L3",
+  "mat": "9.75 oz. DRIFIRE\u00ae Heavyweight Mesh",
+  "colors": [
+   [
+    "DF2-245LP-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-245LP-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-CR-550FP--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae Field Pant",
+  "sizes": "28-40 (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-CR-550FP-WM",
+    "Woodland MARPAT"
+   ],
+   [
+    "DF2-CR-550FP-DM",
+    "Desert MARPAT"
+   ],
+   [
+    "DF2-CR-550FP-N3",
+    "NWUIII"
+   ]
+  ]
+ },
+ "DF4-505LP--": {
+  "name": "DRIFIRE\u00ae Advanced Ultra-Lightweight Long John Pant",
+  "sizes": "SM-3X",
+  "layer": "FR-L1",
+  "mat": "Ultra-lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-505LP-BK",
+    "Black"
+   ],
+   [
+    "DF4-505LP-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-505LP-MO",
+    "Marine Olive Drab"
+   ],
+   [
+    "DF4-505LP-NB",
+    "Navy"
+   ],
+   [
+    "DF4-505LP-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-550CS--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Combat Shirt",
+  "sizes": "XS-2X (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-550CS-DM",
+    "Desert MARPAT"
+   ]
+  ]
+ },
+ "PHX2-7129-WPA-450-": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Women's Flight Suit Pant (NAVAIR)",
+  "sizes": "XS-2X",
+  "layer": "FR-L4",
+  "mat": "4.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "PHX2-7129-WPA-450-SG",
+    "Sage"
+   ],
+   [
+    "PHX2-7129-WPA-450-TN",
+    "Tan"
+   ]
+  ]
+ },
+ "DF2-850-FDP1-": {
+  "name": "DRIFIRE\u00ae FR Flight Deck Comfort Fit Pant",
+  "sizes": "SM-3X (Short, Regular, Long)",
+  "layer": "",
+  "mat": "6.5 oz. FR Woven",
+  "colors": []
+ },
+ "SOA-DF4-FRCR-550VCS-OCP-": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 V2 SOA Combat Shirt (NAVAIR)",
+  "sizes": "",
+  "layer": "FR-L4",
+  "mat": "FORTREX\u00ae V2 5.5 OZ",
+  "colors": []
+ },
+ "DF4-550V-CACB-": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 FR Maintainer/Utility Coverall",
+  "sizes": "SM-3X (Short, Regular, Long)",
+  "layer": "",
+  "mat": "5.5 oz. DRIFIRE FORTREX V2\u00ae",
+  "colors": []
+ },
+ "DF2-850-FDPO-KH-": {
+  "name": "DRIFIRE\u00ae FR Flight Deck Pant",
+  "sizes": "SM-3X (Short, Regular, Long)",
+  "layer": "",
+  "mat": "6.5oz FR Woven",
+  "colors": []
+ },
+ "PHX1-7129-450--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae 1-Piece Flight Suit (NAVAIR)",
+  "sizes": "32 - 52 (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "4.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "PHX1-7129-450-SG",
+    "Sage"
+   ],
+   [
+    "PHX1-7129-450-TN",
+    "Tan"
+   ]
+  ]
+ },
+ "PHX4-550V-FSJ--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Flight Suit Jacket",
+  "sizes": "SM-2X",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX V2\u00ae",
+  "colors": [
+   [
+    "PHX4-550V-FSJ-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "C88L01USA": {
+  "name": "DRIFIRE\u00ae FR Maintainer/Utility Coverall",
+  "sizes": "SM-3X",
+  "layer": "",
+  "mat": "6.5 oz. FR Woven Fabric",
+  "colors": []
+ },
+ "DF4-606LS--": {
+  "name": "DRIFIRE\u00ae Elite Lightweight 4-Way Stretch Long Sleeve",
+  "sizes": "",
+  "layer": "FR-L1",
+  "mat": "5.5 oz. FR CONTROL 2.0\u2122",
+  "colors": [
+   [
+    "DF4-606LS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-606LS-TN",
+    "Tan 499"
+   ],
+   [
+    "DF4-606LS-BK",
+    "Black"
+   ]
+  ]
+ },
+ "DF2-762HB-": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Hot Weather Balaclava",
+  "sizes": "",
+  "layer": "FR-L1",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122",
+  "colors": []
+ },
+ "DFG95003": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae FR Short Flyers Touchscreen Gloves",
+  "sizes": "",
+  "layer": "",
+  "mat": "DRIFIRE\u00ae FORTREX\u00ae High Performance FR knit  9.5 oz interlock fabric",
+  "colors": []
+ },
+ "PHX4-550V-WFSJ--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Women's Flight Suit Jacket",
+  "sizes": "XS-2X",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae V2",
+  "colors": [
+   [
+    "PHX4-550V-WFSJ-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF4-CR-550VFP--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae V2 Field Pant",
+  "sizes": "28-40 (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF4-CR-550VFP-MC",
+    "MultiCam"
+   ],
+   [
+    "DF4-CR-550VFP-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-762-BS-DS-": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Women's Soft Compression Boy Shorts",
+  "sizes": "SM-3X",
+  "layer": "FR-L1",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122",
+  "colors": []
+ },
+ "DF4-505LS--": {
+  "name": "DRIFIRE\u00ae Advanced Ultra-Light Long Sleeve Tee",
+  "sizes": "SM-3X",
+  "layer": "FR-L1",
+  "mat": "Ultra-lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-505LS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-505LS-MO",
+    "Marine Olive Drab"
+   ],
+   [
+    "DF4-505LS-NB",
+    "Navy"
+   ],
+   [
+    "DF4-505LS-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF4-550VFP--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Field Pant",
+  "sizes": "28-40 (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX V2\u00ae",
+  "colors": [
+   [
+    "DF4-550VFP-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-393FHA--": {
+  "name": "DRIFIRE\u00ae Combat Fleece Hoodie",
+  "sizes": "SM-3X",
+  "layer": "FR-L3",
+  "mat": "7 oz. Combat Hoodie Knit",
+  "colors": [
+   [
+    "DF2-393FHA-CB",
+    "Coyote Brown"
+   ]
+  ]
+ },
+ "DF2-7129-CS-450--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Combat Shirt (NAVAIR)",
+  "sizes": "XS-2X",
+  "layer": "FR-L4",
+  "mat": "4.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-7129-CS-450-SG",
+    "Sage"
+   ],
+   [
+    "DF2-7129-CS-450-TN",
+    "Tan"
+   ]
+  ]
+ },
+ "PHX2-7129-JA-450--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Flight Suit Jacket (NAVAIR)",
+  "sizes": "SM-2X",
+  "layer": "FR-L4",
+  "mat": "4.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "PHX2-7129-JA-450-SG",
+    "Sage"
+   ],
+   [
+    "PHX2-7129-JA-450-TN",
+    "Tan"
+   ]
+  ]
+ },
+ "DF4-505LSW--": {
+  "name": "DRIFIRE\u00ae Advanced Women's Ultra-Light Long Sleeve Tee",
+  "sizes": "SM-2X",
+  "layer": "FR-L1",
+  "mat": "Ultra-lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-505LSW-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-505LSW-MO",
+    "Marine Olive Drab"
+   ],
+   [
+    "DF4-505LSW-NB",
+    "Navy"
+   ],
+   [
+    "DF4-505LSW-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-MIL-762-PLS--": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Soft Compression Long Sleeve Tee",
+  "sizes": "SM-3X",
+  "layer": "FR-L2",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122",
+  "colors": [
+   [
+    "DF2-MIL-762-PLS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-MIL-762-PLS-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "PHX2-7129-WJA-450-": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae Women's Flight Suit Jacket (NAVAIR)",
+  "sizes": "XS-2X",
+  "layer": "FR-L4",
+  "mat": "4.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "PHX2-7129-WJA-450-SG",
+    "Sage"
+   ],
+   [
+    "PHX2-7129-WJA-450-TN",
+    "Tan"
+   ]
+  ]
+ },
+ "DF2-762CNG-": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Cold Weather Neck Gaiter",
+  "sizes": "",
+  "layer": "FR-L2",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122, Double Layer",
+  "colors": []
+ },
+ "DF2-245LS--": {
+  "name": "DRIFIRE\u00ae Heavyweight Long Sleeve Tee",
+  "sizes": "SM-3X",
+  "layer": "FR-L3",
+  "mat": "9.75 oz. DRIFIRE\u00ae Heavyweight Mesh",
+  "colors": [
+   [
+    "DF2-245LS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-245LS-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-762CB-": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Cold Weather Balaclava",
+  "sizes": "",
+  "layer": "FR-L2",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122, Double Layer",
+  "colors": []
+ },
+ "DF4-505TSW--": {
+  "name": "DRIFIRE\u00ae Advanced Women's Ultra-Light Short Sleeve Tee",
+  "sizes": "SM-3X",
+  "layer": "FR-L1",
+  "mat": "Ultra-Lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-505TSW-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-505TSW-MO",
+    "Marine Olive Drab"
+   ],
+   [
+    "DF4-505TSW-NB",
+    "Navy"
+   ],
+   [
+    "DF4-505TSW-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-802SJ-OCP-": {
+  "name": "DRIFIRE\u00ae Soft Shell Jacket",
+  "sizes": "",
+  "layer": "FR-L5",
+  "mat": "14 oz. FR DRIFIRE Tri-Laminate with DWR",
+  "colors": [
+   [
+    "DF2-802SJ-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-MIL-762-PLP--": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Soft Compression Long John Pant",
+  "sizes": "SM-3X",
+  "layer": "FR-L2",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122",
+  "colors": [
+   [
+    "DF2-MIL-762-PLP-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-MIL-762-PLP-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-393MZ--": {
+  "name": "DRIFIRE\u00ae 1/4 Zip Fleece Sweatshirt",
+  "sizes": "",
+  "layer": "FR-L3",
+  "mat": "7.5 oz. Fleece",
+  "colors": [
+   [
+    "DF2-393MZ-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-393MZ-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-G2-BOM-": {
+  "name": "DRIFIRE\u00ae Storm System Hardshell Jacket",
+  "sizes": "SM-3X",
+  "layer": "FR-L6",
+  "mat": "4.8 oz. GORE-TEX PYRAD\u00ae FR breathable fabric technology",
+  "colors": [
+   [
+    "DF2-G2CB-BOM",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-G2MC-BOM",
+    "MultiCam"
+   ]
+  ]
+ },
+ "DF4-303LS--": {
+  "name": "DRIFIRE\u00ae Athletic Long Sleeve Tee",
+  "sizes": "",
+  "layer": "FR-L1",
+  "mat": "Ultra-lightweight 4.5 oz. Knit",
+  "colors": [
+   [
+    "DF4-303LS-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF4-303LS-TN",
+    "Tan 499"
+   ],
+   [
+    "DF4-303LS-3PK",
+    "Tan 499"
+   ],
+   [
+    "DF4-303LS-CB-3PK",
+    "Coyote Brown"
+   ]
+  ]
+ },
+ "DF4-550VFS--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Field Shirt",
+  "sizes": "SM-3X",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX V2",
+  "colors": [
+   [
+    "DF4-550VFS-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-CR-550CP--": {
+  "name": "DRIFIRE\u00ae Crye Precision\u2122 FORTREX\u00ae Combat Pant",
+  "sizes": "28-42 (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX\u00ae",
+  "colors": [
+   [
+    "DF2-CR-550CP-WM",
+    "Woodland MARPAT"
+   ],
+   [
+    "DF2-CR-550CP-DM",
+    "Desert MARPAT"
+   ],
+   [
+    "DF2-CR-550CP-N3",
+    "NWUIII"
+   ],
+   [
+    "DF2-CR-550CP-NW",
+    "NATO Woodland"
+   ]
+  ]
+ },
+ "DF4-550VCS--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Combat Shirt",
+  "sizes": "SM-2X (Short, Regular, Long)",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX V2",
+  "colors": [
+   [
+    "DF4-550VCS-OCP",
+    "OCP"
+   ]
+  ]
+ },
+ "DF2-MIL-762-PBB--": {
+  "name": "DRIFIRE\u00ae PRIME\u2122 Soft Compression Boxer Brief",
+  "sizes": "SM-3X",
+  "layer": "FR-L2",
+  "mat": "6.5 oz. DRIFIRE\u00ae PRIME\u2122",
+  "colors": [
+   [
+    "DF2-MIL-762-PBB-CB",
+    "Coyote Brown"
+   ],
+   [
+    "DF2-MIL-762-PBB-TN",
+    "Tan 499"
+   ]
+  ]
+ },
+ "DF2-393BENE-CB": {
+  "name": "DRIFIRE\u00ae FR Combat Fleece Beanie",
+  "sizes": "",
+  "layer": "",
+  "mat": "7 oz. Fleece",
+  "colors": []
+ },
+ "PHX4-550V-FSP--": {
+  "name": "DRIFIRE\u00ae FORTREX\u00ae V2 Flight Suit Pant",
+  "sizes": "SM-2X",
+  "layer": "FR-L4",
+  "mat": "5.5 oz. DRIFIRE FORTREX V2\u00ae",
+  "colors": [
+   [
+    "PHX4-550V-FSP-OCP",
+    "OCP"
+   ]
+  ]
+ }
+}
