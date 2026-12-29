@@ -2,7 +2,7 @@
 
 Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after every step and every answer.
 
-## Waiting for Gemtor (Andrew asked them; questions are on the Gemtor Questions tab)
+## Waiting for Gemtor (Andrew asked them and will get the answers, Dec 29; questions are on the Gemtor Questions tab)
 - 900 buckles: pass-thru (website) or quick connect (catalog)? The buckle type is left out of the 900 page for now.
 - 832 chest buckle: pass-thru (website) or quick connect (catalog)?
 - MRW 100 ft weight: 45 lbs (website, catalog) or 40 lbs (manual)? The page uses 45 lbs.
@@ -25,9 +25,11 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 
 ## Waiting for Andrew (Massif)
 - CWAS jacket: the OCP Long variants reuse SKUs M304713-29..-35 (the same as OCP Regular). On the price list, OCP runs -22..-42, so Long should probably be -36..-42. Not changed.
-- 26 documented Massif pages (copy doc) need to go into Andrew's main Massif doc for his review (Zeemal copies them).
+- Massif main doc: Zeemal copied the documented tabs (Dec 29). Andrew has started commenting (base layer tabs: Cool Knit Bottom, HotJohns Crew/Bottom, Flamestretch Pant, Flamestretch Uni, Beanie). No marks yet on the later tabs. Apply his answers when he finishes.
+- Massif: Andrew "Yes, but add to the question list" on NAVAIR for the Flamestretch Uni -> add it to the Massif Questions tab.
 
 ## Our to-do (no answer needed)
+- Massif main doc: the "MSRT00010 - Cool Knit Crew" tab is missing (all other tabs copied OK). It goes after the Gloves tab, before Cool Knit Bottom.
 - Schaefer: add "confined space fan" to the Confined Space Rescue collection page (Andrew: "Do it"). Not done yet.
 - Massif: the old V3 flight pant URL (/products/massif-mpnt00069-2-piece-flight-suit-pant-v3-military-fr) returns 404. Import redirects/massif-redirects-anc.csv (1 row).
 
