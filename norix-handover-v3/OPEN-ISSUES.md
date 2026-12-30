@@ -24,6 +24,7 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - All Schaefer prices: update in January.
 
 ## Waiting for Andrew (Massif)
+- Massif 9 NEW products (worksheet Sheet2, Dec 30): tabs written in the COPY doc (tabs 38-46, verified). Zeemal moves them to the main doc; Andrew answers the questions in each tab (Cascade name + Sage, Hellman 5 colors, Field sizes/features/care, Caldera XS, prices 92%).
 - CWAS jacket: the OCP Long variants reuse SKUs M304713-29..-35 (the same as OCP Regular). On the price list, OCP runs -22..-42, so Long should probably be -36..-42. Not changed.
 - Massif main doc: Zeemal copied the documented tabs (Dec 29). Andrew has started commenting (base layer tabs: Cool Knit Bottom, HotJohns Crew/Bottom, Flamestretch Pant, Flamestretch Uni, Beanie). No marks yet on the later tabs. Apply his answers when he finishes.
 
