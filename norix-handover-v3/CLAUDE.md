@@ -1690,3 +1690,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Massif variants step 3 HotJohns Crew LIVE Dec 30: ISSUES 0 (21 var, 7 Women's Black M304723 131.40/142.81 2 lb). Step 4 HotJohns Bottom given.
 - Massif variants step 4 HotJohns Bottom LIVE Dec 30: ISSUES 0 (21 var, 7 Women's Black M304724 129.60/140.85 2 lb). Step 5 Flamestretch Pant given (14 women's + ALL 28 weights 2 lb per Andrew).
 - Massif variants step 5 Flamestretch Pant LIVE Dec 30: ISSUES 0 (28 var: 14 women's Black+Tan 499 M304726 249.90/271.65; all 28 at 2 lb). Step 6 Flight Jacket NAVAIR given (2 color renames + 42 women's).
+- Massif variants step 6 Flight Jacket NAVAIR LIVE Dec 30: ISSUES 0 (84 var; colors Sage Green / NAVAIR Tan; 42 women's M304756 362.30/393.75 2 lb). Step 7 Flight Jacket Military given.
