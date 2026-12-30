@@ -38,7 +38,7 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - Missing: the xlsx price list (recd 2026-12-28) is not shared; no Ricky keywords.
 
 ## Our to-do (no answer needed)
-- Massif: Andrew finished commenting (Dec 30). Apply all his marks to the sources, then Shopify: VARIANTS FIRST (he wants an export to update prices), then text. 6 live Massif pages: new SEO description ending "GSA pricing available. Shop Anchortex."
+- Massif: ALL VARIANT CHANGES LIVE Dec 30 (20 pages, massif/var_plan.py, all checks 0 issues) -> Andrew can export. NEXT: text sets for the 27 pages (apply his marks to pm3/pm4/pm5 first), tags, photos. Left for his import: Uni weight, Tactical jacket / NAVAIR pant / IWOL pant weights, PCU Pant Length option, CWAS pant OCP Long SKUs. 6 live Massif pages: new SEO description ending "GSA pricing available. Shop Anchortex."
 - G500067 Card Games H1: ANC "Playing Cards, UNO, Rook, and Other Card Games" LIVE Dec 30. ADS "Playing Cards and Card Games: UNO, Rook, and More" = ANDREW (Zeemal has no ADS admin access); check live after he saves.
 - Drifire: Zeemal moves the 6 copy-doc tabs to Andrew's main Drifire doc when happy with them.
 
