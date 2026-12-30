@@ -38,13 +38,16 @@ Updated Dec 29. Andrew asked us (Dec 29) to keep this list. Update it after ever
 - Missing: the xlsx price list (recd 2026-12-28) is not shared; no Ricky keywords.
 
 ## Our to-do (no answer needed)
+- Massif: Andrew finished commenting (Dec 30). Apply all his marks to the sources, then Shopify: VARIANTS FIRST (he wants an export to update prices), then text. 6 live Massif pages: new SEO description ending "GSA pricing available. Shop Anchortex."
+- G500067 Card Games H1: ANC "Playing Cards, UNO, Rook, and Other Card Games", ADS "Playing Cards and Card Games: UNO, Rook, and More" (Zeemal in admin, then check live).
 - Drifire: Zeemal moves the 6 copy-doc tabs to Andrew's main Drifire doc when happy with them.
 
 ## Later / optional
-- Misc: prices are $0 until there is a current price list.
+- Misc: prices stay $0 (Andrew Dec 30). The theme already hides $0 prices and shows "Get A Quote" in place of Add to cart (checked in a browser Dec 30).
 - Misc: split the Board Games page if it gets too long (Andrew: maybe later).
 
 ## Closed recently
+- Dec 30: Massif main doc: all 34 meta descriptions now end "GSA pricing available. Shop Anchortex." (Andrew); green answers on the NAVAIR jacket redirect and the CWAS pant Tan questions.
 - Dec 29: Drifire research done + 6 tabs in the copy doc (Approach, Color and Part Number Check, Competitor Research, Questions, DF4-505TS and PHX1-7129-450 samples), all verified.
 - Dec 29: Flamestretch Uni NAVAIR question added to the Massif Questions tab (Andrew: "add to the question list"), green Answer on the Uni tab.
 - Dec 29: full recheck: all 56 redirects (Schaefer 18, Misc 20 ANC + 17 ADS, Massif 1) and the 15 old French Creek URLs go to the right page in 1 hop.
