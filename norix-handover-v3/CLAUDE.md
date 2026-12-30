@@ -1688,3 +1688,4 @@ curl -s "https://www.anchortex.com/products/<handle>.json?x=$RANDOM"   # options
 - Massif variants step 1 Cool Knit Crew LIVE Dec 30: check ISSUES 0 (21 var: 14 men's unchanged + 7 Women's Black M304720 108.10/117.46 2 lb); text/tags/images unchanged. After-copy *.after-var-dec30.json. Step 2 Cool Knit Bottom given.
 - Massif variants step 2 Cool Knit Bottom LIVE Dec 30: ISSUES 0 (21 var, 7 Women's Black M304722 96.10/104.48 2 lb). Checker now also compares title/body/tags/handle/images and writes the after-copy when clean. Step 3 HotJohns Crew given.
 - Massif variants step 3 HotJohns Crew LIVE Dec 30: ISSUES 0 (21 var, 7 Women's Black M304723 131.40/142.81 2 lb). Step 4 HotJohns Bottom given.
+- Massif variants step 4 HotJohns Bottom LIVE Dec 30: ISSUES 0 (21 var, 7 Women's Black M304724 129.60/140.85 2 lb). Step 5 Flamestretch Pant given (14 women's + ALL 28 weights 2 lb per Andrew).
