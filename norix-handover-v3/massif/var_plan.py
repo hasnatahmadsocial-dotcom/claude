@@ -86,7 +86,13 @@ def check(n):
         if x['id'] and v['id']!=x['id']: bad.append(f"{' / '.join(dict(k).values())}: variant id changed (re-created?)")
     for k in L:
         if k not in want: bad.append('EXTRA '+' / '.join(dict(k).values()))
-    print(f"{e['name']}: {len(p['variants'])} variants live, {len(X)} expected")
+    b=json.load(open(f"baselines/massif/{e['h']}.before-var-dec30.json"))['product']
+    for k in ('title','body_html','tags','vendor','product_type'):
+        if b[k]!=p[k]: bad.append(f'{k} changed (should not)')
+    if p['handle']!=(e.get('newh') or e['h']): bad.append('handle '+p['handle'])
+    if [i['src'].split('?')[0] for i in b['images']]!=[i['src'].split('?')[0] for i in p['images']]: bad.append(f"images changed ({len(b['images'])} -> {len(p['images'])})")
+    if not bad: json.dump({'product':p},open(f"baselines/massif/{p['handle']}.after-var-dec30.json",'w'),ensure_ascii=False)
+    print(f"{e['name']}: {len(p['variants'])} variants live, {len(X)} expected; options {[(o['name'],len(o['values'])) for o in p['options']]}")
     print('ISSUES:',len(bad)); [print('  ⚠️',b) for b in bad[:40]]
     return p
 if __name__=='__main__':
